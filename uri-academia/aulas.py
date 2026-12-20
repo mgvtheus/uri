@@ -41,11 +41,11 @@ def main():
         sys.exit("ERRO: nenhuma aula encontrada. A página da Voice of Korea deve ter mudado; ajuste extrai().")
     vistas = set(json.loads(VISTAS.read_text(encoding="utf-8"))) if VISTAS.exists() else set()
     no_portal = (CONTEUDO / "aulas.txt").read_text(encoding="utf-8")
-    novas = [a for a in lista if a[0] not in vistas and a[0] not in no_portal]
+    novas = [a for a in lista if a[0] not in vistas]
     print(f"{len(lista)} aulas na lista. A mais recente é de {lista[0][2]}.")
     print("NOVAS:" if novas else "NENHUMA AULA NOVA")
     for codigo, titulo, data in novas:
-        print(f"{data} | {titulo} | {VIDEO}{codigo}")
+        print(f"{data} | {titulo} | {VIDEO}{codigo}" + (" | JÁ ESTÁ em aulas.txt, falta publicar" if codigo in no_portal else ""))
     if "--marca" in sys.argv:
         VISTAS.write_text(json.dumps(sorted(vistas | {a[0] for a in lista}), indent=0), encoding="utf-8")
 
