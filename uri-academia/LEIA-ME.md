@@ -17,6 +17,7 @@ Abra http://localhost:8000.
 Os textos ficam em `conteudo/`, e o formato está em `conteudo/FORMATO.md`. Depois de editar, rode `python construir.py`: ele confere tudo, aponta a linha de cada erro e atualiza a versão, para os celulares baixarem a novidade.
 
 - **Manchetes novas:** `python coletar.py`, depois `python construir.py` e publique. Ele guarda só o título, o link e a contagem de palavras, nunca o artigo. No fim, mostra as palavras frequentes que ainda faltam no curso.
+- **Aulas da Voice of Korea:** `python aulas.py` mostra as que ainda não foram vistas. Acrescente a linha em `conteudo/aulas.txt`, publique e rode `python aulas.py --marca`.
 - **Músicas:** `conteudo/canal.txt` tem os títulos e as traduções das músicas do canal Songs from the DPRK. `python canal.py` lê as descrições no YouTube (precisa de `pip install -U yt-dlp` e leva uns 15 minutos) e guarda só contagens de palavras e as lições que cada música ilustra, nunca a letra. Rode de novo depois de acrescentar muitas palavras, e em seguida `python construir.py`.
 - **Voz nativa:** grave cada palavra ou frase em MP3 com o próprio texto no nome, como `안녕하십니까.mp3`, e coloque em `conteudo/gravacoes/`. A gravação passa a tocar no lugar da voz sintética.
 - **Ícone:** o atual é provisório. Troque os arquivos `site/icone-*.png` pelo logo da Uri, nos mesmos tamanhos.
@@ -37,6 +38,8 @@ Mudar o título de uma lição de gramática ou o texto de uma palavra reinicia 
 No plano grátis, o Supabase pausa o projeto depois de cerca de uma semana quase sem uso. O portal continua funcionando nos aparelhos e volta a sincronizar quando você reativar no painel.
 
 ## Publicar (Vercel, grátis para uso não comercial)
+
+O jeito mais simples, neste computador: `python publicar.py "o que mudou"`. Ele confere tudo, envia ao GitHub e publica.
 
 Com a pasta em um repositório do GitHub, importe-o em https://vercel.com/new e escolha `site` como **Root Directory**. Cada envio ao GitHub publica sozinho.
 
