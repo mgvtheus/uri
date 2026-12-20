@@ -619,6 +619,41 @@
 표명하다 | v | expressar, manifestar | 친선의=친선 뜻을=뜻 표명했습니다=표명하다. | Manifestou a intenção de amizade.
 기쁨 | s | alegria | 기쁨이=기쁨 큽니다=크다. | A alegria é grande.
 
+# Vida e livros 1
+너 | p | você (íntimo) | 너는=너 누구냐=누구? | Quem é você? | Só para crianças e amigos íntimos. Com 가, vira 네가; "teu" é 네.
+그때 | s | aquela hora, então | 그때 나는=나 학생이였습니다=학생. | Naquela época eu era estudante.
+아주 | d | muito, bem | 날씨가=날씨 아주 좋습니다=좋다. | O tempo está muito bom.
+우선 | d | antes de tudo | 우선 밥을=밥 먹읍시다=먹다. | Antes de tudo, vamos comer.
+물건 | s | coisa, objeto | 상점에=상점 물건이=물건 많습니다=많다. | Há muitas coisas na loja.
+몹시 | d | muitíssimo | 오늘은=오늘 몹시 춥습니다=춥다. | Hoje está frio demais.
+아저씨 | s | senhor, tio (tratamento) | 아저씨, 어디 가십니까=가다? | Senhor, aonde vai?
+조용하다 | a | ser quieto, silencioso | 방이=방 조용합니다=조용하다. | O quarto está silencioso. | 조용히 é o advérbio: em silêncio.
+혼자 | d | sozinho | 나는=나 혼자 삽니다=살다. | Eu moro sozinho.
+그냥 | d | assim mesmo, sem mais | 그냥 집에=집 있었습니다=있다. | Fiquei em casa, sem mais.
+례절 | s | boas maneiras | 그는=그 례절이=례절 있습니다=있다. | Ele tem boas maneiras. | No Sul, 예절.
+버릇 | s | hábito, mania | 좋은=좋다 버릇입니다=버릇. | É um bom hábito.
+모양 | s | forma, aparência | 모양이=모양 좋습니다=좋다. | A forma é boa.
+부분 | s | parte | 이 부분을=부분 읽으십시오=읽다. | Leia esta parte.
+구원하다 | v | salvar, socorrer | 아이를=아이 구원했습니다=구원하다. | Salvou a criança.
+목숨 | s | vida (que se arrisca) | 동무의=동무 목숨을=목숨 구원했습니다=구원하다. | Salvou a vida do colega.
+가난하다 | a | ser pobre | 그때 우리는=우리 가난했습니다=가난하다. | Naquela época éramos pobres.
+겸손하다 | a | ser modesto | 그는=그 겸손합니다=겸손하다. | Ele é modesto.
+결국 | d | no fim das contas | 결국 우리가=우리 이겼습니다=이기다. | No fim, nós ganhamos.
+만약 | d | caso, se | 만약 비가=비 오면=오다 집에=집 있겠습니다=있다. | Caso chova, ficarei em casa.
+짐승 | s | animal, bicho | 산에=산 짐승이=짐승 있습니다=있다. | Há bichos na montanha.
+가까이 | d | de perto, perto | 가까이 오십시오=오다. | Chegue mais perto.
+마침내 | d | por fim, enfim | 마침내 봄이=봄 왔습니다=오다. | Finalmente chegou a primavera.
+흥미 | s | interesse | 력사에=력사 흥미가=흥미 있습니다=있다. | Tenho interesse por história.
+겨우 | d | a custo, só | 겨우 한시간=시간 잤습니다=자다. | Dormi só uma hora.
+마지막 | s | último | 오늘이=오늘 마지막 날입니다=날. | Hoje é o último dia.
+바위 | s | rocha | 바위가=바위 큽니다=크다. | A rocha é grande.
+은혜 | s | favor recebido, graça | 은혜를=은혜 잊지=잊다 않겠습니다=않다. | Não esquecerei o que fizeram por mim.
+방안 | s | dentro do quarto; plano | 방안이=방안 따뜻합니다=따뜻하다. | Está quente dentro do quarto.
+나중 | s | depois, mais tarde | 나중에=나중 만납시다=만나다. | Vamos nos ver mais tarde.
+재산 | s | bens, patrimônio | 나라의=나라 재산입니다=재산. | É patrimônio do país.
+술 | s | bebida alcoólica | 나는=나 술을=술 안마십니다=마시다. | Eu não bebo álcool.
+고통 | s | dor, sofrimento | 고통을=고통 이겨냈습니다=이기다. | Venceu o sofrimento.
+
 # Leitura 5
 안겨주다 | v | dar, proporcionar (emoção) | 기쁨을=기쁨 안겨줍니다=안겨주다. | Traz alegria.
 옆 | s | ao lado | 병원 옆에=옆 있습니다=있다. | Fica ao lado do hospital.
@@ -694,6 +729,41 @@
 한마디 | s | uma palavra, poucas palavras | 한마디 하겠습니다=하다. | Vou dizer uma palavra.
 방법 | s | método, modo | 좋은=좋다 방법이=방법 있습니다=있다. | Há um bom método.
 혁신 | s | inovação | 기술 혁신이=혁신 필요합니다=필요하다. | É preciso inovação técnica.
+
+# Vida e livros 2
+급히 | d | às pressas | 급히 집에=집 갔습니다=가다. | Foi às pressas para casa.
+왕 | s | rei | 왕은=왕 혼자 있었습니다=있다. | O rei estava sozinho.
+옛날 | s | antigamente | 옛날에=옛날 왕이=왕 있었습니다=있다. | Antigamente havia um rei.
+칼 | s | faca, espada | 칼이=칼 좋습니다=좋다. | A faca é boa.
+비슷하다 | a | ser parecido | 두 말이=말 비슷합니다=비슷하다. | As duas palavras são parecidas.
+당장 | d | agora mesmo | 당장 떠나야=떠나다 합니다=하다. | É preciso partir agora mesmo.
+원래 | d | originalmente | 원래 나는=나 의사였습니다=의사. | Originalmente eu era médico.
+온몸 | s | corpo inteiro | 온몸이=온몸 아픕니다=아프다. | O corpo inteiro dói.
+비로소 | d | só então | 그때 비로소 알았습니다=알다. | Só então entendi.
+점 | s | ponto, aspecto | 좋은=좋다 점이=점 많습니다=많다. | Há muitos pontos bons.
+걱정 | s | preocupação | 걱정이=걱정 많습니다=많다. | Tenho muitas preocupações.
+데리다 | v | levar consigo (alguém) | 아이를=아이 데리고=데리다 갑니다=가다. | Vou levando a criança.
+과연 | d | de fato, realmente | 과연 아름답습니다=아름답다. | É de fato bonito.
+허리 | s | cintura, costas | 허리가=허리 아픕니다=아프다. | Estou com dor nas costas.
+상태 | s | estado, condição | 몸의=몸 상태가=상태 좋습니다=좋다. | O estado do corpo é bom.
+최후 | s | final, derradeiro | 최후의=최후 승리입니다=승리. | É a vitória final.
+급하다 | a | ser urgente, apressado | 급한=급하다 일이=일 있습니다=있다. | Tenho um assunto urgente.
+성미 | s | temperamento, gênio | 누나는=누나 성미가=성미 급합니다=급하다. | Minha irmã tem gênio impaciente.
+얼른 | d | rápido, já | 얼른 일어나십시오=일어나다. | Levante-se já.
+심하다 | a | ser intenso, grave | 바람이=바람 심합니다=심하다. | O vento está forte demais.
+권하다 | v | recomendar, oferecer | 책을=책 권했습니다=권하다. | Recomendou um livro.
+전선 | s | front de guerra | 형님은=형님 전선으로=전선 떠났습니다=떠나다. | Meu irmão partiu para o front.
+숨 | s | respiração, fôlego | 숨이=숨 찹니다=차다. | Estou sem fôlego.
+똑똑하다 | a | ser inteligente; nítido | 아이가=아이 똑똑합니다=똑똑하다. | A criança é inteligente.
+자연 | s | natureza | 자연을=자연 사랑합니다=사랑하다. | Amo a natureza.
+정 | s | afeto | 정이=정 깊습니다=깊다. | O afeto é profundo.
+마구 | d | de qualquer jeito, à toa | 말을=말 마구 하지=하다 마십시오=마시다. | Não fale à toa.
+법 | s | lei | 법을=법 지킵니다=지키다. | Respeitamos a lei.
+실시하다 | v | pôr em prática, aplicar | 새 법을=법 실시합니다=실시하다. | Aplicam a nova lei.
+한숨 | s | suspiro | 한숨을=한숨 쉬였습니다=쉬다. | Deu um suspiro.
+발견하다 | v | descobrir, encontrar | 새 별을=별 발견했습니다=발견하다. | Descobriram uma nova estrela.
+사양하다 | v | recusar por educação | 사양하지=사양하다 마십시오=마시다. | Não faça cerimônia.
+소녀 | s | menina | 소녀가=소녀 노래를=노래 부릅니다=부르다. | A menina canta.
 
 # Leitura 7
 첫 | p | primeiro | 첫 수업이=수업 시작됩니다=시작되다. | Começa a primeira aula.
@@ -771,6 +841,41 @@
 소개하다 | v | apresentar | 친구를=친구 소개합니다=소개하다. | Apresento um amigo.
 최대 | s | máximo | 최대의=최대 성과입니다=성과. | É o máximo resultado.
 
+# Vida e livros 3
+보호하다 | v | proteger | 자연을=자연 보호합니다=보호하다. | Protegemos a natureza.
+밤길 | s | caminho à noite | 밤길을=밤길 걸었습니다=걷다. | Andei pelo caminho à noite.
+무섭다 | a | dar medo, ser assustador | 밤길이=밤길 무섭습니다=무섭다. | O caminho à noite dá medo.
+대우 | s | tratamento, trato | 좋은=좋다 대우를=대우 받았습니다=받다. | Recebi bom tratamento.
+담배 | s | cigarro | 담배는=담배 몸에=몸 나쁩니다=나쁘다. | Cigarro faz mal à saúde.
+종이 | s | papel | 종이에=종이 쓰십시오=쓰다. | Escreva no papel.
+상처 | s | ferida | 상처가=상처 큽니다=크다. | A ferida é grande.
+밭 | s | roça, lavoura seca | 밭에서=밭 일합니다=일하다. | Trabalham na roça.
+이튿날 | s | no dia seguinte | 이튿날 떠났습니다=떠나다. | Partiu no dia seguinte.
+죄 | s | crime, culpa | 나는=나 죄가=죄 없습니다=없다. | Eu não tenho culpa.
+닫히다 | v | fechar-se | 문이=문 닫혔습니다=닫히다. | A porta se fechou.
+저절로 | d | por si só | 문이=문 저절로 닫혔습니다=닫히다. | A porta se fechou sozinha.
+여전히 | d | ainda, como sempre | 여전히 바쁩니다=바쁘다. | Continuo ocupado como sempre.
+정직하다 | a | ser honesto | 그는=그 정직한=정직하다 사람입니다=사람. | Ele é uma pessoa honesta.
+정성 | s | dedicação, carinho | 정성을=정성 다합니다=다하다. | Dedica-se por inteiro.
+홀로 | d | só, solitariamente | 할머니는=할머니 홀로 삽니다=살다. | A avó mora só.
+겁 | s | medo | 나는=나 겁이=겁 없습니다=없다. | Eu não tenho medo.
+어느덧 | d | quando se viu, já | 어느덧 가을입니다=가을. | Quando se viu, já era outono.
+음성 | s | voz (formal) | 음성이=음성 좋습니다=좋다. | A voz é boa.
+표정 | s | expressão do rosto | 표정이=표정 밝습니다=밝다. | A expressão é alegre.
+본래 | d | de origem, por natureza | 본래 좋은=좋다 사람입니다=사람. | É boa pessoa por natureza.
+흔히 | d | comumente | 흔히 쓰는=쓰다 말입니다=말. | É uma palavra de uso comum.
+늙은이 | s | idoso, velho | 늙은이들이=늙은이 앉아있습니다=앉다. | Os velhos estão sentados. | Para alguém presente, use 할아버지, 할머니 ou 늙은분.
+토지 | s | terra, terreno | 농민들이=농민 토지를=토지 받았습니다=받다. | Os camponeses receberam terra.
+한평생 | s | toda a vida (de alguém) | 한평생 공부합니다=공부하다. | Estuda-se a vida inteira.
+이마 | s | testa | 이마가=이마 넓습니다=넓다. | A testa é larga.
+마당 | s | pátio, quintal | 마당에서=마당 놉니다=놀다. | Brincam no quintal.
+성질 | s | natureza, propriedade | 물의=물 성질을=성질 배웁니다=배우다. | Estudamos as propriedades da água.
+의견 | s | opinião, parecer | 나의=나 의견입니다=의견. | É a minha opinião.
+단정하다 | a | ser asseado, arrumado | 머리가=머리 단정합니다=단정하다. | O cabelo está arrumado.
+옷차림 | s | modo de vestir | 옷차림이=옷차림 단정합니다=단정하다. | Está bem vestido.
+글자 | s | letra | 글자가=글자 작습니다=작다. | As letras são pequenas.
+입술 | s | lábio | 입술이=입술 붉습니다=붉다. | Os lábios são vermelhos.
+
 # Leitura 9
 격정 | s | emoção forte | 격정이=격정 큽니다=크다. | A emoção é forte.
 전국 | s | o país inteiro | 전국에서=전국 왔습니다=오다. | Vieram do país inteiro.
@@ -846,6 +951,41 @@
 끝없다 | a | ser sem fim | 길이=길 끝없습니다=끝없다. | A estrada não tem fim.
 설명하다 | v | explicar | 뜻을=뜻 설명합니다=설명하다. | Explica o significado.
 개념 | s | conceito | 개념을=개념 설명합니다=설명하다. | Explica o conceito.
+
+# Vida e livros 4
+무릎 | s | joelho | 무릎이=무릎 아픕니다=아프다. | O joelho dói.
+아까 | d | agora há pouco | 아까 만났습니다=만나다. | Encontrei agora há pouco.
+비밀 | s | segredo | 비밀을=비밀 지키십시오=지키다. | Guarde segredo.
+까닭 | s | motivo | 까닭을=까닭 모르겠습니다=모르다. | Não sei o motivo.
+틀리다 | v | estar errado | 글자가=글자 틀렸습니다=틀리다. | A letra está errada.
+사정 | s | circunstância, situação | 사정을=사정 말했습니다=말하다. | Contou a sua situação.
+부자 | s | pessoa rica | 그는=그 부자입니다=부자. | Ele é rico.
+비참하다 | a | ser miserável, trágico | 생활이=생활 비참했습니다=비참하다. | A vida era miserável.
+언덕 | s | colina | 언덕이=언덕 높습니다=높다. | A colina é alta.
+물결 | s | onda | 물결이=물결 높습니다=높다. | As ondas estão altas.
+리롭다 | a | ser proveitoso | 운동은=운동 몸에=몸 리롭습니다=리롭다. | Exercício faz bem ao corpo. | No Sul, 이롭다.
+인사말 | s | saudação | 인사말을=인사말 배웁니다=배우다. | Aprendemos saudações.
+상상하다 | v | imaginar | 미래를=미래 상상합니다=상상하다. | Imagino o futuro.
+집안 | s | família, dentro de casa | 집안이=집안 조용합니다=조용하다. | A casa está quieta.
+형편 | s | condição, circunstâncias | 집안 형편이=형편 어렵습니다=어렵다. | A situação da família é difícil.
+망하다 | v | arruinar-se, perecer | 나라가=나라 망했습니다=망하다. | O país ruiu.
+쥐 | s | rato | 쥐가=쥐 많습니다=많다. | Há muitos ratos.
+한참 | d | um bom tempo | 한참 기다렸습니다=기다리다. | Esperei um bom tempo.
+존중하다 | v | respeitar, prezar | 의견을=의견 존중합니다=존중하다. | Respeito a opinião.
+마침 | d | bem na hora | 마침 뻐스가=뻐스 왔습니다=오다. | O ônibus chegou bem na hora.
+불행 | s | infelicidade | 불행을=불행 이겨냈습니다=이기다. | Superou a infelicidade.
+법칙 | s | lei (da ciência) | 자연의=자연 법칙입니다=법칙. | É uma lei da natureza.
+장면 | s | cena | 영화의=영화 장면입니다=장면. | É uma cena do filme.
+친절하다 | a | ser gentil | 의사가=의사 친절합니다=친절하다. | O médico é gentil.
+동물 | s | animal | 동물을=동물 좋아합니다=좋아하다. | Gosto de animais.
+오래동안 | d | por muito tempo | 오래동안 못만났습니다=만나다. | Faz muito tempo que não nos vemos. | No Sul, 오랫동안.
+몰래 | d | às escondidas | 몰래 나갔습니다=나가다. | Saiu às escondidas.
+빼앗다 | v | tirar à força, roubar | 땅을=땅 빼앗았습니다=빼앗다. | Tomaram a terra à força.
+특징 | s | traço marcante | 특징이=특징 있습니다=있다. | Tem uma característica própria.
+곡식 | s | grãos, cereal | 밭에=밭 곡식이=곡식 있습니다=있다. | Há cereais na roça.
+기운 | s | força, energia | 기운이=기운 없습니다=없다. | Estou sem forças.
+미리 | d | de antemão | 미리 말하십시오=말하다. | Avise de antemão.
+무시하다 | v | desprezar, ignorar | 사람을=사람 무시하지=무시하다 마십시오=마시다. | Não despreze as pessoas.
 
 # Leitura 11
 현재 | s | presente, atualmente | 현재 시간은=시간 세 시입니다=시. | Agora são três horas.
@@ -998,6 +1138,41 @@
 기념일 | s | data comemorativa | 래일은=래일 기념일입니다=기념일. | Amanhã é data comemorativa.
 중시하다 | v | dar importância a | 교육을=교육 중시합니다=중시하다. | Dá importância à educação.
 극장 | s | teatro | 극장은=극장 어디에=어디 있습니까=있다? | Onde fica o teatro?
+
+# Vida e livros 5
+자동차 | s | automóvel | 자동차가=자동차 빨리 달립니다=달리다. | O automóvel corre rápido.
+힘껏 | d | com toda a força | 힘껏 달렸습니다=달리다. | Corri com toda a força.
+일제히 | d | todos ao mesmo tempo | 일제히 일어났습니다=일어나다. | Levantaram-se todos juntos.
+숱하다 | a | haver aos montes | 숱한=숱하다 사람이=사람 왔습니다=오다. | Veio uma multidão.
+기어이 | d | custe o que custar | 기어이 이기겠습니다=이기다. | Vou vencer custe o que custar.
+동네 | s | vizinhança, bairro | 우리 동네는=동네 조용합니다=조용하다. | O nosso bairro é tranquilo.
+학급 | s | turma, classe | 우리 학급 동무입니다=동무. | É colega da nossa turma.
+캄캄하다 | a | estar escuríssimo | 밤길이=밤길 캄캄합니다=캄캄하다. | O caminho à noite está escuro como breu.
+약하다 | a | ser fraco | 몸이=몸 약합니다=약하다. | O corpo é fraco.
+주위 | s | volta, entorno | 학교 주위에=주위 나무가=나무 많습니다=많다. | Há muitas árvores ao redor da escola.
+연기 | s | fumaça; atuação | 연기가=연기 납니다=나다. | Está saindo fumaça.
+품성 | s | caráter | 품성이=품성 좋습니다=좋다. | Tem bom caráter.
+점점 | d | pouco a pouco, cada vez mais | 날씨가=날씨 점점 덥습니다=덥다. | O tempo está cada vez mais quente.
+작가 | s | escritor | 나는=나 작가가=작가 되고싶습니다=되다. | Quero ser escritor.
+문학 | s | literatura | 문학을=문학 좋아합니다=좋아하다. | Gosto de literatura.
+인물 | s | personagem, figura | 력사 인물입니다=인물. | É uma figura histórica.
+마치 | d | como se | 마치 꿈 같습니다=같다. | É como um sonho.
+즉 | d | ou seja | 즉 우리가=우리 이겼습니다=이기다. | Ou seja, nós ganhamos.
+대체로 | d | em geral | 대체로 좋습니다=좋다. | Em geral está bom.
+주로 | d | principalmente | 주로 책을=책 읽습니다=읽다. | Leio principalmente livros.
+감히 | d | ousar, atrever-se a | 감히 말하지=말하다 못했습니다=못하다. | Não ousou falar.
+주먹 | s | punho | 주먹이=주먹 큽니다=크다. | O punho é grande.
+환자 | s | paciente, doente | 의사가=의사 환자를=환자 봅니다=보다. | O médico atende o paciente.
+범 | s | tigre | 산에=산 범이=범 있습니다=있다. | Há um tigre na montanha. | 호랑이 também existe; nos provérbios, é 범.
+벌레 | s | inseto, bicho | 벌레가=벌레 있습니다=있다. | Há um inseto.
+벽 | s | parede | 벽이=벽 높습니다=높다. | A parede é alta.
+파다 | v | cavar | 땅을=땅 팝니다=파다. | Cavo a terra.
+우물 | s | poço | 우물을=우물 팠습니다=파다. | Cavaram um poço.
+굴 | s | toca, caverna | 범의=범 굴입니다=굴. | É a toca do tigre.
+속담 | s | provérbio | 속담을=속담 배웁니다=배우다. | Aprendemos provérbios.
+넘어지다 | v | cair, tombar | 아이가=아이 넘어졌습니다=넘어지다. | A criança caiu.
+다치다 | v | machucar-se | 무릎을=무릎 다쳤습니다=다치다. | Machuquei o joelho.
+여우 | s | raposa | 여우가=여우 나왔습니다=나오다. | Apareceu uma raposa.
 
 # Leitura 15
 공연하다 | v | apresentar-se, atuar | 극장에서=극장 공연합니다=공연하다. | Apresentam-se no teatro.
@@ -1416,6 +1591,36 @@
 막다 | v | impedir, bloquear | 길을=길 막습니다=막다. | Bloqueia o caminho.
 다짐하다 | v | prometer com firmeza | 승리를=승리 다짐합니다=다짐하다. | Promete a vitória.
 경이적 | s | admirável, assombroso | 경이적인=경이적 성과입니다=성과. | É um resultado assombroso.
+
+# Vida e livros 6
+자꾸 | d | toda hora, sem parar | 아이가=아이 자꾸 웁니다=울다. | A criança chora toda hora.
+피하다 | v | evitar, fugir de | 위험을=위험 피했습니다=피하다. | Evitou o perigo.
+언어 | s | língua, linguagem | 언어를=언어 연구합니다=연구하다. | Pesquisa a linguagem.
+삼촌 | s | tio (irmão do pai) | 삼촌은=삼촌 군인입니다=군인. | Meu tio é militar.
+실패하다 | v | fracassar | 한번 실패했습니다=실패하다. | Fracassou uma vez.
+진달래 | s | azaleia | 진달래가=진달래 피였습니다=피. | As azaleias floresceram.
+골짜기 | s | vale | 골짜기에=골짜기 물이=물 흐릅니다=흐르다. | Corre água no vale.
+활짝 | d | bem aberto, de todo | 꽃이=꽃 활짝 피였습니다=피. | As flores se abriram por completo.
+널리 | d | amplamente | 널리 알려졌습니다=알리다. | Ficou amplamente conhecido.
+주인공 | s | protagonista | 소설의=소설 주인공입니다=주인공. | É o protagonista do romance.
+결합하다 | v | combinar, unir | 리론과=리론 실천을=실천 결합합니다=결합하다. | Unem teoria e prática.
+비판하다 | v | criticar | 잘못을=잘못 비판합니다=비판하다. | Critica o erro.
+놈 | s | sujeito, tipo (pejorativo) | 저놈을=놈 잡으십시오=잡다! | Peguem aquele sujeito! | Palavra ofensiva, comum em romances e textos de guerra. Reconheça, mas não use.
+병 | s | doença; garrafa | 병을=병 고칩니다=고치다. | Cura a doença.
+곰 | s | urso | 곰이=곰 큽니다=크다. | O urso é grande.
+시내물 | s | riacho | 시내물이=시내물 맑습니다=맑다. | O riacho é limpo. | No Sul, 시냇물.
+구멍 | s | buraco | 벽에=벽 구멍이=구멍 있습니다=있다. | Há um buraco na parede.
+무너지다 | v | desabar | 벽이=벽 무너졌습니다=무너지다. | A parede desabou.
+끓다 | v | ferver | 물이=물 끓습니다=끓다. | A água está fervendo.
+씹다 | v | mastigar | 고기를=고기 씹습니다=씹다. | Mastigo a carne.
+떡 | s | bolo de arroz (ttŏk) | 떡을=떡 먹습니다=먹다. | Como ttŏk.
+벌 | s | abelha | 벌이=벌 꽃에=꽃 왔습니다=오다. | A abelha veio à flor.
+나비 | s | borboleta | 나비가=나비 많습니다=많다. | Há muitas borboletas.
+웃사람 | s | pessoa mais velha, superior | 웃사람을=웃사람 존경합니다=존경하다. | Respeito os mais velhos. | No Sul, 윗사람.
+양보하다 | v | ceder | 자리를=자리 양보했습니다=양보하다. | Cedi o lugar.
+사과하다 | v | pedir desculpas | 동생에게=동생 사과했습니다=사과하다. | Pedi desculpas ao meu irmão.
+칭찬하다 | v | elogiar | 선생님이=선생님 칭찬했습니다=칭찬하다. | O professor elogiou.
+거짓말 | s | mentira | 거짓말을=거짓말 하지=하다 마십시오=마시다. | Não minta.
 
 # Leitura 26
 잡지 | s | revista | 잡지를=잡지 삽니다=사다. | Compro uma revista.

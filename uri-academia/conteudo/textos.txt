@@ -102,3 +102,27 @@ N | 대학창립=창립 70돐에=돐 즈음하여=즈음하다 공연이=공연 
 N | 공연에는=공연 대학의=대학 선생들과=선생 학생들이=학생 참가하였다=참가하다. | Participaram professores e estudantes da universidade.
 N | 다른=다르다 나라에서=나라 온=오다 대표단도=대표단 공연을=공연 보았다=보다. | Uma delegação vinda de outro país também assistiu à apresentação.
 N | 대표단은=대표단 두=둘 나라사이의=나라 친선을=친선 강화하는것이=강화하다 필요하다고=필요하다 말하였다=말하다. | A delegação disse que é necessário fortalecer a amizade entre os dois países.
+
+= Provérbios 1: aprender e persistir | O que ensina 첫술에 배 부를가? | Que nada fica pronto de uma vez | Que é preciso comer devagar | Que a primeira colherada é a melhor
+N | 첫술에=첫술 배 부를가=부르다? | A primeira colherada enche a barriga? (Nada dá resultado logo de início: continue.)
+N | 하나를=하나 알아야=알다 열을=열 안다. | Só quem sabe um sabe dez. (O saber se constrói passo a passo.)
+N | 열번=번 찍어서=찍다 안넘어가는=넘어가다 나무가=나무 없다. | Não há árvore que não caia com dez machadadas. (A persistência vence.)
+N | 우물을=우물 파도=파다 한 우물을=우물 파라=파다. | Se for cavar poço, cave um só. (Concentre-se numa coisa até o fim.)
+N | 고생끝에=고생 락이=락 온다=오다. | No fim do sofrimento vem a alegria.
+N | 눈에=눈 익어도=익다 손에=손 설다. | Familiar aos olhos, estranho às mãos. (Ver não basta: é preciso praticar.)
+
+= Provérbios 2: prudência e coragem | O que quer dizer 바람벽에도 귀가 있다? | Cuidado com o que se fala | A casa é velha | O vento faz barulho
+N | 급히 먹는=먹다 밥이=밥 목이=목 멘다=메다. | Arroz comido às pressas entala. (A pressa estraga o trabalho.)
+N | 가랑비에=가랑비 옷젖는줄=젖다 모른다=모르다. | Na garoa, ninguém nota que a roupa se molha. (Pequenas perdas somam muito.)
+N | 바람벽에도=바람벽 귀가=귀 있다. | Até a parede tem ouvidos.
+N | 세살적버릇이=버릇 여든까지=여든 간다=가다. | O hábito dos três anos vai até os oitenta.
+N | 범의=범 굴에=굴 가야=가다 범을=범 잡는다=잡다. | Só pega o tigre quem vai à toca do tigre. (Sem arriscar, nada se consegue.)
+N | 하늘이=하늘 무너져도=무너지다 솟아날=솟다 구멍이=구멍 있다. | Mesmo que o céu desabe, há um buraco por onde sair. (Sempre existe saída.)
+
+= Provérbios 3: as pessoas | O que o tigre deixa ao morrer, segundo o provérbio? | O couro | O nome | Os filhotes
+N | 길동무가=길동무 좋으면=좋다 먼길도=길 가깝다. | Com um bom companheiro de viagem, até o caminho longo fica perto.
+N | 물이=물 깊어야=깊다 고기가=고기 모인다=모이다. | Os peixes se juntam onde a água é funda. (Quem tem bom caráter atrai os outros.)
+N | 꽃이=꽃 향기로우면=향기롭다 벌과=벌 나비가=나비 온다=오다. | Se a flor é perfumada, vêm abelhas e borboletas.
+N | 하루강아지 범 무서운줄=무섭다 모른다=모르다. | Filhote de um dia não sabe que o tigre dá medo. (A inexperiência é atrevida.)
+N | 십년이면=년 강산이=강산 변한다=변하다. | Em dez anos, até os rios e as montanhas mudam.
+N | 범은=범 죽어서=죽다 가죽을=가죽 남기고=남기다 사람은=사람 죽어서=죽다 이름을=이름 남긴다=남기다. | O tigre morre e deixa o couro; a pessoa morre e deixa o nome.

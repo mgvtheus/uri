@@ -56,6 +56,29 @@ e | 동무를=동무 기다립니다=기다리다. | Espero um colega.
 q | 나는 사과___ 먹습니다. | 를 | 을 ; 가 | Eu como uma maçã.
 q | 아버지는 신문___ 봅니다. | 을 | 를 ; 이 | Meu pai lê o jornal.
 
+= Eu, você e nós | 저 / 나, 제 / 내, 너 / 네, 저희 / 우리
+t | Há dois "eus". 저 é humilde e vai com pessoas mais velhas, professores e desconhecidos. 나 vai com colegas e gente mais nova. O plural acompanha: 저희 (humilde) e 우리.
+t | Com 가 e com o sentido de "meu", a forma encurta: 저, 제가, 제; 나, 내가, 내; 너, 네가, 네.
+t | 너 ("você") só serve para crianças e amigos íntimos. Com os outros, use o nome com 동무, 동지 ou 선생님.
+x | 선생님, 내가 하겠습니다. | 선생님, 제가 하겠습니다. | Diante de alguém mais velho, o "eu" é 저, que vira 제 com 가.
+x | 저가 갑니다. | 제가 갑니다. | 저 + 가 tem forma própria: 제가.
+e | 선생님, 제가=저 읽겠습니다=읽다. | Professor, eu leio.
+e | 나는=나 내 책을=책 봅니다=보다. | Eu leio o meu livro.
+e | 저희 학교는=학교 큽니다=크다. | A nossa escola é grande. (humilde)
+q | 선생님, ___ 잘못입니다. (humilde) | 제 | 내 ; 네 | Professor, o erro é meu.
+q | ___가 갑니다. (entre amigos, "eu") | 내 | 나 ; 저 | Eu vou.
+
+= Este, esse e aquele | 이 / 그 / 저 + nome
+t | 이 é o que está perto de quem fala, 그 o que está perto de quem ouve ou o que já foi citado, e 저 o que está longe dos dois. É quase igual a "este, esse, aquele".
+t | Lugares seguem a mesma série: 여기, 거기, 저기. Coisas também: 이것, 그것, 저것, sempre coladas.
+t | Na conversa, 이것은 encurta para 이건, e 그것이 para 그게.
+x | 이 것은 책입니다. | 이것은 책입니다. | 것 vem colado a 이, 그 e 저.
+e | 이 책은=책 어렵습니다=어렵다. | Este livro é difícil.
+e | 저기에=저기 저 사람이=사람 있습니다=있다. | Aquela pessoa está ali.
+e | 그것은=그것 무엇입니까=무엇? | O que é isso (que está com você)?
+q | ___ 산은 높습니다. (longe dos dois) | 저 | 이 ; 그 | Aquela montanha é alta.
+q | ___에 앉으십시오. (perto de quem fala) | 여기 | 저기 ; 거기 | Sente-se aqui.
+
 = O estilo formal | verbo + ㅂ니다 / 습니다 (Aula 15)
 t | É o estilo educado mais usado no Norte em público, com desconhecidos e em aula. Tire 다 do verbo: depois de vogal, ㅂ니다 (가다, 갑니다); depois de consoante, 습니다 (먹다, 먹습니다).
 t | Se a raiz termina em ㄹ, ele cai: 살다, 삽니다. Na pergunta, 다 vira 까.
@@ -119,6 +142,19 @@ e | 지금 세시입니다=시. | São três horas.
 q | 책이 ___권 있습니다. (2) | 두 | 둘 ; 이 | Há dois livros.
 q | 아들은 ___살입니다. (3) | 세 | 셋 ; 삼 | Meu filho tem três anos.
 
+= Meses, aniversários e ordem | 한달, 두달, 석달, 넉달; 첫째, 둘째, 셋째
+t | 셋 e 넷 mudam mais uma vez diante de alguns contadores. Com 달 (meses de duração), diz-se 석달 e 넉달. Com a maioria dos outros, 세 e 네.
+t | Vinte é 스물, mas antes de contador vira 스무: 스무살, 스무개. Vinte e um volta a 스물한: 스물한살.
+t | Para a ordem, junte 째: 첫째, 둘째, 셋째. "Primeiro" não é 하나째.
+t | Os números nativos vão até 99. Na fala, os livros escolares de Pyongyang mandam ler 19살 como 열아홉살, não 십구살.
+x | 세달 | 석달 | Com 달, três é 석.
+x | 스물살 | 스무살 | Antes do contador, 스물 perde o ㄹ.
+e | 석달=달 공부했습니다=공부하다. | Estudei três meses.
+e | 동생은=동생 스무살입니다=살. | Meu irmão mais novo tem vinte anos.
+e | 둘째 문제가=문제 어렵습니다=어렵다. | A segunda questão é difícil.
+q | 평양에서 ___달 살았습니다. (4) | 넉 | 네 ; 넷 | Morei quatro meses em Pyongyang.
+q | 나는 ___살입니다. (20) | 스무 | 스물 ; 이십 | Tenho vinte anos.
+
 = Datas, minutos e dinheiro | 일, 이, 삼 + 년, 월, 일, 분, 원 (Aula 20)
 t | Os números de origem chinesa são: 일, 이, 삼, 사, 오, 륙, 칠, 팔, 구, 십. Cem é 백, mil é 천, dez mil é 만.
 t | Use-os para datas, minutos, dinheiro e números grandes. Em geral se escrevem em algarismos: 2026년 3월 10일.
@@ -144,6 +180,44 @@ q | 나는 학교___ 갑니다. | 에 | 에서 ; 가 | Eu vou à escola.
 q | 식당___ 점심을 먹습니다. | 에서 | 에 ; 가 | Almoço no restaurante.
 q | 어머니는 집___ 있습니다. | 에 | 에서 ; 을 | Minha mãe está em casa.
 
+= Para alguém e de alguém | 에게 / 께 / 에게서
+t | "Dar a alguém" usa 에게 com pessoas e animais. Com coisas e lugares, é 에. Com quem se respeita, 께.
+t | "Receber ou aprender de alguém" é 에게서.
+t | Com 께 o verbo "dar" também muda: 주다 vira 드리다.
+x | 학교에게 편지를 보냅니다. | 학교에 편지를 보냅니다. | 에게 é só para pessoas e animais.
+x | 선생님에게 책을 줍니다. | 선생님께 책을 드립니다. | Para alguém respeitado, 께 e 드리다.
+e | 동생에게=동생 책을=책 줍니다=주다. | Dou um livro ao meu irmão.
+e | 어머니께=어머니 편지를=편지 씁니다=쓰다. | Escrevo uma carta à minha mãe.
+e | 형님에게서=형님 노래를=노래 배웁니다=배우다. | Aprendo a canção com meu irmão mais velho.
+q | 동무___ 사과를 주었습니다. | 에게 | 에 ; 에서 | Dei uma maçã ao colega.
+q | 선생님___ 꽃을 드렸습니다. (respeito) | 께 | 에 ; 에게서 | Dei flores ao professor.
+q | 누나___ 조선말을 배웠습니다. | 에게서 | 에게 ; 에 | Aprendi coreano com minha irmã.
+
+= Com quê, com quem, para onde | (으)로 e 와 / 과
+t | (으)로 diz o meio (뻐스로, "de ônibus"), o instrumento (연필로, "a lápis") e a direção (학교로, "rumo à escola"). Depois de vogal ou ㄹ, 로; depois das outras consoantes, 으로.
+t | 와/과 liga nomes ("e") e também é "com": 동무와 함께. Atenção: aqui a regra parece trocada, pois 와 vem depois de vogal e 과 depois de consoante.
+t | Na conversa, 하고 faz o mesmo papel de 와/과.
+x | 연필으로 씁니다. | 연필로 씁니다. | Depois de ㄹ é 로, sem 으.
+x | 책와 연필 | 책과 연필 | Depois de consoante, 과.
+e | 학교에=학교 뻐스로=뻐스 갑니다=가다. | Vou à escola de ônibus.
+e | 동무와=동무 함께 공부합니다=공부하다. | Estudo com um colega.
+e | 빵과=빵 물을=물 샀습니다=사다. | Comprei pão e água.
+q | 이름을 연필___ 쓰십시오. | 로 | 으로 ; 에 | Escreva o nome a lápis.
+q | 나는 어머니___ 함께 갑니다. | 와 | 과 ; 를 | Vou com a minha mãe.
+q | 왼쪽___ 가십시오. | 으로 | 로 ; 에게 | Vá para a esquerda.
+
+= Também, só, desde, até, cada | 도 / 만 / 부터 / 까지 / 마다
+t | Essas partículas acrescentam um sentido: 도 "também" (com negação, "nem"), 만 "só", 부터 "desde", 까지 "até", 마다 "cada, todo".
+t | 도 e 만 ocupam o lugar de 이/가 e 을/를: diz-se 나도 갑니다, e não 나가도. Com 에 e 에서, elas somam: 학교에도.
+t | Na escrita você verá também 마저 e 조차 ("até mesmo") e 커녕 ("longe de, quanto mais").
+x | 나는도 갑니다. | 나도 갑니다. | 도 substitui 은/는.
+e | 나도=나 학생입니다=학생. | Eu também sou estudante.
+e | 아침부터=아침 저녁까지=저녁 일합니다=일하다. | Trabalho de manhã até a noite.
+e | 날마다=날 신문을=신문 읽습니다=읽다. | Leio o jornal todos os dias.
+q | 물___ 마셨습니다. (só) | 만 | 도 ; 까지 | Só bebi água.
+q | 한시___ 세시까지 공부합니다. | 부터 | 까지 ; 마다 | Estudo da uma às três.
+q | 동생___ 왔습니다. (também) | 도 | 만 ; 부터 | Meu irmão também veio.
+
 = Falar do passado | 았 / 었 / 였 + 습니다
 t | Se a última vogal da raiz é ㅏ ou ㅗ, use 았 (받다, 받았습니다). Nas outras, 었 (먹다, 먹었습니다). Vogais se juntam: 가다, 갔습니다; 보다, 보았습니다 ou 봤습니다; 배우다, 배웠습니다.
 t | 하다 vira 하였습니다, ou 했습니다 na fala.
@@ -156,6 +230,20 @@ e | 일요일에=일요일 집에서=집 쉬였습니다=쉬다. | No domingo de
 q | 어제 책을 ___. (읽다) | 읽었습니다 | 읽습니다 ; 읽았습니다 | Ontem li um livro.
 q | 딸이 의사가 ___. (되다) | 되였습니다 | 되았습니다 ; 됩니다 | Minha filha virou médica.
 q | 우리는 공원에 ___. (가다) | 갔습니다 | 가었습니다 ; 갑니다 | Nós fomos ao parque.
+
+= Raízes que mudam | 듣다, 들어요; 덥다, 더워요; 짓다, 지어요; 부르다, 불러요
+t | Alguns verbos trocam o fim da raiz quando a terminação começa por vogal. Diante de consoante (다, 고, 지, 습니다) nada muda: 듣습니다, 덥습니다.
+t | ㄷ vira ㄹ: 듣다, 들어요; 걷다, 걸어요; 묻다, 물어요. ㅂ vira 우: 덥다, 더워요; 춥다, 추워요.
+t | ㅅ some: 짓다, 지어요; 낫다, 나아요. E em 르 entra outro ㄹ: 부르다, 불러요; 빠르다, 빨라요; 모르다, 몰라요.
+t | Marca do Norte: com ㅏ ou ㅗ na raiz, ㅂ vira 와. Escreve-se 고마와요, 아름다와요, 가까와요; no Sul, 고마워요, 아름다워요, 가까워요.
+x | 노래를 듣었습니다. | 노래를 들었습니다. | 듣다 troca ㄷ por ㄹ antes de vogal.
+x | 고마워요 (no Norte) | 고마와요 | A vogal ㅏ da raiz pede 와 na norma do Norte.
+e | 음악을=음악 들었습니다=듣다. | Ouvi música.
+e | 어제는=어제 매우 추웠습니다=춥다. | Ontem fez muito frio.
+e | 나는=나 몰랐습니다=모르다. | Eu não sabia.
+q | 우리는 노래를 ___. (부르다, passado) | 불렀습니다 | 부렀습니다 ; 부르었습니다 | Nós cantamos.
+q | 학교까지 ___. (걷다, passado) | 걸었습니다 | 걷었습니다 ; 거었습니다 | Andei até a escola.
+q | 여름은 ___. (덥다, conversa) | 더워요 | 덥어요 ; 덥워요 | O verão é quente.
 
 = Negar uma ação | 안 / 못 + verbo, ou verbo + 지 않다 / 지 못하다
 t | 안 nega a ação por escolha ou fato. 못 diz que não foi possível. No Norte, os dois vêm colados ao verbo: 안갑니다, 못갑니다.
@@ -180,6 +268,29 @@ e | 조선말을=조선말 배우고싶습니다=배우다. | Quero aprender cor
 q | 물을 ___. (마시다) | 마시고싶습니다 | 마십시오 ; 마셨습니다 | Quero beber água.
 q | 무엇을 ___? (먹다) | 먹고싶습니까 | 먹고싶습니다 ; 먹었습니까 | O que você quer comer?
 
+= Ir para fazer, pretender fazer | (으)러 / (으)려고
+t | (으)러 diz para que se vai ou se vem. Só combina com verbos de movimento: 가다, 오다, 떠나다, 나가다.
+t | (으)려고 diz a intenção e combina com qualquer verbo. 려고 합니다 significa "pretendo, vou".
+t | Os livros escolares do Norte dão um teste: se dá para pôr 고 no fim, é 려; se o verbo seguinte é de movimento, é 러.
+x | 책을 사려 갑니다. | 책을 사러 갑니다. | Com 가다, o objetivo é 러.
+x | 공부하러 합니다. | 공부하려고 합니다. | Com 하다, a intenção é 려고.
+e | 점심을=점심 먹으러=먹다 갑니다=가다. | Vou almoçar.
+e | 조선말을=조선말 배우려고=배우다 합니다=하다. | Pretendo aprender coreano.
+e | 동무를=동무 만나러=만나다 왔습니다=오다. | Vim encontrar um colega.
+q | 책을 사___ 상점에 갑니다. | 러 | 려고 ; 면 | Vou à loja comprar um livro.
+q | 래일 떠나___ 합니다. | 려고 | 러 ; 지만 | Pretendo partir amanhã.
+
+= Ter de, dever | 아야 / 어야 / 여야 + 하다
+t | "Preciso ir" se diz 가야 합니다, ao pé da letra "só indo é que serve". A vogal segue a regra do passado: 가야, 먹어야, 하여야 (ou 해야).
+t | 되다 no lugar de 하다 dá o mesmo sentido. "Não pode" é (으)면 안됩니다: 가면 안됩니다.
+t | Nos jornais e lemas aparece muito: 하여야 한다, "é preciso".
+x | 가야 있습니다. | 가야 합니다. | A obrigação se fecha com 하다.
+e | 나는=나 공부하여야=공부하다 합니다=하다. | Eu preciso estudar.
+e | 약을=약 먹어야=먹다 합니다=하다. | É preciso tomar o remédio.
+e | 여기에서=여기 사진을=사진 찍으면=찍다 안됩니다=안되다. | Não se pode tirar fotos aqui.
+q | 지금 ___ 합니다. (가다) | 가야 | 가서 ; 가면 | Preciso ir agora.
+q | 책을 많이 ___ 합니다. (읽다) | 읽어야 | 읽아야 ; 읽으면 | É preciso ler muitos livros.
+
 = O que está acontecendo | verbo + 고있다
 t | 고있다 equivale ao nosso "estar fazendo". Escreve-se junto: 읽고있습니다.
 t | O presente simples também pode ter esse sentido. Use 고있다 para destacar que está em curso.
@@ -190,6 +301,17 @@ e | 지금 무엇을=무엇 하고있습니까=하다? | O que você está fazen
 e | 로동자들이=로동자 새 거리를=거리 건설하고있다=건설하다. | Os operários estão construindo uma nova avenida.
 q | 할머니가 신문을 ___. (agora, em curso) | 보고있습니다 | 보고싶습니다 ; 보았습니다 | Minha avó está lendo o jornal.
 q | 지금 비가 ___. (agora, em curso) | 오고있습니다 | 왔습니다 ; 오고싶습니다 | Está chovendo agora.
+
+= Verbos que ajudam outros verbos | 아 / 어 + 주다, 보다, 버리다, 놓다
+t | Depois de 아/어, certos verbos perdem o sentido próprio e dão um tom à ação. No Norte, escrevem-se colados.
+t | 주다: fazer por alguém (읽어주다, ler para alguém). 보다: experimentar (먹어보다, provar). 버리다: acabar de vez (잊어버리다, esquecer por completo).
+t | 놓다 e 두다: deixar feito (써놓다, deixar escrito). 내다: conseguir até o fim (이겨내다). 가다 e 오다: mudança que segue (밝아오다, ir clareando).
+x | 읽어 주십시오. | 읽어주십시오. | Na norma do Norte, o auxiliar vem colado.
+e | 이 글을=글 읽어주십시오=읽다. | Leia este texto para mim, por favor.
+e | 조선음식을=음식 먹어보았습니다=먹다. | Provei comida coreana.
+e | 단어를=단어 잊어버렸습니다=잊다. | Esqueci completamente a palavra.
+q | 이 문제를 가르쳐___. (favor) | 주십시오 | 버리십시오 ; 놓았습니다 | Ensine-me esta questão, por favor.
+q | 이 옷을 입어___. (experimentar) | 보십시오 | 버리십시오 ; 갑니다 | Experimente esta roupa.
 
 = E, mas | 고 e 지만
 t | 고 liga duas ações ou qualidades: "e". 지만 liga ideias opostas: "mas". Os dois se juntam à raiz, sem pausa.
@@ -212,6 +334,18 @@ e | 상점에=상점 가서=가다 빵을=빵 샀습니다=사다. | Fui à loja
 q | 감기에 ___ 학교에 못갔습니다. (걸리다) | 걸려서 | 걸렸어서 ; 걸리지만 | Peguei um resfriado e não pude ir à escola.
 q | 값이 ___ 안샀습니다. (비싸다) | 비싸서 | 비쌌어서 ; 비싸지 | Não comprei porque era caro.
 
+= Porque: três outras formas | (으)니까 / 기때문에 / (으)므로
+t | (으)니까, ou só (으)니, dá a razão e pode vir antes de pedido ou convite, o que 아서 não pode: 비가 오니까 집에 갑시다.
+t | 기때문에 é "porque" mais explícito, colado à raiz: 바쁘기때문에. Com nome: 비때문에, "por causa da chuva".
+t | (으)므로 é da escrita formal e das notícias. Cuidado com o parecido (으)ㅁ으로, que significa "por meio de".
+x | 시간이 없어서 빨리 갑시다. | 시간이 없으니까 빨리 갑시다. | Antes de convite, a razão vai com 니까.
+x | 바쁘기 때문에 | 바쁘기때문에 | 때문 vem colado na norma do Norte.
+e | 비가=비 오니까=오다 집에=집 있읍시다=있다. | Como está chovendo, vamos ficar em casa.
+e | 일이=일 많기때문에=많다 못갑니다=가다. | Não posso ir porque tenho muito trabalho.
+e | 문제가=문제 중요하므로=중요하다 회의를=회의 진행한다=진행하다. | Como a questão é importante, realiza-se uma reunião.
+q | 날씨가 좋___ 공원에 갑시다. | 으니까 | 아서 ; 지만 | Já que o tempo está bom, vamos ao parque.
+q | 병___ 학교에 못갔습니다. | 때문에 | 니까 ; 므로 | Não pude ir à escola por causa da doença.
+
 = Se, quando | (으)면
 t | Depois de vogal ou ㄹ, 면; depois de consoante, 으면. Serve para "se" e para "quando" em geral.
 x | 비가 온면 | 비가 오면 | Junta-se direto à raiz: 오 + 면.
@@ -220,6 +354,17 @@ e | 봄이=봄 오면=오다 꽃이=꽃 핍니다=피다. | Quando chega a prima
 e | 모르면=모르다 물어보십시오=물어보다. | Se não souber, pergunte.
 q | 배고프___ 이 빵을 먹으십시오. | 면 | 으면 ; 지만 | Se estiver com fome, coma este pão.
 q | 날씨가 좋___ 바다가에 갑시다. | 으면 | 면 ; 고 | Se o tempo estiver bom, vamos à praia.
+
+= Ou isto, ou aquilo | 거나 / 든지
+t | 거나 liga duas opções: "ou". Junta-se direto à raiz: 책을 읽거나 음악을 듣습니다.
+t | 든지 significa "seja qual for". Repetido, é "quer... quer...": 비가 오든지 눈이 오든지. Com palavras de pergunta: 누구든지 (qualquer um), 언제든지 (a qualquer hora), 무엇이든지 (qualquer coisa).
+t | Não troque 든지 (escolha) por 던지, que olha para o passado.
+x | 누구던지 할수 있습니다. | 누구든지 할수 있습니다. | Escolha livre é 든지. 던 é do passado.
+e | 일요일에는=일요일 책을=책 읽거나=읽다 음악을=음악 듣습니다=듣다. | Aos domingos leio ou ouço música.
+e | 언제든지=언제 오십시오=오다. | Venha a qualquer hora.
+e | 비가=비 오든지=오다 눈이=눈 오든지=오다 갑니다=가다. | Vou, quer chova, quer neve.
+q | 저녁에는 신문을 보___ 산보를 합니다. | 거나 | 던지 ; 니까 | À noite leio o jornal ou passeio.
+q | 누구___ 배울수 있습니다. | 든지 | 던지 ; 거나 | Qualquer um pode aprender.
 
 = Poder, conseguir | (으)ㄹ수 있다 / 없다
 t | Significa "há possibilidade de". 수 vem colado à palavra anterior, e 있다 ou 없다 fica separado: 할수 있습니다.
@@ -253,6 +398,29 @@ e | 동지께서=동지 학교에=학교 오시였다=오다. | O camarada veio 
 q | 할머니___ 오십니다. | 께서 | 에게 ; 를 | Minha avó está vindo.
 q | 선생님은 언제 ___? (가다, respeito) | 가십니까 | 갑시다 ; 갔습니다 | Quando o senhor vai, professor?
 
+= Conversar em Pyongyang | 자요 / 라요 / 지요 / 군요
+t | Além de 아요/어요, a conversa do Norte tem finais próprios: 자요 convida (가자요, "vamos!") e 라요 pede ou orienta (들어오라요, "entre!"). No Sul, quase não se ouvem.
+t | 지요 busca concordância, "não é?": 좋지요? E 군요 mostra descoberta, "olha só": 왔군요!
+t | São formas de intimidade respeitosa. Com desconhecidos, em público e em ocasiões formais, os livros escolares mandam usar ㅂ니다, ㅂ시다 e 십시오.
+x | (a um desconhecido) 앉으라요. | 앉으십시오. | Com quem não se conhece, o formal.
+e | 우리 함께 가자요=가다. | Vamos juntos!
+e | 날씨가=날씨 좋지요=좋다? | O tempo está bom, não é?
+e | 동무가=동무 왔군요=오다! | Ah, você veio!
+q | 함께 노래를 부르___. (convite entre conhecidos) | 자요 | 군요 ; 지요 | Vamos cantar juntos!
+q | 꽃이 피였___! (descoberta) | 군요 | 자요 ; 라요 | Olha, as flores abriram!
+
+= Os cinco graus de tratamento | ㅂ니다, 아요, 오, 네, 다
+t | O fim do verbo diz como você trata quem ouve. Os livros escolares do Norte separam cinco graus. No topo, ㅂ니다 e 십시오 (respeito máximo). Depois, 아요 e 세요 (respeito leve).
+t | Entre iguais há dois: 오 ou 소, mais oficial (보오, 있소), e 네, 나, 게, mais íntimo e em geral de adultos (가네, 가게). São comuns em romances e filmes.
+t | Para gente mais nova: 다, 니, 냐, 아라, 자 (간다, 가니?, 가거라, 가자).
+t | O respeito por quem ouve (final) e por quem é citado (시) são independentes: a uma criança se diz 할아버지께서 오시였다.
+x | 선생님, 어디 가니? | 선생님, 어디 가십니까? | 니 é só para quem é mais novo ou muito íntimo.
+e | 어디 가오=가다? | Aonde vai? (entre adultos, oficial)
+e | 어서 오게=오다. | Venha logo. (adulto a um mais novo ou igual)
+e | 무엇을=무엇 하니=하다? | O que você está fazendo? (a uma criança)
+q | 할아버지, 어디 ___? | 가십니까 | 가니 ; 가나 | Vovô, aonde o senhor vai?
+q | 영철아, 빨리 ___! (a uma criança) | 오너라 | 오십시오 ; 옵니까 | Yŏngchŏl, venha logo!
+
 = A frase que descreve o nome | 는 / ㄴ / ㄹ + nome
 t | Em português, a descrição vem depois: "o livro que eu leio". Em coreano, vem antes: 내가 읽는 책.
 t | Com verbos: 는 para o presente (읽는 책), ㄴ/은 para o passado (읽은 책), ㄹ/을 para o futuro (읽을 책).
@@ -265,6 +433,17 @@ e | 래일 할=하다 일이=일 많습니다=많다. | Há muito trabalho para 
 q | 저기에서 책을 ___ 사람은 누구입니까? (읽다, agora) | 읽는 | 읽은 ; 읽을 | Quem é a pessoa que está lendo ali?
 q | ___ 나라입니다. (아름답다) | 아름다운 | 아름답는 ; 아름다울 | É um país bonito.
 q | 어제 ___ 사람은 의사입니다. (만나다) | 만난 | 만나는 ; 만날 | A pessoa que encontrei ontem é médica.
+
+= O que se costumava fazer | verbo + 던 + nome
+t | 던 descreve um nome com algo que durava ou se repetia no passado, ou que ficou pela metade: 가던 사람, "a pessoa que ia indo".
+t | Compare: 읽은 책 é o livro que li (terminado). 읽던 책 é o livro que eu estava lendo. 읽는 책 é o que leio agora, e 읽을 책, o que vou ler.
+t | Com 았/었 fica mais distante no tempo: 살았던 집, "a casa em que se morou".
+x | 어제 읽는 책 | 어제 읽던 책 | O que estava em curso no passado pede 던.
+e | 이것은=이것 내가=나 읽던=읽다 책입니다=책. | Este é o livro que eu estava lendo.
+e | 우리가=우리 살던=살다 집은=집 작았습니다=작다. | A casa em que morávamos era pequena.
+e | 어머니가=어머니 부르던=부르다 노래입니다=노래. | É a canção que minha mãe cantava.
+q | 어제 ___ 일을 오늘 끝냅니다. (하다, ficou pela metade) | 하던 | 할 ; 하는 | Termino hoje o trabalho que eu fazia ontem.
+q | 이것은 아버지가 ___ 노래입니다. (부르다, costumava) | 부르던 | 부를 ; 부르는것 | Esta é a canção que meu pai cantava.
 
 = Ao mesmo tempo | verbo + (으)며 / (으)면서
 t | Ligam duas ações feitas juntas, como "cantando" em "vai cantando". Depois de vogal ou ㄹ, 며 e 면서; depois de consoante, 으며 e 으면서.
@@ -286,6 +465,17 @@ e | 바빠도=바쁘다 매일 공부합니다=공부하다. | Estudo todo dia, 
 q | 날씨가 추___ 밖에서 놉니다. | 워도 | 우면 ; 워서 | Brincam lá fora mesmo com frio.
 q | 시간이 없___ 신문을 읽습니다. | 어도 | 아도 ; 으면 | Leio o jornal mesmo sem tempo.
 
+= Até, quanto mais, de modo que | 게 / 도록 / (으)ㄹ수록
+t | 게 transforma um adjetivo em advérbio: 크게 (em tamanho grande), 재미있게 (de modo interessante). Com 되다, "passar a": 알게 되였다.
+t | 도록 marca até que ponto ou com que fim: 밤이 깊도록, "até tarde da noite".
+t | (으)ㄹ수록 é "quanto mais..., mais...": 볼수록 아름답다.
+x | 재미있는 읽었습니다. | 재미있게 읽었습니다. | Antes de verbo, o adjetivo pede 게.
+e | 글을=글 크게=크다 쓰십시오=쓰다. | Escreva em letras grandes.
+e | 밤이=밤 깊도록=깊다 공부했습니다=공부하다. | Estudei até tarde da noite.
+e | 이 노래는=노래 들을수록=듣다 좋습니다=좋다. | Quanto mais ouço esta canção, mais gosto.
+q | 책을 재미있___ 읽었습니다. | 게 | 는 ; 고 | Li o livro com interesse.
+q | 조선말은 배울___ 재미있습니다. | 수록 | 도록 ; 수 | Quanto mais se aprende coreano, mais interessante fica.
+
 = Transformar ação em coisa | 는것 / ㄴ것 / ㄹ것
 t | 것 ("coisa") transforma uma frase em nome: 읽는것 é "ler" ou "o que se lê". No Norte, vem colado: 먹는것, 아는것.
 t | Depois dele entram as partículas: 읽는것을 좋아합니다 (gosto de ler).
@@ -297,6 +487,28 @@ e | 단어를=단어 외우는것이=외우다 어렵습니다=어렵다. | Deco
 q | 나는 책을 읽___ 좋아합니다. | 는것을 | 은수를 ; 지를 | Eu gosto de ler livros.
 q | 여기에서 ___ 무엇입니까? (팔다, agora) | 파는것은 | 팔은것은 ; 팔수는 | O que se vende aqui?
 
+= Nomes feitos de verbos | verbo + 기 / (으)ㅁ
+t | 기 dá nome à atividade: 읽기 (leitura), 듣기 (escuta), 쓰기 (escrita). Aparece muito antes de 쉽다, 어렵다 e 시작하다: 배우기 쉽다, "fácil de aprender".
+t | (으)ㅁ dá nome ao fato ou ao resultado: 웃음 (riso), 기쁨 (alegria), 배움 (o aprender). Também encerra avisos escritos: 회의가 있음.
+t | Nas notícias, 함으로써 quer dizer "ao fazer, por meio de fazer".
+x | 만듬 | 만듦 | Raiz em ㄹ guarda o ㄹ: 만들다, 만듦.
+e | 조선말은=조선말 배우기=배우다 쉽습니다=쉽다. | Coreano é fácil de aprender.
+e | 비가=비 오기=오다 시작했습니다=시작하다. | Começou a chover.
+e | 아이의=아이 웃음을=웃음 좋아합니다=좋아하다. | Gosto do riso das crianças.
+q | 이 글은 읽___ 어렵습니다. | 기 | 음 ; 는 | Este texto é difícil de ler.
+q | 눈이 오___ 시작했습니다. | 기 | 지 ; 음 | Começou a nevar.
+
+= Contar o que alguém disse | 다고 / 냐고 / 라고 / 자고 + 하다
+t | Para relatar uma fala, use a forma simples do verbo + 고: 간다고 합니다, "diz que vai". Adjetivos e passado: 좋다고, 갔다고.
+t | Pergunta: 느냐고 ou 는가고. Ordem: 라고 (가라고, "que vá"). Convite: 자고 (가자고, "que vamos"). Com nome: 이라고.
+t | Nas notícias, a fala vem entre 《 》 seguida de 고 말하였다, e 라고 부르다 é "chamar de".
+x | 좋는다고 합니다. | 좋다고 합니다. | Adjetivo não leva 는다.
+e | 동무는=동무 래일 온다고=오다 합니다=하다. | O colega diz que vem amanhã.
+e | 어머니가=어머니 빨리 오라고=오다 했습니다=하다. | Minha mãe disse para vir logo.
+e | 이 꽃을=꽃 목란이라고=목란 합니다=하다. | Esta flor se chama mongnan (magnólia).
+q | 날씨가 좋___ 합니다. | 다고 | 는다고 ; 자고 | Dizem que o tempo está bom.
+q | 동무들이 함께 가___ 했습니다. (convite) | 자고 | 다고 ; 냐고 | Os colegas disseram para irmos juntos.
+
 = Sobre e para | 에 대하여 / 에 대한 / 를 위하여 / 를 위한
 t | 에 대하여 significa "sobre, a respeito de" e vem antes de um verbo. 에 대한 tem o mesmo sentido, mas vem antes de um nome.
 t | 를 위하여 significa "para, em prol de" antes de verbo, e 를 위한 antes de nome. O par ...하여 / ...한 se repete em muitas expressões de jornal.
@@ -307,6 +519,39 @@ e | 경제에=경제 대한=대하다 담화를=담화 발표하였다=발표하
 q | 이것은 경제에 ___ 책입니다. | 대한 | 대하여 ; 대하고 | Este é um livro sobre economia.
 q | 선생님이 력사에 ___ 말하였다. | 대하여 | 대한 ; 대할 | O professor falou sobre história.
 q | 인민을 ___ 공연 | 위한 | 위하여 ; 위하고 | Apresentação para o povo.
+
+= Na qualidade de e por meio de | (으)로서 / (으)로써
+t | As duas soam quase iguais. (으)로서 diz o papel ou a condição: 학생으로서, "como estudante".
+t | (으)로써 diz o meio: 힘으로써, "por meio da força". A dica dos livros escolares do Norte é a origem: 써 vem de 쓰다, "usar".
+x | 선생님으로써 말합니다. | 선생님으로서 말합니다. | Falar "como professor" é papel, não meio.
+e | 의사로서=의사 말합니다=말하다. | Falo como médico.
+e | 학생으로서=학생 공부를=공부 잘해야=잘하다 합니다=하다. | Como estudante, é preciso estudar bem.
+e | 대화로써=대화 문제를=문제 해결합니다=해결하다. | Resolve-se a questão por meio do diálogo.
+q | 나는 기자로___ 왔습니다. | 서 | 써 ; 는 | Vim na qualidade de jornalista.
+q | 과학기술로___ 나라를 발전시킨다. | 써 | 서 ; 는 | Desenvolve-se o país por meio da ciência e da técnica.
+
+= Fazer alguém fazer, ser feito | 이 / 히 / 리 / 기 / 우, 시키다, 되다
+t | Um pedacinho no meio do verbo muda quem age: 먹다 (comer), 먹이다 (dar de comer); 읽다 (ler), 읽히다 (fazer ler); 보다 (ver), 보이다 (mostrar ou ser visto).
+t | Não há regra simples para saber qual pedaço entra: aprenda cada par como palavra.
+t | Com palavras em 하다: 되다 é "ser feito" (건설되다, ser construído) e 시키다 é "fazer" (발전시키다, desenvolver).
+t | Marca do Norte: a passiva dobra o pedaço, com 히우, 기우, 리우: 읽히우다 (ser lido), 쫓기우다 (ser perseguido). Os livros escolares pedem que se prefira a frase ativa.
+x | 거리가 건설하였다. | 거리가 건설되였다. | A rua não constrói: ela é construída, 되다.
+e | 어머니가=어머니 아이에게=아이 밥을=밥 먹입니다=먹다. | A mãe dá de comer à criança.
+e | 새 거리가=거리 건설되였다=건설되다. | Foi construída uma nova avenida.
+e | 경제를=경제 발전시킨다=발전. | Desenvolvem a economia.
+q | 새 학교가 건설___. | 되였다 | 하였다 ; 시켰다 | Foi construída uma nova escola.
+q | 나라의 경제를 발전___. | 시킨다 | 된다 ; 이다 | Desenvolvem a economia do país.
+
+= Palavras que andam em par | 만일...면, 결코...않다, 아마...것이다
+t | Certos advérbios avisam como a frase vai terminar. Reconhecê-los ajuda a acompanhar frases longas.
+t | 만일 ou 만약 ("se") pede 면. 결코, 절대로 e 전혀 pedem negação. 아마 ("talvez") pede suposição, como ㄹ것이다.
+t | 비록 e 아무리 ("por mais que") pedem 아도 ou 지만. 마치 ("como se") pede 처럼 ou 같다. 왜 pede pergunta.
+x | 나는 결코 잊겠습니다. | 나는 결코 잊지 않겠습니다. | 결코 só existe com negação.
+e | 만일 비가=비 오면=오다 집에=집 있겠습니다=있다. | Se chover, ficarei em casa.
+e | 아마 래일은=래일 눈이=눈 올것입니다=오다. | Amanhã talvez neve.
+e | 아무리 바빠도=바쁘다 공부합니다=공부하다. | Por mais ocupado que esteja, estudo.
+q | 만일 시간이 있___ 오십시오. | 으면 | 어도 ; 지만 | Se tiver tempo, venha.
+q | 나는 결코 잊지 ___. | 않겠습니다 | 하겠습니다 ; 있습니다 | Jamais esquecerei.
 
 = Por ocasião de | 에 즈음하여 / 을 기념하여
 t | Nas notícias, um evento costuma ser ligado a uma data: 창립 10돐에 즈음하여 é "por ocasião do 10º aniversário da fundação".
@@ -354,6 +599,56 @@ e | 녀성들이=녀성 회의에=회의 참가하였다=참가하다. | As mulh
 e | 래일 바다가에=바다가 갑시다=가다. | Vamos à praia amanhã.
 q | ___자들이 일합니다. (norma do Norte) | 로동 | 노동 ; 노돈 | Os operários trabalham.
 q | 여름에 ___을 갑니다. (norma do Norte) | 려행 | 여행 ; 녀행 | No verão vou viajar.
+
+= Juntar ou separar as palavras | 띄여쓰기
+t | A regra dos livros escolares do Norte: separe o que tem partícula ou terminação do que vem depois (평화의 노래), e separe classes diferentes (새 나라, 모든 학생).
+t | Junte o que forma uma ideia só: nomes seguidos sem partícula (사회주의건설, 조선사람), nomes dependentes (것, 수, 때문, 줄) e auxiliares (가고있다).
+t | Nomes próprios se juntam: 리은이. Endereços se separam a cada nível: 평양시 중구역 경림동.
+t | 우리 나라, "nosso país", fica separado, ao contrário do Sul, que escreve 우리나라.
+x | 우리나라 | 우리 나라 | Pronome e nome se separam.
+x | 학생 들이 | 학생들이 | 들 faz parte da palavra.
+e | 우리 나라는=나라 아름답습니다=아름답다. | O nosso país é bonito.
+e | 모든 학생들이=학생 공부합니다=공부하다. | Todos os alunos estudam.
+e | 그것은=그것 할수=하다 있는=있다 일입니다=일. | Isso é algo que dá para fazer.
+q | Qual está certo no Norte? ___ | 할수 있다 | 할 수 있다 ; 할수있다 | Dá para fazer.
+q | Qual está certo no Norte? ___ | 우리 나라 | 우리나라 ; 우 리나라 | Nosso país.
+
+= A melodia da palavra | 높이마루
+t | Na pronúncia de Pyongyang ensinada nas escolas, uma sílaba da palavra soa mais aguda. Não é mais forte nem mais longa: é mais alta.
+t | Com duas sílabas, quase sempre a primeira: 학생, 세상. Algumas fogem à regra e sobem na segunda, como 조선 e 바다.
+t | Com três sílabas, a do meio: 어머니 sobe em 머, 천리마 sobe em 리. Com quatro ou mais, a penúltima: 백발백중 sobe em 백.
+t | Isso se refere à palavra sozinha. Na frase, partículas e emoção mudam o desenho, então use a regra como ponto de partida e imite os áudios.
+x | 어머니 com a voz subindo no fim | 어머니 com 머 mais alto | Em palavras de três sílabas, sobe a do meio.
+e | 어머니가=어머니 오십니다=오다. | Minha mãe está vindo. (머 mais alto)
+e | 아버지는=아버지 로동자입니다=로동자. | Meu pai é operário. (버 e 동 mais altos)
+e | 학생이=학생 책을=책 읽습니다=읽다. | O estudante lê um livro. (학 mais alto)
+q | 아버지: a sílaba mais alta é ___. | 버 | 아 ; 지 | pai
+q | 학생: a sílaba mais alta é ___. | 학 | 생 ; as duas | estudante
+q | 소년단: a sílaba mais alta é ___. | 년 | 소 ; 단 | organização infantil (três sílabas)
+
+= Peças que formam palavras | 자, 원, 가, 장, 성, 적, 화
+t | Boa parte das palavras de jornal é feita de peças de origem chinesa. Quem conhece as peças adivinha palavras novas.
+t | Pessoas: 자 (로동자, operário; 기자, jornalista), 원 (교원, professor; 종업원, funcionário), 가 (혁명가, revolucionário; 작가, escritor), 장 (교장, diretor de escola; 위원장, presidente de comitê).
+t | Ideias: 성 é "-dade" (중요성, importância), 적 é "-ico, -al" (력사적, histórico), 화 é "-ização" (현대화, modernização).
+t | Raízes úteis: 학 (estudo) em 학교, 학생, 과학, 대학; 국 (país) em 조국, 외국, 강국.
+x | 중요적 = importância | 중요성 = importância | 성 forma a qualidade; 적 forma o adjetivo.
+e | 나는=나 기자입니다=기자. | Eu sou jornalista.
+e | 력사적인=력사적 날입니다=날. | É um dia histórico.
+e | 공장을=공장 현대화합니다=현대화. | Modernizam a fábrica.
+q | "Escritor" se forma com 작 + ___. | 가 | 성 ; 화 | escritor
+q | 중요 (importante) + ___ = importância | 성 | 자 ; 장 | importância
+q | 현대 (moderno) + ___ = modernização | 화 | 원 ; 가 | modernização
+
+= Expressões que não são ao pé da letra | 손이 크다, 눈을 팔다, 마음을 먹다
+t | Algumas combinações têm sentido próprio, que não sai da soma das palavras. Os livros escolares do Norte as chamam de 성구.
+t | 손이 크다 (mão grande): ser generoso, dar em fartura. 눈을 팔다 (vender os olhos): distrair-se. 발이 짧다 (pé curto): chegar tarde, quando o bom já acabou.
+t | 마음을 먹다 (comer o coração): decidir-se. 땀을 빼다 (tirar suor): passar aperto. 담이 크다 (vesícula grande): ser corajoso. 손을 내밀다 (estender a mão): pedir.
+x | 손이 크다 = ter mãos grandes (sempre) | 손이 크다 = ser generoso (quase sempre) | O sentido figurado é o mais comum.
+e | 우리 어머니는=어머니 손이=손 큽니다=크다. | Minha mãe é muito generosa.
+e | 나는=나 조선말을=조선말 배우려고=배우다 마음을=마음 먹었습니다=먹다. | Decidi aprender coreano.
+e | 공부시간에=시간 눈을=눈 팔지=팔다 마십시오=마시다. | Não se distraia na hora do estudo.
+q | 길에서 눈을 ___ 마십시오. (distrair-se) | 팔지 | 먹지 ; 크지 | Não se distraia na rua.
+q | 나는 매일 걷겠다고 마음을 ___. (decidir) | 먹었습니다 | 팔았습니다 ; 컸습니다 | Decidi caminhar todo dia.
 
 = Nas canções: vontade e convite | verbo + (으)리라 / 자 / 세
 t | (으)리라 promete ou prevê, com tom solene: 가리라, "hei de ir". Em versos curtos vira só 리.

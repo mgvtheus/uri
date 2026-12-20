@@ -416,7 +416,7 @@ function telaCiencia() {
     <h2>O visual</h2><p>Cores agradáveis ajudam um pouco a reter e a compreender. Já enfeite sem relação com o conteúdo distrai. Por isso a paisagem fica só na entrada, e a tela de exercício é lisa, com letra grande, texto escuro sobre fundo claro e linhas curtas. Tons quentes e cantos redondos são escolha de aconchego: não achamos estudo que prove que ensinam mais.</p>
     <p class="peq suave">Fontes: ${link("https://www.eurekalert.org/news-releases/941130", "canções e vocabulário")} · ${link("https://ir.lib.uwo.ca/etd/9510", "distribuir e lembrar com canções")} · Brom, Starková e D'Mello, 2018 (visual agradável) · ${link("https://www.eurekalert.org/news-releases/1127304", "detalhes que distraem")} · ${link("https://research.google/pubs/pub38315/", "telas simples")} · ${link("https://journals.uc.edu/index.php/vl/article/view/5765", "largura da linha")}</p>
     <h2>Falar em voz alta</h2><p>Repetir junto com o áudio ajuda ritmo e fluência. Depois, o treino pede a frase de memória.</p>
-    <h2>A língua de Pyongyang</h2><p>A grafia e a pronúncia seguem o <span lang="ko">조선말 규범집</span>, a norma oficial. A ordem do alfabeto segue o programa da Uri Academia.</p>
+    <h2>A língua de Pyongyang</h2><p>A grafia e a pronúncia seguem o <span lang="ko">조선말 규범집</span>, a norma oficial. Parte das lições de gramática foi escrita com base nos livros escolares de língua coreana da RPDC (<span lang="ko">교육도서출판사</span>, 2011 e 2012). A ordem do alfabeto segue o programa da Uri Academia.</p>
     <h2>Limites</h2><p>${avisoVoz()} O conteúdo ainda não foi revisado por um falante nativo. Os tempos e as quantidades por sessão são escolhas nossas. E nenhum app substitui conversar e ter aula.</p>`);
 }
 
