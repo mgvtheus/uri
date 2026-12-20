@@ -247,3 +247,7 @@ main p { max-width: 38rem; } main p.cartao { max-width: none; } main .centro { m
   .musica { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 0 28px; align-items: start; } .musica > .fixo { position: sticky; top: 20px; }
   dialog { padding: 28px; width: 560px; }
 }
+
+.hanja { font-family: "Batang", "AppleMyungjo", "Noto Serif KR", "Noto Serif CJK KR", "Malgun Gothic", serif; line-height: 1.15; }
+.raiz { display: inline-block; padding: 2px 0; }
+.porta { width: 100%; text-align: left; font-weight: 400; }

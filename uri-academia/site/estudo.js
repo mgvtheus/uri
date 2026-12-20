@@ -230,7 +230,7 @@ function acertoRecente() {
 function plano(min = S.cfg.min) {
   viraDia();
   let t = min * 60;
-  const pl = { letras: null, lrev: [], rev: [], novas: 0, gnova: null, grev: [], fala: [], texto: null, canal: null, linhas: [] }, agora = Date.now();
+  const pl = { letras: null, lrev: [], rev: [], novas: 0, gnova: null, grev: [], fala: [], texto: null, canal: null, hanja: [], linhas: [] }, agora = Date.now();
   const diz = (o, p, s) => pl.linhas.push([o, p, s]);
   const taxa = acertoRecente(), cansado = taxa !== null && taxa < .78, pronto = alfabetoPronto(), conhecidas = P.filter(p => carta(p.h)).length;
   const lembra = h => FSRS.lembranca(carta(h), agora), devidas = vencidas(S.cartas, P.map(p => p.h)).map(h => MAPA.get(h)).sort((a, b) => lembra(a.h) - lembra(b.h));
@@ -239,6 +239,7 @@ function plano(min = S.cfg.min) {
   pl.lrev = vencidas(S.letras, LETRAS.map(l => l.h)).slice(0, min < 10 ? 5 : 8).map(h => LETRAS.find(l => l.h === h)); t -= pl.lrev.length * 7;
   if (!pronto && S.dia.letras < (min < 20 ? 1 : 2)) { const g = GRUPOS.find(x => x.l.some(l => !S.letras[l.h])); pl.letras = { ...g, l: g.l.filter(l => !S.letras[l.h]) }; t -= 150; }
   pl.grev = vencidas(S.gram, G.map(g => g.id)).slice(0, min < 10 ? 1 : 3).map(id => G.find(g => g.id === id)); t -= pl.grev.length * 25;
+  pl.hanja = devidasHanja().slice(0, min < 10 ? 3 : 6); t -= pl.hanja.length * 15;
   // Uma lição nova por dia, quando já há palavras suficientes para entender os exemplos.
   const gi = G.findIndex(g => !S.gram[g.id]);
   if (gi >= 0 && min >= 10 && !S.dia.gram && !atrasado && conhecidas >= 6 + gi * 8) { pl.gnova = G[gi]; t -= 150; }
@@ -267,10 +268,11 @@ function plano(min = S.cfg.min) {
   if (pl.novas) diz(`${pl.novas} ${pl.novas > 1 ? "palavras novas" : "palavra nova"}`, cansado ? "menos que o normal, para firmar as anteriores" : P.some(noCaderno) ? "primeiro as do seu caderno" : "as próximas do curso", "새");
   if (pl.gnova) diz(`Gramática: ${pl.gnova.t}`, "lição nova, com prática em seguida", "문");
   if (pl.grev.length) diz("Revisão de gramática", pl.grev.map(g => g.t).join("; "), "문");
+  if (pl.hanja.length) diz("Revisão de raízes hanja", pl.hanja.map(r => r.c).join(" "), "漢");
   if (pl.fala.length) diz(`Fala: ${pl.fala.length} ${pl.fala.length > 1 ? "frases" : "frase"}`, "junto com o áudio ou de memória", "말");
   if (pl.texto) diz(`Texto: ${pl.texto.x.t}`, `você já viu ${Math.round(pl.texto.pc * 100)}% das palavras`, "읽");
   if (pl.canal) diz(`Música: ${pl.canal.m.pt}`, pl.canal.volta ? "hora de ouvir de novo" : `você já viu ${Math.round(pctMusica(pl.canal.m) * 100)}% das palavras`, "곡");
-  pl.min = Math.max(1, Math.round((pl.rev.length * 9 + pl.novas * 45 + (pl.letras ? 150 : 0) + pl.lrev.length * 7 + (pl.gnova ? 150 : 0) + pl.grev.length * 25 + pl.fala.length * 35 + (pl.texto ? 130 : 0) + (pl.canal ? pl.canal.m.d + 60 : 0)) / 60));
+  pl.min = Math.max(1, Math.round((pl.rev.length * 9 + pl.novas * 45 + (pl.letras ? 150 : 0) + pl.lrev.length * 7 + (pl.gnova ? 150 : 0) + pl.grev.length * 25 + pl.hanja.length * 15 + pl.fala.length * 35 + (pl.texto ? 130 : 0) + (pl.canal ? pl.canal.m.d + 60 : 0)) / 60));
   pl.vazio = !pl.linhas.length;
   return pl;
 }
@@ -312,6 +314,7 @@ function sessao(pl) {
   const poe = (it, pos) => fila.splice(Math.min(pos, fila.length), 0, it);
   if (pl.gnova) poe({ t: "gram", g: pl.gnova, nova: true }, 6);
   pl.grev.forEach((g, k) => poe({ t: "gram", g }, 3 + k * 6));
+  if (pl.hanja?.length) poe({ t: "hanja", l: pl.hanja }, 8);
   pl.fala.forEach((p, k) => poe({ t: "fala", p }, Math.ceil(fila.length * (.55 + .4 * k / pl.fala.length))));
   if (pl.letras) poe({ t: "letras", g: pl.letras, nova: true }, 0);
   if (pl.lrev.length) poe({ t: "letras", g: { t: "Revisão de letras", l: pl.lrev } }, 0);
@@ -330,6 +333,7 @@ function sessao(pl) {
     if (it.t === "canal") { if (fila.length) { fila.push(it); return passo(); } return abreCanal(it.x, pronto, sai); }
     if (it.t === "letras") return blocoLetras(it.g, !!it.nova, topo, liga, pronto);
     if (it.t === "gram") return blocoGram(it.g, !!it.nova, topo, liga, pronto);
+    if (it.t === "hanja") return praticaHanja(it.l, [], topo, liga, pronto);
     if (it.t === "fala") return umaFala(it.p, topo, liga, () => pronto(), () => {
       S.dia.fala = 99; salva(); // hoje não dá para falar
       for (let k = fila.length; k--;) if (fila[k].t === "fala") fila.splice(k, 1);

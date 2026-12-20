@@ -21,7 +21,7 @@ function avisa(t) { const a = $("#aviso"); a.textContent = t; a.classList.add("v
 
 /* ---------- progresso ---------- */
 const diaNovo = () => ({ data: hoje(), novas: 0, revs: 0, gram: 0, letras: 0, fala: 0 });
-const vazio = () => ({ v: 1, cartas: {}, gram: {}, letras: {}, caderno: {}, lidos: {}, hist: {}, cfg: { novas: 0, auto: true, min: 20, tecla: "app" }, dia: diaNovo(), inicio: false, mexido: 0, zerado: 0 });
+const vazio = () => ({ v: 1, cartas: {}, gram: {}, letras: {}, hanja: {}, caderno: {}, lidos: {}, hist: {}, cfg: { novas: 0, auto: true, min: 20, tecla: "app" }, dia: diaNovo(), inicio: false, mexido: 0, zerado: 0 });
 const completa = x => { const v = vazio(); return { ...v, ...x, cfg: { ...v.cfg, ...x.cfg }, dia: { ...v.dia, ...x.dia } }; };
 const boa = c => c && c.s > 0 && c.d >= 1 && c.ult > 0 && c.vence > 0;
 const ehProgresso = x => !!x && x.v === 1 && [x.cartas, x.gram, x.letras].every(o => o && typeof o === "object" && Object.values(o).every(boa));
@@ -138,7 +138,7 @@ function vai(aba) {
   if (!nav.children.length) nav.innerHTML = `<div><i class="pilula"></i>${ABAS.map(([id, h, n]) => `<button data-aba="${id}"><span aria-hidden="true">${h}</span>${n}</button>`).join("")}</div>`;
   nav.querySelectorAll("button").forEach((b, i) => i === k ? b.setAttribute("aria-current", "page") : b.removeAttribute("aria-current"));
   nav.style.setProperty("--k", Math.max(0, k)); nav.classList.toggle("sem", k < 0);
-  ({ inicio: telaInicio, alfabeto: telaAlfabeto, gramatica: telaGramatica, ler: telaLer, palavras: telaPalavras, conta: telaConta, ciencia: telaCiencia })[aba]();
+  ({ inicio: telaInicio, alfabeto: telaAlfabeto, gramatica: telaGramatica, ler: telaLer, palavras: telaPalavras, hanja: telaHanja, conta: telaConta, ciencia: telaCiencia })[aba]();
 }
 $("#abas").onclick = e => { const b = e.target.closest("[data-aba]"); if (b) vai(b.dataset.aba); };
 document.addEventListener("keydown", e => { if (tecla && !$("#detalhe").open) tecla(e); });
@@ -177,7 +177,7 @@ function detalhe(l, forma) {
   d.innerHTML = `<div class="linha"><div class="cresce"><div class="gigante" lang="ko" style="font-size:40px">${esc(h)}</div><div class="leitura">${latina(h)}</div>${soa(h)}</div>${botaoSom(h)}<button class="fechar" aria-label="Fechar" id="fx">×</button></div>
     ${p ? `<p class="sentido">${esc(p.pt)}</p><p class="peq suave">${DADOS.classes[p.c]} · ${NOME[grau(c)]}${c && !c.est ? `, ${pl(c.n, "revisão", "revisões")}` : ""}</p>
       ${forma && forma !== l ? `<p class="peq">Na frase: <b lang="ko">${esc(forma)}</b>${par ? ` = ${esc(l)} + ${resto} (${par})` : ` (forma de ${esc(l)})`}</p>` : ""}${canta > 2 ? `<p class="peq suave">Aparece em ${canta} das ${CANAL.length} músicas.</p>` : ""}${p.n ? `<p class="peq suave">Apareceu ${pl(p.n, "vez", "vezes")} em ${DADOS.lidos} textos da KCNA e da Voice of Korea.</p>` : ""}
-      ${p.d ? `<p class="dica">${esc(p.d)}</p>` : ""}
+      ${p.d ? `<p class="dica">${esc(p.d)}</p>` : ""}${DADOS.emhanja[l] ? `<p class="peq">Raízes: ${partesHanja(DADOS.emhanja[l])}</p>` : ""}
       <div class="cartao plano-fundo"><div class="linha"><div class="cresce">${htmlFrase(p.f, { alvo: l })}<p class="trad">${esc(p.ft)}</p></div>${botaoSom(textoDe(p.f), "mini")}</div></div>
       ${usos.map(x => `<p class="peq"><b lang="ko">${esc(textoDe(x.f))}</b><br><span class="suave">${esc(x.ft)}</span></p>`).join("")}
       <button class="largo" id="cad">${cad ? "Tirar do caderno" : "Guardar no caderno"}</button>${grau(c) !== "sei" ? `<button class="link largo" id="sei">Já sei esta palavra</button>` : ""}`
@@ -328,9 +328,10 @@ async function telaLer() {
 /* ---------- palavras e caderno ---------- */
 let filtro = "todas", busca = "";
 function telaPalavras() {
-  desenha(`<h1>Palavras</h1><input type="search" id="bus" placeholder="Buscar em coreano ou português" aria-label="Buscar palavra" value="${esc(busca)}">
+  desenha(`<h1>Palavras</h1><button class="cartao linha porta" id="hj"><span class="han hanja" lang="ko" style="font-size:38px" aria-hidden="true">學</span><span class="cresce"><b>Raízes hanja</b> <span class="peq suave">· avançado</span><br><span class="peq suave">Deduza palavras novas pelas raízes que elas têm em comum.</span></span></button><input type="search" id="bus" placeholder="Buscar em coreano ou português" aria-label="Buscar palavra" value="${esc(busca)}">
     <div class="filtros" role="group" aria-label="Filtro">${[["todas", "Todas"], ["caderno", "Meu caderno"], ["apr", "Aprendendo"], ["sei", "Já sei"], ["nova", "Não vi"]].map(([k, n]) => `<button data-f="${k}" aria-pressed="${k === filtro}">${n}</button>`).join("")}</div><label class="peq suave">Ir para a unidade <select id="ir">${DADOS.unidades.map((t, i) => `<option value="${i}">${i + 1}. ${esc(t)}</option>`).join("")}</select></label><div id="lis"></div>`);
   $("#ir").onchange = e => { busca = $("#bus").value = ""; filtro = "todas"; const n = e.target.value; tela.querySelectorAll("[data-f]").forEach(x => x.setAttribute("aria-pressed", x.dataset.f === filtro)); listaPalavras(); $("#u" + n).scrollIntoView(); };
+  $("#hj").onclick = () => vai("hanja");
   $("#bus").oninput = e => { busca = e.target.value; listaPalavras(); };
   $(".filtros").onclick = e => { const b = e.target.closest("[data-f]"); if (!b) return; filtro = b.dataset.f; tela.querySelectorAll("[data-f]").forEach(x => x.setAttribute("aria-pressed", x === b)); listaPalavras(); };
   listaPalavras();

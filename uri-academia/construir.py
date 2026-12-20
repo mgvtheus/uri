@@ -153,6 +153,56 @@ def ler():
                 musicas=musicas, aulas=aulas, alfabeto=alfabeto, classes=CLASSES)
 
 
+def hanja(d):
+    """Lições de raízes. Confere se cada palavra, lida raiz por raiz, é mesmo uma palavra do curso."""
+    sabe = {p["h"] for p in d["palavras"]} | set(d["apoio"])
+    licoes, raiz, palavras, fora = [], {}, {}, []
+    eh = lambda c: "一" <= c <= "鿿"
+    for onde, l in linhas("hanja.txt"):
+        if l[0] == "+":
+            _, c, som, pt = l.split(" ", 3)
+            if c in raiz:
+                erros.append(f"{onde}: {c} repetida")
+            raiz[c] = [som, pt]
+            continue
+        c = campos(l.lstrip("#? "))
+        if l[0] == "#":
+            licoes.append({"t": c[0], "i": c[1], "r": [], "q": []})
+        elif l[0] == "?":
+            licoes[-1]["q"].append({"c": c[0], "pt": c[1]})
+        else:
+            if c[0] in raiz:
+                erros.append(f"{onde}: {c[0]} repetida")
+            raiz[c[0]] = [c[1].split()[-1], c[2]]
+            licoes[-1]["r"].append({"c": c[0], "k": c[1], "s": c[1].split()[-1], "pt": c[2], "w": [], "_": (onde, c[3].split())})
+    def le(t):
+        for c in t:
+            if eh(c) and c not in raiz:
+                fora.append(c)
+        return "".join(raiz[c][0] if c in raiz else c for c in re.sub(r"[一-鿿]\((.)\)", r"\1", t))
+    for x in licoes:
+        for r in x["r"]:
+            onde, ws = r.pop("_")
+            for w in ws:
+                h, limpo = le(w), re.sub(r"\(.\)", "", w)
+                l = next((h + f for f in ("", "하다", "되다", "적", "히") if h + f in sabe), None)
+                if not l:
+                    erros.append(f"{onde}: {w} = {h} não está no curso")
+                    continue
+                r["w"].append(l)
+                palavras.setdefault(l, limpo + l[len(h):])
+                if palavras[l] != limpo + l[len(h):]:
+                    erros.append(f"{onde}: {l} escrito de dois jeitos: {palavras[l]} e {w}")
+            if len(r["w"]) < 2:
+                erros.append(f"{onde}: {r['c']} precisa de 2 palavras")
+        for q in x["q"]:
+            q["h"] = le(q["c"])
+    if fora:
+        erros.append("hanja.txt: raízes sem som: " + " ".join(sorted(set(fora))))
+    usadas = {c for t in palavras.values() for c in t if eh(c)} | {c for x in licoes for q in x["q"] for c in q["c"]}
+    d["hanja"], d["raizes"], d["emhanja"] = licoes, {c: v for c, v in raiz.items() if c in usadas}, palavras
+
+
 def frequencias(d):
     """Quantas vezes cada palavra apareceu nos textos contados por coletar.py."""
     arq = CONTEUDO / "_corpus" / "estado.json"
@@ -218,6 +268,7 @@ def main():
     sys.stdout.reconfigure(encoding="utf-8")
     d = ler()
     d["canal"] = canal(d)
+    hanja(d)
     frequencias(d)
     vistos = {}
     for p in d["palavras"]:  # escrever a palavra a partir do português exige sentidos diferentes
@@ -240,7 +291,7 @@ def main():
     versao = hashlib.sha1(b"".join(f.read_bytes() for f in casca)).hexdigest()[:10]
     sw = (SITE / "sw.js").read_text(encoding="utf-8")
     (SITE / "sw.js").write_text(re.sub(r'const VERSAO = ".*?"', f'const VERSAO = "{versao}"', sw), encoding="utf-8")
-    print(f"{len(d['palavras'])} palavras em {len(d['unidades'])} unidades, {len(d['gramatica'])} lições, {len(d['textos'])} textos, "
+    print(f"{len(d['palavras'])} palavras em {len(d['unidades'])} unidades, {len(d['gramatica'])} lições, {len(d['textos'])} textos, {sum(len(x['r']) for x in d['hanja'])} raízes hanja, "
           f"{len(d['musicas'])} canções comentadas, {len(d['canal'])} músicas do canal, {len(d['gravacoes'])} gravações. Versão {versao}")
 
 

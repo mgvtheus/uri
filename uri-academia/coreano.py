@@ -275,6 +275,11 @@ def partes(forma, conhecidos):
     Só aceita pedaços de duas sílabas ou mais, para não inventar composição onde não há."""
     ind = _indice(conhecidos)
     f = limpa(forma)
+    m = _CONTA.match(f)  # numeral e contador colados: 두개, 여러번, 몇가지
+    if m and _NUM[m[1]] in ind.todos and m[2] in ind.todos:
+        r = f[m.end():]
+        if not r or lemas(m[2] + r, ind) == m[2]:
+            return [_NUM[m[1]], m[2]]
     if not re.fullmatch("[가-힣]{4,}", f):
         return None
     for k in range(len(f) - 2, 1, -1):
@@ -290,6 +295,9 @@ def partes(forma, conhecidos):
     return None
 
 
+_NUM = {"한": "하나", "두": "둘", "세": "셋", "네": "넷", "다섯": "다섯", "여섯": "여섯", "일곱": "일곱", "여덟": "여덟", "아홉": "아홉", "열": "열",
+        "몇": "몇", "여러": "여러", "매": "매일"}
+_CONTA = re.compile("(" + "|".join(_NUM) + ")(개|번|가지|명|살|시간|년|달|사람|권|마디|곳|원|메터|톤)")
 _GENERICOS = ("하다", "되다", "시키다", "있다", "없다", "이다", "아니다", "보다", "주다", "가다", "오다")
 
 

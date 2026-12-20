@@ -1,0 +1,625 @@
+// Raízes hanja, para quem já tem vocabulário. Formas tradicionais, som na norma do Norte.
+// # lição | explicação
+// 字 | 뜻 음 | sentido em português | palavras do curso em hanja (hangul misturado é permitido; 車(거) força um som diferente)
+// ? 火力 | sentido palavra fora do curso, para o aluno deduzir; só com raízes já vistas
+// + 字 음 sentido raiz de apoio, que só ajuda a explicar uma palavra
+
+# Pessoas e país | Quase metade das palavras do jornal vem de raízes chinesas. Cada raiz é uma sílaba com sentido próprio: 인 é pessoa, 민 é povo, e 인민 é o povo. No Norte não se escreve em hanja no dia a dia. O que ajuda é reconhecer a raiz dentro do hangul.
+人 | 사람 인 | pessoa | 人民 人間 人才 人生 本人 老人 軍人 詩人
+民 | 백성 민 | povo | 人民 農民 民族 公民 民主 民謠
+國 | 나라 국 | país | 國家 祖國 外國 中國 全國 國旗 國際 國境
+家 | 집 가 | casa; especialista | 家族 家庭 國家 作家 畵家 革命家
+女 | 녀자 녀 | mulher | 女子 女性 少女 子女 孫女 處女
+男 | 사나이 남 | homem | 男子 男便
+子 | 아들 자 | filho; sufixo de objeto | 女子 男子 子息 孫子 帽子 椅子
+生 | 날 생 | nascer, viver, vida | 學生 先生 生日 生活 生命 人生 生産
+者 | 사람 자 | quem faz | 記者 勞動者 學者 患者 參加者 指導者
+員 | 인원 원 | membro, encarregado | 黨員 敎員 委員 會員 大員 職員
+? 國民 | o povo de um país, cidadãos
+? 女人國 | “país das mulheres”
+? 家人 | gente da casa
+
+# Céu, terra e elementos | Estas raízes formam os dias da semana: 월 lua, 화 fogo, 수 água, 목 madeira, 금 metal, 토 terra, 일 sol. Atenção aos sons iguais: 수 pode ser água (水), mão (手) ou número (數).
+日 | 날 일 | sol, dia | 日曜日 每日 生日 日課 紀念日
+月 | 달 월 | lua, mês | 月曜日 月 歲月
+火 | 불 화 | fogo | 火曜日 火藥
+水 | 물 수 | água | 水曜日 水産 水素 湖水
+木 | 나무 목 | madeira, árvore | 木曜日 木材
+金 | 쇠 금 | metal, ouro, dinheiro | 金曜日 金屬 資金
+土 | 흙 토 | terra, solo | 土曜日 土地 國土 領土 土壤 土臺
+山 | 메 산 | montanha | 山 鑛山 登山 金剛山
+海 | 바다 해 | mar | 海岸 海軍 海上
+天 | 하늘 천 | céu | 天里馬 天井
+? 水力 | força da água, energia hidráulica
+? 火山 | vulcão (“montanha de fogo”)
+? 山水 | montanhas e águas, paisagem
+? 海女 | mergulhadora (“mulher do mar”)
+
+# Tamanho e posição | Com as raízes de posição você monta o mapa: 상 em cima, 하 embaixo, 중 no meio, 내 dentro, 외 fora.
+大 | 큰 대 | grande | 大學 大會 大門 偉大하다 大衆 擴大하다 大陸
+小 | 작을 소 | pequeno | 小學校 小說 縮小하다
+中 | 가운데 중 | meio, centro | 中央 中心 中學校 集中하다 中國 中間 中旬
+上 | 웃 상 | em cima | 上旬 最上 海上 以上 
+下 | 아래 하 | embaixo | 地下 地下鐵道 以下 下旬
+前 | 앞 전 | antes, frente | 午前 前進 以前
+後 | 뒤 후 | depois, atrás | 午後 後代 最後 以後 後孫
+內 | 안 내 | dentro | 內部 內容 內閣 案內하다
+外 | 바깥 외 | fora | 外國 外部 外交 除外하다
+高 | 높을 고 | alto | 最高 高地 高貴하다 高度 高尙하다
+? 大海 | alto-mar (“grande mar”)
+? 高山 | alta montanha
+? 國內 | dentro do país
+? 海外 | exterior, além-mar
+
+# Escola e palavras | 학 (學) é a raiz mais produtiva da escola. Depois de um nome, 학 vira “estudo de”: 문학, 과학, 화학.
+學 | 배울 학 | aprender, estudo | 學生 學校 大學 科學 文學 化學 數學 學習 見學하다
+校 | 학교 교 | escola | 學校 小學校 中學校 校長
+敎 | 가르칠 교 | ensinar | 敎育 敎室 敎員 敎授 敎訓 敎科書 敎養하다
+文 | 글 문 | escrita, cultura | 文學 文化 文章 文法 文字 文明 文書
+字 | 글자 자 | letra | 文字 글字 漢字 字母 數字
+語 | 말씀 어 | língua, fala | 單語 言語 英語 主語 述語
+問 | 물을 문 | perguntar | 問題 質問 訪問하다 學問 顧問
+題 | 제목 제 | título, tema | 問題 題目 主題 課題 宿題
+知 | 알 지 | saber | 知識 知能 通知
+識 | 알 식 | conhecer | 知識 意識 認識
+? 校門 | portão da escola
+? 大文字 | letra maiúscula (“letra grande”)
+? 學校長 | diretor da escola
+? 國語 | língua nacional
+
+# Trabalho e produção | 업 (業) é ocupação: agricultura é 농업, indústria é 공업, comércio é 상업. 장 (場) é o lugar onde se faz algo.
+工 | 만들 공 | obra, fabricação | 工場 工業 工事 人工 加工하다
+場 | 마당 장 | lugar, campo | 工場 農場 市場 劇場 廣場 運動場 競技場 場所
+農 | 농사 농 | lavoura | 農民 農場 農村 農業 農事 農藥 農機械 農作物
+業 | 일 업 | ocupação, ramo | 工業 農業 商業 職業 企業 事業 卒業하다
+産 | 낳을 산 | produzir, dar à luz | 生産 水産 財産 共産黨 共産主義 生産量
+商 | 장사 상 | comércio | 商店 商業 商品
+店 | 가게 점 | loja | 商店 百貨店 
+物 | 물건 물 | coisa | 物件 動物 植物 人物 建物 博物館 物體 物質
+品 | 물건 품 | artigo, produto | 製品 作品 商品 紀念品 食料品 品種 品性
+機 | 틀 기 | máquina; ocasião | 機械 飛行機 機會 機關 農機械 昇降機
+? 農産物 | produtos agrícolas
+? 工學 | engenharia (“estudo da fabricação”)
+? 商人 | comerciante
+? 産地 | local de produção
+
+# Ir, vir e mover | 동 (動) é movimento. 력 (力), força, entra em centenas de palavras. No Norte, 력 mantém o ㄹ no começo: 력사, 력량.
+車 | 수레 차 | veículo | 車 汽車 自動車 自轉車(거) 列車 停車(거)場 乘用車
+道 | 길 도 | caminho; doutrina | 道路 鐵道 道德 軌道 地下鐵道 方道 報道하다
+路 | 길 로 | via, rumo | 道路 路線 路程 經路 航路 進路
+行 | 갈 행 | ir, agir | 飛行機 旅行 行動 進行하다 實行하다 行軍 執行하다 行爲
+動 | 움직일 동 | mover | 運動 活動 動物 行動 自動車 勞動 動力 感動
+運 | 옮길 운 | transportar; sorte | 運動 運命 運轉하다 運搬하다 運營하다
+出 | 날 출 | sair | 出發하다 出口 進出하다 輸出하다 出演하다 出版하다 出現하다 出生하다
+入 | 들 입 | entrar | 入口 入學하다 導入하다 輸入하다 記入하다 入力하다
+來 | 올 래 | vir | 來日 來年 未來 將來 原來 由來
+力 | 힘 력 | força | 努力 能力 勢力 協力 電力 力量 實力 想像力
+? 入場 | entrada em um recinto
+? 人力車 | riquixá (“veículo de força humana”)
+? 出入 | entrada e saída
+? 動力車 | veículo motriz
+
+# Tempo | 시 (時) é hora, 년 (年) é ano, 대 (代) é época ou geração. 신 (新) é novo, 고 (古) é antigo.
+年 | 해 년 | ano | 年 來年 昨年 今年 少年 靑年 年代 豐年 學年
+時 | 때 시 | hora, tempo | 時間 時代 時計 時期 時刻 臨時 同時
+間 | 사이 간 | intervalo, espaço | 時間 人間 期間 空間 中間 瞬間 間隔 週間
+期 | 기간 기 | período | 時期 期間 學期 期待하다 全盛期
+代 | 대신할 대 | época; substituir | 時代 代表 後代 世代 現代 代身하다 代辯人 古代
+世 | 세상 세 | mundo, geração | 世上 世界 世代 世紀
+新 | 새 신 | novo | 新聞 革新 更新하다 新鮮하다 斬新하다 最新
+古 | 예 고 | antigo | 古朝鮮 古代 古典
+初 | 처음 초 | primeiro, início | 初級中學校 初旬 最初 當初 初步
+最 | 가장 최 | o mais | 最高 最近 最後 最上 最强 最大 最初
+? 新年 | ano-novo
+? 古物 | antiguidade, objeto antigo
+? 新人 | novato, cara nova
+? 古代人 | gente da Antiguidade
+
+# Estado e sociedade | 주의 (主義) é “-ismo”: 사회주의, 자본주의, 공산주의. 회 (會) é reunião: 회의, 대회, 위원회.
+政 | 정사 정 | governo | 政治 政府 政策 政權 行政
+治 | 다스릴 치 | governar; curar | 政治 治療
+黨 | 무리 당 | partido | 黨 黨員 勞動黨 共産黨 黨細胞
+主 | 주인 주 | dono, principal | 主人 主體 主席 民主 主權 主題 主張하다 地主
+義 | 옳을 의 | justiça, dever | 義務 社會主義 正義 資本主義 意義 義理 共産主義
+革 | 고칠 혁 | renovar; couro | 革命 革新 變革 革命家
+命 | 목숨 명 | vida; ordem | 革命 生命 運命 命令 使命 壽命 任命하다
+社 | 모일 사 | associação | 社會 通信社 社會主義 新聞社
+會 | 모일 회 | reunião | 會議 社會 大會 委員會 會談 會員 機會 會館 宴會
+共 | 함께 공 | junto | 共和國 共同 共産黨 共産主義 共通點 共通
+? 主食 | alimento principal
+? 會社員 | empregado de empresa (palavra do Sul)
+? 民主黨 | partido democrático
+? 主動力 | principal força motriz
+
+# Guerra e paz | 군 (軍) é exército e 전 (戰) é combate. Cuidado: 전 também pode ser elétrico (電), todo (全) ou antes (前).
+軍 | 군사 군 | exército | 軍人 軍隊 海軍 空軍 人民軍 將軍 軍事 軍服 獨立軍
+戰 | 싸움 전 | combate | 戰爭 戰士 戰鬪 作戰 戰友 戰勝 挑戰 戰線
+兵 | 군사 병 | soldado | 兵士 兵力 閱兵式
+平 | 평평할 평 | plano, calmo | 平和 平和롭다 平壤 平凡하다 平等하다 平均 平面
+和 | 화할 화 | harmonia | 平和 共和國 調和 溫和하다 和睦하다
+勝 | 이길 승 | vencer | 勝利 必勝 戰勝 決勝
+利 | 리로울 리 | proveito; afiado | 勝利 便利하다 利益 利用하다 有利하다 不利하다 權利
+敵 | 원쑤 적 | inimigo | 敵 敵手 敵對 無敵
+强 | 굳셀 강 | forte | 强하다 强國 强力하다 强化하다 强調하다 最强 强要하다
+武 | 군사 무 | armas, militar | 武器 武力 武裝 核武器
+? 强兵 | soldados fortes
+? 海戰 | batalha naval
+? 敵軍 | exército inimigo
+? 軍用車 | veículo militar
+
+# Pensar e sentir | 심 (心) é coração e mente: 결심 é decisão, 관심 é interesse, 핵심 é o cerne.
+思 | 생각 사 | pensar | 思想 意思
+想 | 생각할 상 | ideia, imaginar | 思想 想像하다 理想 感想 回想하다
+心 | 마음 심 | coração, centro | 中心 決心 關心 心臟 核心 良心 忠心 愛國心 好奇心 自負心
+情 | 뜻 정 | sentimento | 感情 熱情 表情 友情 同情 人情 情勢 情報
+意 | 뜻 의 | intenção, sentido | 意見 意志 意味 意圖 注意 決意 意識 同意하다 故意
+志 | 뜻 지 | vontade | 意志 同志 鬪志
+感 | 느낄 감 | sentir | 感謝하다 感情 感動 感激 感氣 感銘
+信 | 믿을 신 | confiar; mensagem | 信念 通信 信賴 確信 信號 信心 通信社
+念 | 생각할 념 | pensamento | 信念 理念 紀念日 念願 槪念
+愛 | 사랑 애 | amor | 愛國 愛國心 愛國者 敬愛하다 慈愛롭다
+? 愛人 | pessoa amada
+? 人心 | o ânimo do povo, coração das pessoas
+? 中心人物 | figura central
+? 信義 | confiança e dever, lealdade
+
+# Família e convivência | 동 (同) é mesmo, junto. 동지 (同志) são os da mesma vontade; 동무 é palavra coreana pura, sem hanja.
+父 | 아버지 부 | pai | 父母 祖父
+母 | 어머니 모 | mãe | 父母 字母
+兄 | 맏 형 | irmão mais velho | 兄님 兄弟
+弟 | 아우 제 | irmão mais novo | 兄弟 弟子
+友 | 벗 우 | amigo | 友情 戰友 親友
+親 | 친할 친 | íntimo; parente | 親戚 親舊 親切하다 親善 親하다 親近하다 兩親
+同 | 같을 동 | mesmo, junto | 同志 同時 共同 同胞 同情 同行하다 協同農場 同意하다
+交 | 사귈 교 | trocar, relacionar-se | 外交 交通 交流 交換하다
+相 | 서로 상 | mútuo; aspecto | 相逢 相對的 首相 眞相
+禮 | 례절 례 | cortesia, rito | 禮節 敬禮 禮物
+? 父子 | pai e filho
+? 同學 | colega de estudos
+? 親母 | mãe biológica
+? 交戰 | travar combate
+
+# Falar e informar | 보 (報) é informar: 정보, 보도, 보고. 통 (通) é passar através: 교통, 통신, 통역.
+言 | 말씀 언 | palavra dita | 言語 名言 宣言하다 確言하다 言明하다 言及하다
+話 | 말씀 화 | conversa | 電話 對話 談話 손電話 童話
+說 | 말씀 설 | explicar, contar | 說明하다 小說 演說 傳說 解說 長篇小說
+論 | 론할 론 | debater | 理論 討論 結論 討論하다 論說
+記 | 적을 기 | registrar | 記者 記錄 記憶하다 日記 記念 
+報 | 알릴 보 | informar; retribuir | 情報 報告 報道하다 報答하다 電報
+通 | 통할 통 | passar, comunicar | 通信 交通 通譯 普通 通過하다 共通點 通하다
+聞 | 들을 문 | ouvir | 新聞 所聞 見聞
+發 | 필 발 | emitir, partir | 發展 出發하다 發表하다 發見하다 發明하다 發音 發射하다 發電所 發揮하다 發達하다
+表 | 겉 표 | superfície, expressar | 發表하다 代表 表現 表示하다 表情 代表團 圖表 表面
+? 言論 | imprensa, opinião publicada
+? 話題 | assunto de conversa
+? 通話 | conversa por telefone
+? 發言 | intervenção, tomar a palavra
+
+# Ciência e técnica | 화 (化) no fim da palavra é “-ização”: 현대화, 기계화, 자동화. É uma das terminações mais úteis do jornal.
+科 | 과목 과 | matéria, ramo | 科學 敎科書 科目 科學者 科學的
+技 | 재주 기 | técnica | 技術 技術者 技能 競技 演技 競技場
+術 | 재주 술 | arte, método | 技術 藝術 美術 藝術人 戰術
+理 | 리치 리 | razão, princípio | 理論 眞理 原理 理由 理解하다 管理하다 修理하다 處理하다 料理 心理 總理 理念
+數 | 셈 수 | número | 數學 數字 多數 個數 無數하다
+計 | 셀 계 | contar, planejar | 計劃 時計 溫度計 計算하다 設計 設計하다
+化 | 될 화 | tornar-se, -ização | 化學 文化 變化 現代化 機械化 自動化 强化하다 化學者
+氣 | 기운 기 | ar, energia | 電氣 空氣 氣溫 感氣 氣候 氣體 濕氣 氣分 蒸氣
+電 | 번개 전 | eletricidade | 電氣 電話 電燈 電子 電力 電流 電壓 電動機 停電
+光 | 빛 광 | luz | 榮光 觀光 光景 光線
+? 電車 | bonde, trem elétrico
+? 數理 | matemática e lógica
+? 國有化 | estatização
+? 光學 | óptica (“estudo da luz”)
+
+# Qualidades | Muitas destas raízes recebem 하다 e viram adjetivos: 중요하다, 정확하다, 완전하다, 특별하다.
+重 | 무거울 중 | pesado, importante | 重要하다 貴重하다 重大하다 嚴重하다 重力 所重하다 尊重하다 重視하다
+要 | 요긴할 요 | essencial, querer | 重要하다 必要하다 要求 主要 要素 要因
+特 | 특별할 특 | especial | 特別하다 特色 特徵 特性 特히 特殊하다 獨特하다 特出하다
+別 | 다를 별 | separar, diferente | 特別하다 離別 作別 區別하다 各別하다 個別的
+正 | 바를 정 | correto | 正確하다 正當하다 正義 正直하다 正常 正面 正式 正確性
+直 | 곧을 직 | direto, reto | 正直하다 直接 直接的 率直하다 直線 直徑
+完 | 완전할 완 | completo | 完成하다 完全하다 完工하다 完遂하다 完璧하다
+全 | 온전할 전 | todo, inteiro | 全體 完全하다 安全 全國 全部 全面的 全員會議
+安 | 편안할 안 | paz, segurança | 安全 安寧 安定 不安 便安하다 安寧히
+定 | 정할 정 | fixar, decidir | 定하다 決定 認定하다 規定하다 安定 設定하다 一定하다 測定하다 否定하다
+? 正門 | portão principal
+? 全文 | texto completo
+? 特定 | específico, determinado
+? 安心 | tranquilidade (“coração em paz”)
+
+# Criar e avançar | 건설, 발전, 창조, 전진: o vocabulário das manchetes econômicas sai quase todo daqui.
+建 | 세울 건 | erguer | 建設 建物 建設하다 建築物 創建 創建하다
+設 | 베풀 설 | instalar | 建設 設計 設備 設置하다 設定하다 創設하다 施設
+作 | 지을 작 | fazer, obra | 作家 作品 作業 創作하다 製作하다 始作하다 作成하다 作戰 動作
+成 | 이룰 성 | realizar, tornar-se | 完成하다 成果 成長 成功 達成하다 構成 造成하다 作成하다 結成하다
+造 | 지을 조 | fabricar | 創造하다 造成하다 造船所 改造하다 構造 製造하다
+創 | 비롯할 창 | criar, começar | 創造하다 創立 創建 創作하다 創設하다 獨創的 創造性
+立 | 설 립 | estar de pé, fundar | 創立 獨立 確立하다 立場 自立 樹立하다 獨立的 立證하다
+開 | 열 개 | abrir | 開發하다 開拓하다 開幕하다 展開하다 開城
+展 | 펼 전 | desdobrar, expor | 發展 展覽會 展望 展示하다 展開하다 進展
+進 | 나아갈 진 | avançar | 前進 先進的 進行하다 推進하다 進步 進化 進出하다
+? 開校 | inauguração de uma escola
+? 建國 | fundação do país
+? 進水 | lançamento de navio à água
+? 自立心 | espírito de independência
+
+# Peças de montar | Estas raízes funcionam como prefixo ou sufixo em quase qualquer palavra. 적 (的) faz “-ico, -al”; 성 (性) faz “-dade”; 불, 무, 비 e 미 negam de quatro jeitos.
+的 | 과녁 적 | -ico, -al (adjetivo) | 積極的 歷史的 科學的 具體的 世界的 政治的 經濟的 社會的 全面的
+性 | 성품 성 | natureza; -dade | 性格 特性 自主性 創造性 人間性 可能性 重要性 女性 品性 意識性
+不 | 아닐 불 | não (antes de qualidade) | 不幸 不利하다 不安 不便하다 不可能하다 不(부)足하다 不滅 不必要하다
+無 | 없을 무 | sem | 無限하다 無窮하다 無盡하다 無視하다 無秩序하다 無敵 無比 無數하다
+非 | 아닐 비 | não é; errado | 非常하다 非凡하다 非常히 非難
+未 | 아닐 미 | ainda não | 未來 未安하다 未滿
+反 | 돌이킬 반 | contra, voltar | 反對하다 反映하다 反復하다 反應 反抗하다
+自 | 스스로 자 | por si mesmo | 自己 自身 自由 自動車 自轉車(거) 自立 自覺 自然 自動化 自力更生 自主性
+各 | 각각 각 | cada | 各地 各種 各界 各級 各各 各別하다
+總 | 거느릴 총 | geral, conjunto | 總祕書 總理 總聯 總和하다
+? 不動 | imóvel, inabalável
+? 無人 | sem pessoas, não tripulado
+? 未完成 | inacabado
+? 反革命 | contrarrevolução
+
++ 才 재 talento
++ 本 본 base
++ 老 로 velho
++ 詩 시 poesia
++ 族 족 clã
++ 公 공 público
++ 謠 요 canção
++ 祖 조 antepassado
++ 旗 기 bandeira
++ 際 제 entre
++ 境 경 fronteira
++ 庭 정 pátio
++ 畵 화 pintura
++ 少 소 pouco, jovem
++ 孫 손 neto
++ 處 처 lugar
++ 便 편 cômodo
++ 息 식 respirar
++ 帽 모 chapéu
++ 椅 의 cadeira
++ 先 선 antes
++ 活 활 vivo
++ 勞 로 labuta
++ 患 환 doença
++ 參 참 participar
++ 加 가 acrescentar
++ 指 지 apontar
++ 導 도 guiar
++ 委 위 confiar
++ 職 직 cargo
++ 曜 요 dia da semana
++ 每 매 cada
++ 休 휴 descansar
++ 課 과 lição, tarefa
++ 紀 기 marcar
++ 歲 세 ano, idade
++ 藥 약 remédio
++ 素 소 elemento
++ 湖 호 lago
++ 材 재 material
++ 屬 속 pertencer
++ 資 자 recursos
++ 地 지 terra, lugar
++ 領 령 dominar
++ 壤 양 solo
++ 臺 대 plataforma
++ 鑛 광 minério
++ 登 등 subir
++ 剛 강 firme
++ 岸 안 margem
++ 里 리 légua
++ 馬 마 cavalo
++ 井 정 poço
++ 門 문 portão
++ 偉 위 grandioso
++ 衆 중 multidão
++ 擴 확 ampliar
++ 陸 륙 terra firme
++ 縮 축 encolher
++ 央 앙 centro
++ 集 집 reunir
++ 旬 순 dez dias
++ 以 이 a partir de
++ 鐵 철 ferro
++ 午 오 meio-dia
++ 線 선 linha
++ 部 부 parte
++ 容 용 conter
++ 閣 각 gabinete
++ 案 안 plano
++ 除 제 remover
++ 貴 귀 precioso
++ 度 도 grau
++ 尙 상 nobre
++ 習 습 praticar
++ 見 견 ver
++ 長 장 chefe;longo
++ 育 육 criar
++ 室 실 sala
++ 授 수 dar, ensinar
++ 訓 훈 instruir
++ 書 서 escrito
++ 養 양 nutrir
++ 章 장 capítulo
++ 法 법 lei, método
++ 明 명 claro
++ 漢 한 China
++ 單 단 simples
++ 英 영 Inglaterra
++ 述 술 narrar
++ 質 질 qualidade
++ 訪 방 visitar
++ 顧 고 olhar para trás
++ 目 목 olho
++ 宿 숙 pernoitar
++ 能 능 capaz
++ 常 상 comum
++ 認 인 reconhecer
++ 事 사 assunto
++ 市 시 cidade, mercado
++ 劇 극 teatro
++ 廣 광 amplo
++ 競 경 competir
++ 所 소 lugar
++ 村 촌 aldeia
++ 械 계 aparelho
++ 企 기 projetar
++ 卒 졸 concluir
++ 財 재 bens
++ 量 량 quantidade
++ 百 백 cem
++ 貨 화 mercadoria
++ 食 식 comer
++ 堂 당 salão
++ 件 건 item
++ 植 식 plantar
++ 博 박 vasto
++ 館 관 edifício público
++ 體 체 corpo
++ 製 제 fabricar
++ 料 료 ingrediente
++ 種 종 espécie
++ 飛 비 voar
++ 關 관 relacionar
++ 昇 승 subir
++ 降 강 descer
++ 汽 기 vapor
++ 轉 전 girar
++ 列 렬 fila
++ 停 정 parar
++ 乘 승 montar em
++ 用 용 usar
++ 德 덕 virtude
++ 軌 궤 trilho
++ 方 방 direção;modo
++ 程 정 etapa
++ 經 경 passar por
++ 航 항 navegar
++ 旅 려 viagem
++ 實 실 real
++ 執 집 segurar
++ 爲 위 fazer
++ 搬 반 carregar
++ 營 영 administrar
++ 口 구 boca
++ 輸 수 transportar
++ 演 연 encenar
++ 版 판 impressão
++ 現 현 presente
++ 將 장 futuro;general
++ 原 원 origem
++ 由 유 razão
++ 努 노 esforçar-se
++ 勢 세 poder
++ 協 협 cooperar
++ 像 상 imagem
++ 昨 작 ontem
++ 今 금 agora
++ 靑 청 verde-azul, jovem
++ 豐 풍 farto
++ 刻 각 gravar
++ 臨 림 estar diante
++ 空 공 vazio, céu
++ 瞬 순 piscar
++ 隔 격 separar
++ 週 주 semana
++ 待 대 esperar
++ 盛 성 próspero
++ 身 신 corpo
++ 辯 변 falar por
++ 界 계 limite, mundo
++ 更 갱 outra vez
++ 鮮 선 fresco
++ 斬 참 cortar
++ 朝 조 manhã
++ 典 전 modelo
++ 級 급 nível
++ 當 당 devido
++ 步 보 passo
++ 近 근 perto
++ 府 부 repartição
++ 策 책 plano
++ 權 권 poder
++ 療 료 curar
++ 細 세 fino
++ 胞 포 célula
++ 席 석 assento
++ 張 장 estender
++ 務 무 dever
++ 變 변 mudar
++ 令 령 ordem
++ 使 사 encarregar
++ 壽 수 longevidade
++ 任 임 encargo
++ 議 의 deliberar
++ 談 담 conversar
++ 宴 연 banquete
++ 點 점 ponto
++ 隊 대 tropa
++ 服 복 roupa
++ 獨 독 só
++ 爭 쟁 disputar
++ 士 사 guerreiro, profissional
++ 鬪 투 lutar
++ 決 결 decidir
++ 挑 도 provocar
++ 閱 열 revisar
++ 式 식 cerimônia
++ 凡 범 comum
++ 等 등 igual
++ 均 균 uniforme
++ 面 면 face
++ 調 조 ajustar
++ 溫 온 morno
++ 睦 목 concórdia
++ 必 필 certamente
++ 益 익 ganho
++ 有 유 ter
++ 手 수 mão
++ 對 대 diante
++ 器 기 instrumento
++ 裝 장 equipar
++ 核 핵 núcleo
++ 回 회 voltar
++ 臟 장 víscera
++ 良 량 bom
++ 忠 충 leal
++ 好 호 gostar
++ 奇 기 estranho
++ 負 부 carregar
++ 熱 열 calor
++ 味 미 sabor
++ 圖 도 desenho
++ 注 주 verter
++ 故 고 proposital;acidente
++ 謝 사 agradecer
++ 激 격 intenso
++ 銘 명 gravar
++ 賴 뢰 apoiar-se
++ 確 확 certo
++ 號 호 sinal, número
++ 願 원 desejar
++ 槪 개 geral
++ 敬 경 respeitar
++ 慈 자 carinhoso
++ 誼 의 laço
++ 戚 척 parente
++ 舊 구 antigo
++ 切 절 próximo
++ 善 선 bom
++ 兩 량 ambos
++ 流 류 fluir
++ 換 환 trocar
++ 逢 봉 encontrar
++ 首 수 cabeça
++ 互 호 mútuo
++ 眞 진 verdadeiro
++ 節 절 norma;festa
++ 婚 혼 casamento
++ 名 명 nome
++ 宣 선 declarar
++ 及 급 alcançar
++ 童 동 criança
++ 傳 전 transmitir
++ 解 해 desatar
++ 篇 편 texto
++ 討 토 discutir
++ 結 결 atar
++ 錄 록 registrar
++ 憶 억 lembrar
++ 告 고 avisar
++ 答 답 responder
++ 譯 역 traduzir
++ 普 보 geral
++ 過 과 passar
++ 音 음 som
++ 射 사 disparar
++ 揮 휘 agitar
++ 達 달 alcançar
++ 示 시 mostrar
++ 團 단 grupo
++ 藝 예 arte
++ 美 미 beleza
++ 管 관 gerir
++ 修 수 consertar
++ 多 다 muito
++ 個 개 unidade
++ 劃 획 traçar
++ 算 산 calcular
++ 候 후 clima
++ 濕 습 úmido
++ 分 분 parte
++ 蒸 증 evaporar
++ 燈 등 lâmpada
++ 壓 압 pressão
++ 榮 영 glória
++ 觀 관 observar
++ 復 복 recuperar
++ 景 경 paisagem
++ 嚴 엄 severo
++ 尊 존 venerar
++ 視 시 olhar
++ 求 구 buscar
++ 因 인 causa
++ 色 색 cor
++ 徵 징 sinal
++ 殊 수 distinto
++ 離 리 afastar-se
++ 區 구 separar
++ 率 솔 franco
++ 徑 경 atalho
++ 遂 수 cumprir
++ 璧 벽 jade
++ 寧 녕 sossego
++ 規 규 regra
++ 一 일 um
++ 測 측 medir
++ 否 부 negar
++ 築 축 construir
++ 備 비 preparar
++ 置 치 colocar
++ 施 시 executar
++ 始 시 começar
++ 果 과 fruto
++ 功 공 mérito
++ 構 구 estruturar
++ 船 선 barco
++ 改 개 reformar
++ 樹 수 árvore;erguer
++ 證 증 prova
++ 拓 척 desbravar
++ 幕 막 cortina
++ 城 성 castelo
++ 覽 람 ver
++ 望 망 olhar longe
++ 推 추 impelir
++ 積 적 acumular
++ 極 극 extremo
++ 歷 력 percorrer
++ 史 사 história
++ 具 구 ferramenta, concreto
++ 濟 제 auxiliar
++ 格 격 padrão
++ 可 가 possível
++ 幸 행 sorte
++ 足 족 suficiente
++ 滅 멸 extinguir
++ 限 한 limite
++ 窮 궁 esgotar
++ 盡 진 acabar
++ 秩 질 ordem
++ 序 서 sequência
++ 比 비 comparar
++ 難 난 difícil
++ 滿 만 cheio
++ 映 영 refletir
++ 應 응 responder
++ 抗 항 resistir
++ 己 기 si mesmo
++ 覺 각 despertar
++ 然 연 assim
++ 接 접 contato
++ 祕 비 secreto
++ 聯 련 unir

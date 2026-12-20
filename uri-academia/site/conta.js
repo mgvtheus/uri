@@ -91,7 +91,7 @@ function junta(a, b) {
   const corta = x => {
     if ((x.zerado || 0) >= z) return x;
     const so = o => Object.fromEntries(Object.entries(o || {}).filter(([, v]) => v.ult > z));
-    return { ...x, cartas: so(x.cartas), gram: so(x.gram), letras: so(x.letras), caderno: so(x.caderno), lidos: so(x.lidos), hist: {}, dia: { data: "" }, zerado: z };
+    return { ...x, cartas: so(x.cartas), gram: so(x.gram), letras: so(x.letras), hanja: so(x.hanja), caderno: so(x.caderno), lidos: so(x.lidos), hist: {}, dia: { data: "" }, zerado: z };
   };
   a = corta(a); b = corta(b);
   const recente = (x = {}, y = {}) => {
@@ -110,7 +110,7 @@ function junta(a, b) {
     : a.dia.data > b.dia.data ? a.dia : b.dia;
   return {
     ...velho, ...novo, hist, dia,
-    cartas: recente(a.cartas, b.cartas), gram: recente(a.gram, b.gram), letras: recente(a.letras, b.letras), caderno: recente(a.caderno, b.caderno),
+    cartas: recente(a.cartas, b.cartas), gram: recente(a.gram, b.gram), letras: recente(a.letras, b.letras), hanja: recente(a.hanja, b.hanja), caderno: recente(a.caderno, b.caderno),
     lidos: recente(a.lidos, b.lidos), inicio: a.inicio || b.inicio, mexido: Math.max(a.mexido || 0, b.mexido || 0),
   };
 }
