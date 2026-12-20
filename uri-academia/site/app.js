@@ -165,10 +165,11 @@ const PARTICULAS = { 께서는: "sujeito com muito respeito + tópico", 께서: 
 function detalhe(l, forma) {
   const d = $("#detalhe"), p = MAPA.get(l), c = p && carta(l), cad = !!S.caderno[l] && !S.caderno[l].fora, h = p ? l : forma || l;
   const resto = p && "snp".includes(p.c) && forma && forma.startsWith(l) ? forma.slice(l.length) : "", par = PARTICULAS[resto];
+  const canta = p ? CANAL.filter(m => l in m.w).length : 0;
   const usos = p ? FRASES.filter(x => x.p !== p && x.f.some(t => t[1] === l)).slice(0, 3) : [];
   d.innerHTML = `<div class="linha"><div class="cresce"><div class="gigante" lang="ko" style="font-size:40px">${esc(h)}</div><div class="leitura">${latina(h)}</div>${soa(h)}</div>${botaoSom(h)}<button class="fechar" aria-label="Fechar" id="fx">×</button></div>
     ${p ? `<p class="sentido">${esc(p.pt)}</p><p class="peq suave">${DADOS.classes[p.c]} · ${NOME[grau(c)]}${c && !c.est ? `, ${pl(c.n, "revisão", "revisões")}` : ""}</p>
-      ${forma && forma !== l ? `<p class="peq">Na frase: <b lang="ko">${esc(forma)}</b>${par ? ` = ${esc(l)} + ${resto} (${par})` : ` (forma de ${esc(l)})`}</p>` : ""}
+      ${forma && forma !== l ? `<p class="peq">Na frase: <b lang="ko">${esc(forma)}</b>${par ? ` = ${esc(l)} + ${resto} (${par})` : ` (forma de ${esc(l)})`}</p>` : ""}${canta > 2 ? `<p class="peq suave">Aparece em ${canta} das ${CANAL.length} músicas.</p>` : ""}
       ${p.d ? `<p class="dica">${esc(p.d)}</p>` : ""}
       <div class="cartao plano-fundo"><div class="linha"><div class="cresce">${htmlFrase(p.f, { alvo: l })}<p class="trad">${esc(p.ft)}</p></div>${botaoSom(textoDe(p.f), "mini")}</div></div>
       ${usos.map(x => `<p class="peq"><b lang="ko">${esc(textoDe(x.f))}</b><br><span class="suave">${esc(x.ft)}</span></p>`).join("")}
@@ -185,6 +186,16 @@ function detalhe(l, forma) {
 $("#detalhe").addEventListener("click", e => { if (e.target === $("#detalhe")) $("#detalhe").close(); });
 
 /* ---------- início ---------- */
+// Monte, rio e um mirante de telhado curvo. A luz acompanha a hora do aluno. Parada de propósito: nada se mexe perto do texto.
+const hora = (h = new Date().getHours()) => h < 5 || h >= 19 ? "noite" : h < 9 ? "manha" : h < 17 ? "tarde" : "ocaso";
+const PAISAGEM = `<svg class="paisagem" viewBox="0 0 800 260" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+  <circle cx="664" cy="124" r="26" fill="var(--sol)" opacity=".92"/><circle cx="664" cy="124" r="42" fill="var(--sol)" opacity=".14"/>
+  <path d="M0 196 90 150l70 24 96-62 74 46 92-52 66 44 92-70 84 68 64-32 72 40v104H0z" fill="var(--m1)"/>
+  <path d="M0 222c70-30 130-34 200-14s120 14 190-10 130-18 200 4 140 14 210-12v70H0z" fill="var(--m2)"/>
+  <g fill="var(--m3)"><path d="M662 196c18-2 30-8 40-20 10 12 22 18 40 20l-5 5h-70z"/><path d="M672 181c14-2 22-6 30-15 8 9 16 13 30 15l-4 4h-52z"/><path d="M676 200h5v22h-5zM699 200h5v22h-5zM722 200h5v22h-5zM668 220h67v6h-67z"/>
+  <path d="m600 178 13 24h-7l11 20h-34l11-20h-7zM576 194l9 17h-5l8 14h-25l8-14h-5zM776 186l11 20h-6l10 18h-30l10-18h-6z"/>
+  <path d="M0 240c90-14 190-16 290-6s200 10 290-6 150-14 220-4v36H0z"/></g></svg>`;
+const heroi = dentro => `<header class="heroi ${hora()}">${PAISAGEM}${dentro}</header>`;
 const nomeConta = () => CONTA.id ? CONTA.email : CONTA.ativa ? "Entrar" : "Conta";
 const instalado = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone;
 let convite = null;
@@ -200,8 +211,8 @@ function telaInicio(quieta = false) {
   if (!S.inicio) return telaBoasVindas();
   const r = plano(), conta = g => P.filter(p => grau(carta(p.h)) === g).length, sei = conta("sei"), apr = conta("apr"), seq = sequencia(), lv = LETRAS.filter(l => S.letras[l.h]).length, min = [5, 10, 20, 30];
   desenha(`
-    <header class="heroi"><div><h1>Uri Academia</h1><p><span class="han" lang="ko">안녕하십니까</span><br>Vamos estudar?</p></div><button id="cta">${esc(nomeConta())}</button></header>
-    <section class="cartao principal">
+    ${heroi(`<div><h1 lang="ko">안녕하십니까</h1><p>${seq > 1 ? `${seq} dias seguidos de estudo. Vamos a mais um?` : "Que bom ver você. Vamos estudar?"}</p></div><button id="cta">${esc(nomeConta())}</button>`)}
+    <div class="colunas"><section class="cartao principal">
       <h2>${r.vazio ? "Tudo em dia!" : "Estudo recomendado"}</h2>
       ${r.vazio ? `<p class="suave">O próximo encontro com cada palavra já está marcado. Volte amanhã ou leia algo em “Ler e ouvir”.</p>` : `
       <p class="peq suave" id="lt">Quanto tempo você tem?</p>
@@ -216,7 +227,7 @@ function telaInicio(quieta = false) {
       <p class="peq suave">${sei + apr} de ${P.length} palavras · ${lv} de ${LETRAS.length} letras · ${Object.keys(S.gram).length} de ${G.length} lições de gramática</p>
     </section>
     ${cartaoInstalar()}
-    <p class="peq suave centro">${avisoVoz()}</p>`, false, quieta);
+    <p class="peq suave centro">${avisoVoz()}</p></div>`, false, quieta);
   $("#cta").onclick = () => vai("conta");
   if ($("#tempo")) $("#tempo").onclick = e => { const b = e.target.closest("[data-m]"); if (b) { S.cfg.min = +b.dataset.m; salva(); telaInicio(true); } };
   if ($("#ir")) $("#ir").onclick = () => sessao(plano());
@@ -224,10 +235,10 @@ function telaInicio(quieta = false) {
   ligaInstalar();
 }
 function telaBoasVindas() {
-  desenha(`<header class="heroi"><div><h1>O coreano de Pyongyang, a partir do português</h1><p class="han" lang="ko">우리 말을 배웁시다</p></div></header>
-    <section class="cartao principal"><h2>Já estudei coreano</h2><p class="suave">Um teste de cerca de 5 minutos descobre o que você já sabe e pula essa parte.</p><button class="prim" id="teste">Fazer o nivelamento</button></section>
+  desenha(`${heroi(`<div><h1>O coreano de Pyongyang, a partir do português</h1><p class="han" lang="ko">우리 말을 배웁시다</p></div>`)}
+    <div class="colunas"><section class="cartao principal"><h2>Já estudei coreano</h2><p class="suave">Um teste de cerca de 5 minutos descobre o que você já sabe e pula essa parte.</p><button class="prim" id="teste">Fazer o nivelamento</button></section>
     <section class="cartao"><h2 style="margin-top:0">Estou começando</h2><p class="suave">Começa pelo alfabeto e pelos cumprimentos.</p><button class="largo" id="zero">Começar do zero</button></section>
-    ${CONTA.ativa && !CONTA.id ? `<button class="link largo" id="tenho">Já tenho conta</button>` : ""}${cartaoInstalar()}`);
+    ${CONTA.ativa && !CONTA.id ? `<button class="link largo" id="tenho">Já tenho conta</button>` : ""}${cartaoInstalar()}</div>`);
   $("#zero").onclick = () => { S.inicio = true; salva(); vai("inicio"); };
   $("#teste").onclick = nivelamento;
   if ($("#tenho")) $("#tenho").onclick = () => vai("conta");
@@ -239,8 +250,8 @@ const marcaAlfabeto = () => LETRAS.forEach((l, i) => { if (!S.letras[l.h]) S.let
 const htmlLetra = l => `<div class="linha" style="margin:10px 0"><span class="gigante" lang="ko" style="font-size:52px;min-width:64px;text-align:center">${l.h}</span><div class="cresce"><b>${esc(l.s)}</b><br><span class="peq suave">nome: <span lang="ko">${esc(l.n)}</span> · exemplo: <span lang="ko">${esc(l.e)}</span></span><br><span class="peq">${esc(l.p)}</span></div>${botaoSom(l.e, "mini")}</div>`;
 function telaAlfabeto() {
   desenha(`<h1>Alfabeto: <span lang="ko">조선글</span></h1><p class="suave">Os grupos seguem a ordem das aulas da Uri. Toque em uma letra para ver o nome, o som e uma pista.</p>
-    ${GRUPOS.map((g, i) => { const n = g.l.filter(l => S.letras[l.h]).length; return `<section class="cartao"><div class="linha entre"><h2 style="margin:0">${esc(g.t)}</h2><span class="peq suave">${n} de ${g.l.length}</span></div>
-      <div class="grade">${g.l.map(l => `<button data-l="${l.h}"><span class="han" lang="ko">${l.h}</span><span class="peq suave" lang="ko">${esc(l.n)}</span></button>`).join("")}</div><button class="largo" data-g="${i}">${n < g.l.length ? "Aprender este grupo" : "Praticar"}</button></section>`; }).join("")}
+    <div class="cartoes">${GRUPOS.map((g, i) => { const n = g.l.filter(l => S.letras[l.h]).length; return `<section class="cartao"><div class="linha entre"><h2 style="margin:0">${esc(g.t)}</h2><span class="peq suave">${n} de ${g.l.length}</span></div>
+      <div class="grade">${g.l.map(l => `<button data-l="${l.h}"><span class="han" lang="ko">${l.h}</span><span class="peq suave" lang="ko">${esc(l.n)}</span></button>`).join("")}</div><button class="largo" data-g="${i}">${n < g.l.length ? "Aprender este grupo" : "Praticar"}</button></section>`; }).join("")}</div>
     ${alfabetoPronto() ? "" : `<button class="link largo" id="leio">Já leio o alfabeto todo</button>`}`);
   tela.onclick = e => {
     const g = e.target.closest("[data-g]"), l = e.target.closest("[data-l]");
@@ -264,10 +275,15 @@ function telaGramatica() {
     <ul class="lista">${G.map((g, i) => `<li><button class="item" data-g="${i}"><span class="suave peq" style="min-width:24px">${i + 1}</span><span class="cresce">${esc(g.t)}<br><span class="peq suave">${esc(g.s)}</span></span><span class="ponto ${grau(S.gram[g.id])}" role="img" aria-label="${NOME[grau(S.gram[g.id])]}"></span></button></li>`).join("")}</ul>`);
   tela.onclick = e => {
     const b = e.target.closest("[data-g]"); if (!b) return;
-    const g = G[+b.dataset.g];
-    desenha(`<button class="fechar" aria-label="Voltar" data-volta="gramatica">‹</button>${htmlLicao(g)}<button class="prim" id="pra">Praticar</button>`);
-    $("#pra").onclick = () => praticaGram(g, 5, () => barra(0), () => { $(".fechar").onclick = () => vai("gramatica"); }, (ok, n) => { vai("gramatica"); avisa(`${ok} de ${n} certas`); });
+    abreLicao(G[+b.dataset.g], () => vai("gramatica"));
   };
+}
+function abreLicao(g, sai) {
+  const ms = ordenaCanal().filter(([m]) => m.g.includes(G.indexOf(g))).slice(0, 3);
+  desenha(`<button class="fechar" aria-label="Voltar" id="volta">‹</button><div class="texto">${htmlLicao(g)}${ms.length ? `<h2>Ouça em músicas</h2><ul class="lista">${ms.map(([m, p]) => `<li><button class="item" data-c="${m.i}"><span class="cresce"><b lang="ko">${esc(m.t)}</b><br><span class="peq suave">${esc(m.pt)}</span></span>${pct(p)}</button></li>`).join("")}</ul>` : ""}<button class="prim" id="pra">Praticar</button></div>`);
+  $("#volta").onclick = sai;
+  tela.onclick = e => { const c = e.target.closest("[data-c]"); if (c) abreCanal(CANAL[+c.dataset.c], () => abreLicao(g, sai)); };
+  $("#pra").onclick = () => praticaGram(g, 5, () => barra(0), () => { $(".fechar").onclick = sai; }, (ok, n) => { sai(); avisa(`${ok} de ${n} certas`); });
 }
 
 /* ---------- ler e ouvir ---------- */
@@ -284,8 +300,9 @@ async function telaLer() {
     alvo.innerHTML = `<p class="suave peq">A porcentagem é quanto das palavras você já viu. Comece pelos de 80% ou mais.</p><ul class="lista">${DADOS.textos.map((t, i) => `<li><button class="item" data-t="${i}"><span class="cresce">${esc(t.t)}${S.lidos[t.t] ? ` <span class="peq suave">· lido</span>` : ""}</span>${pct(pctConhecido(t.l.flatMap(l => l.f)))}</button></li>`).join("")}</ul>`;
     alvo.onclick = e => { const b = e.target.closest("[data-t]"); if (b) abreTexto(DADOS.textos[+b.dataset.t], () => vai("ler")); };
   } else if (parteLer === "musicas") {
-    alvo.innerHTML = `<p class="suave peq">Canções tradicionais têm a letra comentada. Das modernas, protegidas por direito autoral, só o que o título e a forma ensinam.</p><ul class="lista">${DADOS.musicas.map((m, i) => `<li><button class="item" data-m="${i}"><span class="cresce"><b lang="ko">${esc(m.t)}</b><br><span class="peq suave">${esc(m.pt)} · ${esc(m.k)}</span></span></button></li>`).join("")}</ul>`;
+    alvo.innerHTML = `<p class="suave peq">Canções tradicionais têm a letra comentada. Das modernas, protegidas por direito autoral, só o que o título e a forma ensinam.</p><h2>Para começar</h2><ul class="lista">${DADOS.musicas.map((m, i) => `<li><button class="item" data-m="${i}"><span class="cresce"><b lang="ko">${esc(m.t)}</b><br><span class="peq suave">${esc(m.pt)} · ${esc(m.k)}</span></span></button></li>`).join("")}</ul>${listaCanal()}`;
     alvo.onclick = e => {
+      const c = e.target.closest("[data-c]"); if (c) return abreCanal(CANAL[+c.dataset.c], () => vai("ler"));
       const b = e.target.closest("[data-m]"); if (!b) return;
       const m = DADOS.musicas[+b.dataset.m];
       desenha(`${volta("ler", m.t)}<p class="sentido">${esc(m.pt)}</p>${m.n.map(x => `<p>${esc(x)}</p>`).join("")}${m.l.length ? `<h2>Letra</h2>${m.l.map(l => `<div class="fala"><div class="cresce">${htmlFrase(l.f)}<div class="trad">${esc(l.ft)}</div></div>${botaoSom(textoDe(l.f), "mini")}</div>`).join("")}` : ""}<h2>Gramática na música</h2>${m.g.map(x => `<p class="dica">${esc(x)}</p>`).join("")}${m.u ? link(m.u, "Abrir a música", "botao") : ""}`);
@@ -297,7 +314,7 @@ async function telaLer() {
     if (!noticias) try { const r = await fetch("noticias.json"); if (!r.ok) throw Error(r.status); noticias = await r.json(); } catch { if (alvo.isConnected) alvo.innerHTML = `<p>Não consegui carregar as manchetes. Conecte-se à internet e tente de novo.</p>`; return; }
     if (!alvo.isConnected) return;
     const itens = noticias.itens.map(n => ({ n, pc: pctConhecido(n.tk) })).sort((x, y) => y.pc - x.pc);
-    alvo.innerHTML = `<p class="suave peq">Manchetes reais, das mais fáceis para você às mais difíceis. Toque nas palavras para ver o sentido; as pontilhadas estão fora do curso. Coletadas em ${new Date(noticias.atualizado).toLocaleDateString("pt-BR")}.</p>${itens.map(({ n, pc }) => `<section class="cartao"><div class="linha"><div class="cresce">${htmlFrase(n.tk)}</div>${pct(pc)}</div><p class="peq suave">${esc(n.f)} · ${esc((n.d || "").split("-").reverse().join("/"))}</p><p class="peq">${link(n.u, "Ler a notícia")}${n.es ? " · " + link(n.es, "Conferir em espanhol") : ""}</p></section>`).join("")}`;
+    alvo.innerHTML = `<p class="suave peq">Manchetes reais, das mais fáceis para você às mais difíceis. Toque nas palavras para ver o sentido; as pontilhadas estão fora do curso. Coletadas em ${new Date(noticias.atualizado).toLocaleDateString("pt-BR")}.</p><div class="cartoes">${itens.map(({ n, pc }) => `<section class="cartao"><div class="linha"><div class="cresce">${htmlFrase(n.tk)}</div>${pct(pc)}</div><p class="peq suave">${esc(n.f)} · ${esc((n.d || "").split("-").reverse().join("/"))}</p><p class="peq">${link(n.u, "Ler a notícia")}${n.es ? " · " + link(n.es, "Conferir em espanhol") : ""}</p></section>`).join("")}</div>`;
   }
 }
 
@@ -333,7 +350,7 @@ async function depoisDeEntrar() {
 }
 function telaConta() {
   const min = S.cfg.novas;
-  const bloco = !CONTA.ativa ? `<b>Contas</b><p class="suave">As contas ainda não foram ligadas neste endereço. Por enquanto, o progresso fica só neste aparelho.</p>`
+  const bloco = !CONTA.ativa ? `<b>Contas</b><p class="suave">As contas ainda não foram ligadas neste site. Por enquanto, o progresso fica só neste aparelho.</p>`
     : CONTA.id ? `<b>${esc(CONTA.email)}</b><p class="peq suave" id="sinc">${esc(estadoSinc || "Seu progresso é enviado sozinho quando há internet.")}</p><button class="largo" id="agora">Sincronizar agora</button><button class="largo" id="sair">Sair da conta</button>`
     : `<h2 style="margin-top:0">${modo === "criar" ? "Criar conta" : "Entrar"}</h2><p class="peq suave">Com uma conta, seu progresso acompanha você em qualquer aparelho.</p><form id="fconta"><label class="campo">E-mail<input type="email" id="em" autocomplete="email" required></label><label class="campo">Senha<input type="password" id="se" minlength="8" autocomplete="${modo === "criar" ? "new-password" : "current-password"}" required></label>${modo === "criar" ? `<p class="peq suave">Pelo menos 8 caracteres. Veja a <a href="privacidade.html">política de privacidade</a>.</p>` : ""}<p id="erro" role="alert" style="color:var(--erro)"></p><button class="prim">${modo === "criar" ? "Criar conta" : "Entrar"}</button></form>
       <button class="link largo" id="troca">${modo === "criar" ? "Já tenho conta" : "Criar uma conta"}</button>${modo === "entrar" ? `<button class="link largo" id="esq">Esqueci a senha</button>` : ""}`;
@@ -387,6 +404,9 @@ function telaCiencia() {
     <h2>Letras latinas só de apoio</h2><p>A leitura em letras latinas aparece apenas enquanto a palavra tem alguma letra que você ainda não estudou, e some sozinha. Assim ela ajuda sem virar muleta.</p>
     <h2>Frases que dá para entender</h2><p>O portal prefere frases e textos em que você já conhece quase tudo, e ordena as manchetes da mais fácil para a mais difícil para você.</p>
     <h2>Gramática explicada e praticada</h2><p>Em adultos, explicar a regra e praticar em seguida costuma render mais do que só ser exposto à língua. Cada lição compara com o português e volta em revisões.</p>
+    <h2>Músicas</h2><p>Numa meta-análise, quem aprendeu com canções guardou mais vocabulário que os grupos de comparação, e a repetição pesa muito. Mas só ouvir ensina pouco. Por isso o estudo por música apresenta as palavras antes, pede que você as procure enquanto ouve, depois as cobra de memória, e traz a música de volta dias depois.</p>
+    <h2>O visual</h2><p>Cores agradáveis ajudam um pouco a reter e a compreender. Já enfeite sem relação com o conteúdo distrai. Por isso a paisagem fica só na entrada, e a tela de exercício é lisa, com letra grande, texto escuro sobre fundo claro e linhas curtas. Tons quentes e cantos redondos são escolha de aconchego: não achamos estudo que prove que ensinam mais.</p>
+    <p class="peq suave">Fontes: ${link("https://www.eurekalert.org/news-releases/941130", "canções e vocabulário")} · ${link("https://ir.lib.uwo.ca/etd/9510", "distribuir e lembrar com canções")} · Brom, Starková e D'Mello, 2018 (visual agradável) · ${link("https://www.eurekalert.org/news-releases/1127304", "detalhes que distraem")} · ${link("https://research.google/pubs/pub38315/", "telas simples")} · ${link("https://journals.uc.edu/index.php/vl/article/view/5765", "largura da linha")}</p>
     <h2>Falar em voz alta</h2><p>Repetir junto com o áudio ajuda ritmo e fluência. Depois, o treino pede a frase de memória.</p>
     <h2>A língua de Pyongyang</h2><p>A grafia e a pronúncia seguem o <span lang="ko">조선말 규범집</span>, a norma oficial. A ordem do alfabeto segue o programa da Uri Academia.</p>
     <h2>Limites</h2><p>${avisoVoz()} O conteúdo ainda não foi revisado por um falante nativo. Os tempos e as quantidades por sessão são escolhas nossas. E nenhum app substitui conversar e ter aula.</p>`);
@@ -406,7 +426,7 @@ async function parte() {
   }
   navigator.storage?.persist?.();
   const livre = () => abaAtual === "inicio" && !tela.classList.contains("cheia");
-  document.addEventListener("visibilitychange", () => { if (document.hidden) { if (tEnvio) sincroniza(); } else if (livre()) vai("inicio"); });
+  document.addEventListener("visibilitychange", () => { if (document.hidden) { if (tEnvio) sincroniza(); } else if (livre()) telaInicio(true); });
   addEventListener("online", sincroniza);
   let tipo = null;
   try { tipo = await CONTA.doLink(); } catch (e) { avisa(e.message); }

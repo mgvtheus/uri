@@ -33,6 +33,10 @@ A dica explica diferença Norte/Sul, pronúncia real (ex.: 있습니다 soa [읻
 `= título em português | pergunta | resposta certa | errada | errada`
 `A | frase marcada | tradução` (A, B ou N para narração)
 
+## canal.txt
+
+Uma música do canal por linha: `título em coreano, igual ao da descrição do vídeo | título em português`. Depois de mudar, rode `python canal.py`.
+
 ## musicas.txt
 `= título original | título em português | tradicional ou moderna | link ou vazio`
 `n | nota de contexto`

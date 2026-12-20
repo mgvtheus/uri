@@ -230,7 +230,7 @@ function acertoRecente() {
 function plano(min = S.cfg.min) {
   viraDia();
   let t = min * 60;
-  const pl = { letras: null, lrev: [], rev: [], novas: 0, gnova: null, grev: [], fala: [], texto: null, linhas: [] }, agora = Date.now();
+  const pl = { letras: null, lrev: [], rev: [], novas: 0, gnova: null, grev: [], fala: [], texto: null, canal: null, linhas: [] }, agora = Date.now();
   const diz = (o, p, s) => pl.linhas.push([o, p, s]);
   const taxa = acertoRecente(), cansado = taxa !== null && taxa < .78, pronto = alfabetoPronto(), conhecidas = P.filter(p => carta(p.h)).length;
   const lembra = h => FSRS.lembranca(carta(h), agora), devidas = vencidas(S.cartas, P.map(p => p.h)).map(h => MAPA.get(h)).sort((a, b) => lembra(a.h) - lembra(b.h));
@@ -242,9 +242,13 @@ function plano(min = S.cfg.min) {
   // Uma lição nova por dia, quando já há palavras suficientes para entender os exemplos.
   const gi = G.findIndex(g => !S.gram[g.id]);
   if (gi >= 0 && min >= 10 && !S.dia.gram && !atrasado && conhecidas >= 6 + gi * 8) { pl.gnova = G[gi]; t -= 150; }
-  if (min >= 20 && !atrasado) {
+  // No máximo um material longo por sessão: a música que está na hora de voltar, um texto, ou uma música nova.
+  const mus = min >= 10 && !atrasado && pronto ? musicaDoDia() : null;
+  if (mus?.volta) { pl.canal = mus; t -= mus.m.d + 60; }
+  if (min >= 20 && !atrasado && !pl.canal) {
     const x = DADOS.textos.filter(x => !S.lidos[x.t]).map(x => [x, pctConhecido(x.l.flatMap(l => l.f))]).sort((a, b) => b[1] - a[1])[0];
     if (x && x[1] >= .8) { pl.texto = { x: x[0], pc: x[1] }; t -= 130; }
+    else if (mus) { pl.canal = mus; t -= mus.m.d + 60; }
   }
   if (!atrasado && S.dia.fala < 12) { pl.fala = embaralha(P.filter(p => carta(p.h) && podeFalar(p))).slice(0, { 5: 1, 10: 2, 20: 3, 30: 5 }[min] || 2); t -= pl.fala.length * 35; }
 
@@ -260,12 +264,13 @@ function plano(min = S.cfg.min) {
   if (pl.letras) diz(`Alfabeto: ${pl.letras.l.map(l => l.h).join(" ")}`, pl.letras.t, "글");
   if (pl.lrev.length) diz("Revisão de letras", pl.lrev.map(l => l.h).join(" "), "글");
   if (pl.rev.length) diz(`${pl.rev.length} ${pl.rev.length > 1 ? "revisões" : "revisão"}`, devidas.length > pl.rev.length ? `as mais perto de serem esquecidas, de ${devidas.length}` : "estão perto de ser esquecidas", "복");
-  if (pl.novas) diz(`${pl.novas} ${pl.novas > 1 ? "palavras novas" : "palavra nova"}`, cansado ? "menos que o normal, para firmar as anteriores" : "as próximas do curso", "새");
+  if (pl.novas) diz(`${pl.novas} ${pl.novas > 1 ? "palavras novas" : "palavra nova"}`, cansado ? "menos que o normal, para firmar as anteriores" : P.some(noCaderno) ? "primeiro as do seu caderno" : "as próximas do curso", "새");
   if (pl.gnova) diz(`Gramática: ${pl.gnova.t}`, "lição nova, com prática em seguida", "문");
   if (pl.grev.length) diz("Revisão de gramática", pl.grev.map(g => g.t).join("; "), "문");
   if (pl.fala.length) diz(`Fala: ${pl.fala.length} ${pl.fala.length > 1 ? "frases" : "frase"}`, "junto com o áudio ou de memória", "말");
   if (pl.texto) diz(`Texto: ${pl.texto.x.t}`, `você já viu ${Math.round(pl.texto.pc * 100)}% das palavras`, "읽");
-  pl.min = Math.max(1, Math.round((pl.rev.length * 9 + pl.novas * 45 + (pl.letras ? 150 : 0) + pl.lrev.length * 7 + (pl.gnova ? 150 : 0) + pl.grev.length * 25 + pl.fala.length * 35 + (pl.texto ? 130 : 0)) / 60));
+  if (pl.canal) diz(`Música: ${pl.canal.m.pt}`, pl.canal.volta ? "hora de ouvir de novo" : `você já viu ${Math.round(pctMusica(pl.canal.m) * 100)}% das palavras`, "곡");
+  pl.min = Math.max(1, Math.round((pl.rev.length * 9 + pl.novas * 45 + (pl.letras ? 150 : 0) + pl.lrev.length * 7 + (pl.gnova ? 150 : 0) + pl.grev.length * 25 + pl.fala.length * 35 + (pl.texto ? 130 : 0) + (pl.canal ? pl.canal.m.d + 60 : 0)) / 60));
   pl.vazio = !pl.linhas.length;
   return pl;
 }
@@ -292,9 +297,12 @@ function distancia(a, b) {
 const QWERTY = { q: "ㅂ", w: "ㅈ", e: "ㄷ", r: "ㄱ", t: "ㅅ", y: "ㅛ", u: "ㅕ", i: "ㅑ", o: "ㅐ", p: "ㅔ", a: "ㅁ", s: "ㄴ", d: "ㅇ", f: "ㄹ", g: "ㅎ", h: "ㅗ", j: "ㅓ", k: "ㅏ", l: "ㅣ", z: "ㅋ", x: "ㅌ", c: "ㅊ", v: "ㅍ", b: "ㅠ", n: "ㅜ", m: "ㅡ", Q: "ㅃ", W: "ㅉ", E: "ㄸ", R: "ㄲ", T: "ㅆ", O: "ㅒ", P: "ㅖ" };
 const FILAS = ["qwertyuiop", "asdfghjkl", "zxcvbnm"];
 
+const noCaderno = p => !carta(p.h) && !!S.caderno[p.h] && !S.caderno[p.h].fora;
+// pl.lista: palavras novas escolhidas (estudo por música). pl.sai: para onde voltar.
 function sessao(pl) {
   paraSom();
-  const novas = P.filter(p => !carta(p.h)).slice(0, pl.novas), r = embaralha(pl.rev), a = [...novas], fila = [];
+  const sai = pl.sai || (() => vai("inicio"));
+  const novas = pl.lista || P.filter(p => !carta(p.h)).sort((a, b) => noCaderno(b) - noCaderno(a)).slice(0, pl.novas), r = embaralha(pl.rev), a = [...novas], fila = [];
   const ritmo = a.length ? Math.max(1, Math.min(4, Math.floor(r.length / a.length))) : 1;
   while (r.length || a.length) {
     if (a.length) fila.push({ t: "nova", p: a.shift() });
@@ -308,9 +316,10 @@ function sessao(pl) {
   if (pl.letras) poe({ t: "letras", g: pl.letras, nova: true }, 0);
   if (pl.lrev.length) poe({ t: "letras", g: { t: "Revisão de letras", l: pl.lrev } }, 0);
   if (pl.texto) fila.push({ t: "texto", x: pl.texto.x });
-  if (!fila.length) return vai("inicio");
+  if (pl.canal) fila.push({ t: "canal", x: pl.canal.m });
+  if (!fila.length) return sai();
   let feitos = 0, certos = 0, total = 0;
-  const topo = () => barra(feitos / (feitos + fila.length + 1)), liga = () => { $(".fechar").onclick = () => vai("inicio"); };
+  const topo = () => barra(feitos / (feitos + fila.length + 1)), liga = () => { $(".fechar").onclick = sai; };
   const pronto = (ok = 0, n = 0) => { feitos++; certos += ok; total += n; passo(); };
 
   function passo() {
@@ -318,6 +327,7 @@ function sessao(pl) {
     if (!fila.length) return fim();
     const it = fila.shift();
     if (it.t === "texto") { if (fila.length) { fila.push(it); return passo(); } return abreTexto(it.x, pronto); }
+    if (it.t === "canal") { if (fila.length) { fila.push(it); return passo(); } return abreCanal(it.x, pronto, sai); }
     if (it.t === "letras") return blocoLetras(it.g, !!it.nova, topo, liga, pronto);
     if (it.t === "gram") return blocoGram(it.g, !!it.nova, topo, liga, pronto);
     if (it.t === "fala") return umaFala(it.p, topo, liga, () => pronto(), () => {
@@ -370,7 +380,7 @@ function sessao(pl) {
       pergunta({ topo, liga, responde, duas: true, ops: embaralha([p, ...distratores(p, 3, q => !nela.has(q.h))]).map(q => op(q, `<span class="han" lang="ko">${esc(q.h)}</span>${precisaLeitura(q.h) ? `<br><span class="peq suave">${latina(q.h)}</span>` : ""}`)), html: `<p class="suave">Qual palavra falta? As opções estão na forma do dicionário.</p>${htmlFrase(fr.f, { buraco: p.h, meio: true })}<p class="sentido">${esc(fr.ft)}</p>` });
     } else if (forma === "montar") montaFrase(fr, topo, liga, n => conclui(n, n === 2 ? "Quase. O verbo está no lugar; esta é a ordem mais natural:" : ""));
     else if (forma === "ouvirfrase") {
-      const txt = textoDe(fr.f), outras = embaralha(FRASES.filter(q => q.ft !== fr.ft && Math.abs(q.f.length - fr.f.length) < 3)).slice(0, 2);
+      const txt = textoDe(fr.f), outras = embaralha(FRASES.filter(q => q.ft !== fr.ft && Math.abs(q.f.length - fr.f.length) < 3)).filter((q, i, l) => l.findIndex(x => x.ft === q.ft) === i).slice(0, 2);
       pergunta({ topo, liga, responde, ops: embaralha([{ r: esc(fr.ft), ok: true }, ...outras.map(q => ({ r: esc(q.ft) }))]), html: `<p class="suave">O que a pessoa disse?</p><div>${botaoSom(txt, "grande")}</div><div style="margin-top:12px">${botaoLento(txt)}</div>` });
       toca(txt);
     } else digita(p, conclui);
@@ -417,8 +427,8 @@ function sessao(pl) {
   function fim() {
     const outro = plano(), pc = total ? Math.round(certos / total * 100) : 100;
     desenha(`<div class="pergunta"><p class="han" lang="ko" style="font-size:30px;color:var(--cor)">수고했습니다!</p><h1>Sessão concluída</h1><p class="sentido"><b class="placar">${pc}%</b><br>de acerto em ${total} ${total === 1 ? "resposta" : "respostas"}</p><p class="suave">${novas.length ? `${novas.length} ${novas.length > 1 ? "palavras novas" : "palavra nova"}. ` : ""}O próximo encontro com cada uma já está marcado.</p></div>
-      <button class="prim" id="ok">Voltar ao início</button>${outro.vazio ? "" : `<button class="largo" id="mais">Continuar (cerca de ${outro.min} min)</button>`}`, true);
-    $("#ok").onclick = () => vai("inicio");
+      <button class="prim" id="ok">${pl.sai ? "Voltar à música" : "Voltar ao início"}</button>${outro.vazio || pl.sai ? "" : `<button class="largo" id="mais">Continuar (cerca de ${outro.min} min)</button>`}`, true);
+    $("#ok").onclick = sai;
     if ($("#mais")) $("#mais").onclick = () => sessao(outro);
     if (CONTA.id) sincroniza();
   }
@@ -432,7 +442,7 @@ function nivelamento() {
   let q = 0;
   const topo = () => barra(Math.min(.97, q / 36)), liga = () => { $(".fechar").onclick = () => vai("inicio"); };
   const mudo = "Não chute: “Não sei” deixa o resultado mais certeiro.";
-  const faz = (html, ops, depois, duas) => pergunta({ topo, liga, html: `${html}<p class="peq suave">${mudo}</p>`, ops, duas, responde: ok => { q++; setTimeout(() => depois(ok), 350); } });
+  const faz = (html, ops, depois, duas) => pergunta({ topo, liga, html: `${html}<p class="peq suave">${mudo}</p>`, ops, duas, responde: ok => { q++; const aqui = $(".pergunta"); setTimeout(() => aqui.isConnected && depois(ok), 350); } });
 
   const SIL = ["나무", "한글", "평양", "외국", "뻐스"];
   let certasL = 0;

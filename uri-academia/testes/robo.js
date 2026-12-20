@@ -1,7 +1,7 @@
 // Cole no console do navegador com o portal aberto em localhost, ou carregue com <script>.
 // Um aluno-robô estuda vários dias seguidos (o relógio é adiantado) e anota qualquer erro. Apaga o progresso local!
 async function robo({ dias = 30, acerto = .9, min = 20, comVoz = true, nivel = false } = {}) {
-  const erros = [], visto = {}, resumo = [], agora = Date.now.bind(Date); let passa = 0, certa = [];
+  const erros = [], visto = {}, resumo = [], agora = Date.now.bind(Date); let passa = 0, certa = [], musicas = 0;
   const anota = e => { if (erros.length < 20) erros.push(String(e)); };
   addEventListener("error", e => anota(e.message + " linha " + e.lineno)); addEventListener("unhandledrejection", e => anota("P " + (e.reason && e.reason.stack)));
   Date.now = () => agora() + passa;
@@ -11,6 +11,7 @@ async function robo({ dias = 30, acerto = .9, min = 20, comVoz = true, nivel = f
   async function joga() {
     for (let n = 0; n < 900; n++) {
       await espera(1);
+      if (q("#feita")) { musicas++; q("#toca") || anota("música sem vídeo"); q("#fichas button").click(); q("#conf").click(); q("#feita").click(); continue; }
       if (!tela.classList.contains("cheia")) return;
       const t = (q(".pergunta .suave") || q(".pergunta b") || q("h1") || {}).textContent || "?", k = t.replace(/·.*/, "").slice(0, 34); visto[k] = (visto[k] || 0) + 1;
       if (/undefined|NaN|\[object/.test(tela.textContent)) anota("texto estranho: " + tela.textContent.slice(0, 120));
@@ -35,5 +36,5 @@ async function robo({ dias = 30, acerto = .9, min = 20, comVoz = true, nivel = f
     passa += DIA;
   }
   Date.now = agora; pergunta = p0;
-  return { erros, visto, resumo, colunas: "dia,min,palavras,letras,lições,textos,revisões" };
+  return { erros, visto, resumo, musicas, colunas: "dia,min,palavras,letras,lições,textos,revisões" };
 }

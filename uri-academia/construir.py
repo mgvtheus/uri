@@ -152,6 +152,23 @@ def ler():
                 musicas=musicas, aulas=aulas, alfabeto=alfabeto, classes=CLASSES)
 
 
+def canal(d):
+    """Músicas do canal, analisadas por canal.py. Só contagens de palavras do curso; a letra não passa por aqui."""
+    arq = CONTEUDO / "_corpus" / "canal.json"
+    if not arq.exists():
+        return []
+    sabe = {p["h"] for p in d["palavras"]} | set(d["apoio"])
+    licao = lambda t: next((i for i, g in enumerate(d["gramatica"]) if g["t"].startswith(t)), None)
+    saida = []
+    for m in json.loads(arq.read_text(encoding="utf-8")):
+        g = [licao(t) for t in m["g"]]
+        if None in g:
+            erros.append(f"canal.json: lição não encontrada para {m['t']}: {m['g']}")
+        saida.append({"t": m["t"], "pt": m["pt"], "v": m["v"], "d": m["d"], "n": m["n"], "g": sorted(x for x in g if x is not None), **({"i_": m["i"]} if "i" in m else {}),
+                      "w": {l: n for l, n in sorted(m["w"].items(), key=lambda x: (-x[1], x[0])) if l in sabe}})
+    return saida
+
+
 def gravacoes():
     origem, destino = CONTEUDO / "gravacoes", SITE / "audio"
     indice = {}
@@ -183,6 +200,7 @@ def icones():
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     d = ler()
+    d["canal"] = canal(d)
     if erros:
         sys.exit(f"{len(erros)} problema(s). Corrija antes de continuar:\n" + "\n".join(erros[:60]))
     d["gravacoes"] = gravacoes()
@@ -190,12 +208,17 @@ def main():
         icones()
     (SITE / "dados.js").write_text("const DADOS=" + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
     # A versão muda quando qualquer arquivo do app muda, para os aparelhos se atualizarem.
-    casca = [f for f in sorted(SITE.iterdir()) if f.is_file() and f.name not in ("sw.js", "noticias.json")]
+    for f in SITE.glob("*.js*"):
+        if re.search(r"sb_secret_\w{8}", f.read_text(encoding="utf-8")):
+            sys.exit(f"PARE: há uma chave secreta do Supabase em {f.name}. Apague-a do arquivo e gere outra no painel.")
+    url = re.search(r'url:\s*"(.*?)"', (SITE / "config.js").read_text(encoding="utf-8"))[1]
+    print("Contas:", "ligadas em " + url if re.fullmatch(r"https://[a-z0-9-]+\.supabase\.co/*", url) else "DESLIGADAS. Em site/config.js falta o endereço https://xxxx.supabase.co do projeto.")
+    casca = [f for f in sorted(SITE.iterdir()) if f.is_file() and not f.name.startswith(".") and f.name not in ("sw.js", "noticias.json")]
     versao = hashlib.sha1(b"".join(f.read_bytes() for f in casca)).hexdigest()[:10]
     sw = (SITE / "sw.js").read_text(encoding="utf-8")
     (SITE / "sw.js").write_text(re.sub(r'const VERSAO = ".*?"', f'const VERSAO = "{versao}"', sw), encoding="utf-8")
     print(f"{len(d['palavras'])} palavras em {len(d['unidades'])} unidades, {len(d['gramatica'])} lições, {len(d['textos'])} textos, "
-          f"{len(d['musicas'])} músicas, {len(d['gravacoes'])} gravações. Versão {versao}")
+          f"{len(d['musicas'])} canções comentadas, {len(d['canal'])} músicas do canal, {len(d['gravacoes'])} gravações. Versão {versao}")
 
 
 if __name__ == "__main__":

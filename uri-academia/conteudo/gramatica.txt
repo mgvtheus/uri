@@ -266,6 +266,26 @@ q | 저기에서 책을 ___ 사람은 누구입니까? (읽다, agora) | 읽는 
 q | ___ 나라입니다. (아름답다) | 아름다운 | 아름답는 ; 아름다울 | É um país bonito.
 q | 어제 ___ 사람은 의사입니다. (만나다) | 만난 | 만나는 ; 만날 | A pessoa que encontrei ontem é médica.
 
+= Ao mesmo tempo | verbo + (으)며 / (으)면서
+t | Ligam duas ações feitas juntas, como "cantando" em "vai cantando". Depois de vogal ou ㄹ, 며 e 면서; depois de consoante, 으며 e 으면서.
+t | 면서 é comum na conversa. 며 é da escrita, das notícias e das canções, e também pode ser só "e".
+x | 노래를 부르으며 | 노래를 부르며 | 부르 termina em vogal, então não entra 으.
+e | 동무들이=동무 노래를=노래 부르며=부르다 걷습니다=걷다. | Os colegas caminham cantando.
+e | 아버지는=아버지 차를=차 마시면서=마시다 신문을=신문 봅니다=보다. | Meu pai lê o jornal tomando chá.
+e | 기발을=기발 날리며=날리다 대오가=대오 나갑니다=나가다. | A tropa avança com a bandeira ao vento.
+q | 음악을 들으___ 공부합니다. | 면서 | 지만 ; 러 | Estudo ouvindo música.
+q | 나는 노래를 부르___ 일합니다. | 며 | 으며 ; 지 | Trabalho cantando.
+
+= Mesmo que | verbo + 아도 / 어도 / 여도
+t | Quer dizer "mesmo que" ou "embora". A vogal segue a regra do passado: 가도, 먹어도, 하여도 (ou 해도).
+t | Depois de ㅣ, ㅐ, ㅔ, ㅚ, ㅟ, ㅢ, o Norte escreve 여도: 피여도, 되여도.
+x | 길이 멀아도 | 길이 멀어도 | A vogal de 멀 é ㅓ, então entra 어도.
+e | 길이=길 멀어도=멀다 우리는=우리 갑니다=가다. | Mesmo que o caminho seja longo, nós vamos.
+e | 비가=비 와도=오다 학교에=학교 갑니다=가다. | Vou à escola mesmo que chova.
+e | 바빠도=바쁘다 매일 공부합니다=공부하다. | Estudo todo dia, mesmo ocupado.
+q | 날씨가 추___ 밖에서 놉니다. | 워도 | 우면 ; 워서 | Brincam lá fora mesmo com frio.
+q | 시간이 없___ 신문을 읽습니다. | 어도 | 아도 ; 으면 | Leio o jornal mesmo sem tempo.
+
 = Transformar ação em coisa | 는것 / ㄴ것 / ㄹ것
 t | 것 ("coisa") transforma uma frase em nome: 읽는것 é "ler" ou "o que se lê". No Norte, vem colado: 먹는것, 아는것.
 t | Depois dele entram as partículas: 읽는것을 좋아합니다 (gosto de ler).
@@ -334,3 +354,25 @@ e | 녀성들이=녀성 회의에=회의 참가하였다=참가하다. | As mulh
 e | 래일 바다가에=바다가 갑시다=가다. | Vamos à praia amanhã.
 q | ___자들이 일합니다. (norma do Norte) | 로동 | 노동 ; 노돈 | Os operários trabalham.
 q | 여름에 ___을 갑니다. (norma do Norte) | 려행 | 여행 ; 녀행 | No verão vou viajar.
+
+= Nas canções: vontade e convite | verbo + (으)리라 / 자 / 세
+t | (으)리라 promete ou prevê, com tom solene: 가리라, "hei de ir". Em versos curtos vira só 리.
+t | 자 convida, "vamos!": 나가자. É a versão íntima de 갑시다. 세 convida no mesmo sentido, com sabor antigo: 가세.
+t | São formas de canto, lema e literatura. Na conversa com desconhecidos, use (으)ㅂ시다 e 겠습니다.
+x | 먹리라 | 먹으리라 | Depois de consoante entra 으.
+e | 우리는=우리 한길을=한길 가리라=가다! | Seguiremos um só caminho!
+e | 앞으로=앞 나가자=나가다! | Avancemos!
+e | 함께 노래를=노래 부르세=부르다. | Cantemos juntos.
+q | 조국을 영원히 지키___! | 리라 | 으리라 ; 습니까 | Defenderei a pátria para sempre!
+q | 우리 함께 나가___! | 자 | 리 ; 까 | Avancemos juntos!
+
+= Nas canções: emoção e chamado | 네 / 여라 / 이여, 아
+t | 네 no fim do verbo mostra emoção ou descoberta: 빛나네, "como brilha!". Também aparece na conversa íntima.
+t | 아라, 어라, 여라 e 라 mandam ou desejam, dirigindo-se a todos: 빛나라, "brilhe!".
+t | Para chamar algo ou alguém: 이여 ou 여 é solene (조국이여, "ó pátria!"); 아 ou 야 é íntimo (영남아).
+x | 조국여 | 조국이여 | Depois de consoante, 이여.
+e | 별이=별 빛나네=빛나다. | Como brilham as estrelas!
+e | 조국이여=조국, 영원히 빛나라=빛나다! | Ó pátria, brilhe para sempre!
+e | 바다가=바다 참 아름답네=아름답다. | Que mar bonito!
+q | 꽃이 피___. | 네 | 자 ; 리까 | Olhe, as flores se abrem!
+q | 승리의 노래 울___! (울리다) | 려라 | 아라 ; 습니까 | Ressoe, canção da vitória!

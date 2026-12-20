@@ -410,3 +410,59 @@
 불멸 | s | imortalidade; imortal | 불멸의=불멸 업적입니다=업적. | São feitos imortais. | Muito comum no estilo oficial.
 숭고하다 | a | ser sublime, nobre | 숭고한=숭고하다 뜻입니다=뜻. | É um propósito nobre.
 고귀하다 | a | ser precioso, nobre | 고귀한=고귀하다 성과입니다=성과. | É um resultado precioso.
+
+# Músicas 1: coração e caminho
+노래 | s | canção | 함께 노래를=노래 부릅시다=부르다. | Vamos cantar juntos. | "Cantar" é 노래를 부르다 ou 노래하다.
+마음 | s | coração, sentimento | 안나는=안나 마음이=마음 좋습니다=좋다. | A Anna tem bom coração.
+가슴 | s | peito; coração (poético) | 가슴이=가슴 뜨겁습니다=뜨겁다. | O peito está em chamas. | Nas canções vale mais que 마음 para emoção forte.
+뜨겁다 | a | estar quente, ser ardente | 차가=차 뜨겁습니다=뜨겁다. | O chá está quente.
+심장 | s | coração (órgão; também poético) | 심장이=심장 빨리 뜁니다=뛰다. | O coração bate rápido.
+뛰다 | v | correr, saltar; bater (o coração) | 아이들이=아이 공원에서=공원 뜁니다=뛰다. | As crianças correm no parque.
+앞길 | s | o caminho à frente, o futuro | 앞길이=앞길 멉니다=멀다. | O caminho à frente é longo.
+따르다 | v | seguir, acompanhar | 아이가=아이 어머니를=어머니 따릅니다=따르다. | A criança segue a mãe. | 따라 depois de 을/를 é "seguindo, ao longo de".
+나가다 | v | sair; avançar | 밖으로=밖 나갑시다=나가다. | Vamos sair. | Nas canções, 나가자 é "avancemos!".
+밖 | s | fora, lado de fora | 밖은=밖 춥습니다=춥다. | Lá fora está frio.
+땅 | s | terra, chão | 이 땅은=땅 아름답습니다=아름답다. | Esta terra é bonita.
+별 | s | estrela | 밤하늘에=하늘 별이=별 많습니다=많다. | Há muitas estrelas no céu da noite.
+태양 | s | sol | 태양이=태양 뜨겁습니다=뜨겁다. | O sol está quente. | No estilo oficial, é imagem para os líderes.
+노을 | s | vermelho do céu ao nascer ou pôr do sol | 저녁노을이=노을 아름답습니다=아름답다. | O pôr do sol está bonito.
+빛나다 | v | brilhar | 별이=별 빛납니다=빛나다. | As estrelas brilham.
+찬란하다 | a | ser radiante, brilhante | 앞길이=앞길 찬란합니다=찬란하다. | O futuro é radiante.
+행복 | s | felicidade | 가족의=가족 행복이=행복 제일입니다=제일. | A felicidade da família vem em primeiro lugar.
+세상 | s | mundo | 세상은=세상 넓습니다=넓다. | O mundo é vasto.
+넓다 | a | ser largo, amplo | 방이=방 넓습니다=넓다. | O quarto é espaçoso. | Soa [널따] na forma do dicionário.
+영원히 | d | para sempre | 나는=나 이 날을=날 영원히 못잊습니다=잊다. | Nunca vou esquecer este dia.
+날 | s | dia | 오늘은=오늘 좋은=좋다 날입니다=날. | Hoje é um bom dia. | 그날 é "naquele dia".
+때 | s | hora, momento em que | 배고플=배고프다 때는=때 이 빵을=빵 먹습니다=먹다. | Quando estou com fome, como este pão.
+품 | s | colo, abraço, seio | 아이가=아이 어머니의=어머니 품에서=품 잡니다=자다. | A criança dorme no colo da mãe. | "Nos braços da pátria" é 조국의 품.
+힘 | s | força | 우리는=우리 힘이=힘 있습니다=있다. | Nós temos força.
+미래 | s | futuro | 아이들은=아이 우리의=우리 미래입니다=미래. | As crianças são o nosso futuro.
+
+# Músicas 2: marchas e hinos
+승리 | s | vitória | 승리는=승리 우리의것입니다=우리. | A vitória é nossa.
+승리하다 | v | vencer | 우리가=우리 승리하였습니다=승리하다. | Nós vencemos.
+영광 | s | glória | 조국에=조국 영광이=영광 있으라=있다! | Glória à pátria! | 으라 é um desejo solene.
+기발 | s | bandeira | 거리에=거리 기발이=기발 많습니다=많다. | Há muitas bandeiras na rua. | No Sul se escreve 깃발.
+붉은기 | s | bandeira vermelha | 붉은기가=붉은기 바람에=바람 날립니다=날리다. | A bandeira vermelha tremula ao vento.
+날리다 | v | tremular; fazer voar | 눈이=눈 바람에=바람 날립니다=날리다. | A neve voa ao vento.
+병사 | s | soldado | 오빠는=오빠 병사입니다=병사. | Meu irmão mais velho é soldado.
+전사 | s | combatente | 전사들이=전사 노래를=노래 부릅니다=부르다. | Os combatentes cantam.
+대오 | s | fileira, tropa em marcha | 대오가=대오 거리로=거리 나갑니다=나가다. | A tropa avança pela rua.
+한길 | s | um só caminho | 우리는=우리 한길을=한길 갑니다=가다. | Seguimos um só caminho.
+신념 | s | convicção | 신념이=신념 있으면=있다 길이=길 있습니다=있다. | Havendo convicção, há caminho.
+맹세 | s | juramento | 이것은=이것 나의=나 맹세입니다=맹세. | Este é o meu juramento.
+폭풍 | s | tempestade | 바다에=바다 폭풍이=폭풍 붑니다=불다. | Há uma tempestade no mar.
+강철 | s | aço | 공장에서=공장 강철을=강철 생산합니다=생산하다. | A fábrica produz aço.
+시련 | s | provação, dificuldade | 우리는=우리 많은=많다 시련을=시련 이겼습니다=이기다. | Superamos muitas provações.
+이기다 | v | vencer, superar | 우리가=우리 이깁니다=이기다. | Nós vencemos.
+운명 | s | destino | 이것이=이것 나의=나 운명입니다=운명. | Este é o meu destino.
+통일 | s | reunificação, unificação | 조국통일은=통일 인민의=인민 뜻입니다=뜻. | A reunificação da pátria é a vontade do povo.
+지키다 | v | guardar, defender; cumprir | 나는=나 시간을=시간 지킵니다=지키다. | Eu sou pontual. | 시간을 지키다, "guardar a hora", é ser pontual.
+받들다 | v | apoiar, honrar, erguer com respeito | 그 뜻을=뜻 받들어=받들다 일합니다=일하다. | Trabalha honrando essa vontade.
+이끌다 | v | conduzir, guiar | 선생님이=선생 학생들을=학생 이끕니다=이끌다. | O professor conduz os alunos.
+울리다 | v | ressoar; fazer soar | 노래가=노래 울립니다=울리다. | A canção ressoa.
+떨치다 | v | fazer ressoar (a fama), dar a conhecer | 이름을=이름 온 세상에=세상 떨쳤습니다=떨치다. | Fez seu nome ecoar por todo o mundo.
+만세 | x | viva! | 조국 만세! | Viva a pátria! | Ao pé da letra, "dez mil anos".
+락원 | s | paraíso | 이 섬은=섬 아이들의=아이 락원입니다=락원. | Esta ilha é um paraíso para as crianças. | No Sul, 낙원.
+령도 | s | liderança, direção | 당의=당 령도를=령도 받습니다=받다. | Recebe a direção do partido. | No Sul, 영도.
+굳다 | a | ser firme, endurecer | 신념이=신념 굳습니다=굳다. | A convicção é firme.

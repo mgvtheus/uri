@@ -1,0 +1,127 @@
+// Músicas do canal https://www.youtube.com/@SongsfromtheDPRK : título original | título em português
+// A letra não é guardada aqui: ela está na descrição de cada vídeo, no YouTube. canal.py guarda só contagens de palavras.
+3대전선 승리향해 앞으로 | Avante, rumo à vitória nas três frentes
+《고난의 행군》정신으로 | Com o espírito da Marcha Árdua
+강철의 사단 앞으로 | Avante, divisão de aço
+그 념원 총대로 빛내리 | Com as armas faremos brilhar esse desejo
+그 위업 빛나라 김정일장군 | Brilhem os feitos do general Kim Jong Il
+김일성대원수님을 영원히 높이 모시리 | Honraremos para sempre o generalíssimo Kim Il Sung
+김정일동지는 우리의 최고사령관 | O camarada Kim Jong Il é o nosso comandante supremo
+내 삶이 꽃펴난 곳 | O lugar onde a minha vida floresceu
+노래하는 우리 위성 | O nosso satélite que canta
+높이 들어라 《ㅌ.ㄷ》의 기발 | Ergam alto a bandeira da União T.D.
+대동강의 해맞이 | O nascer do sol no rio Taedong
+대홍단 삼천리 | A imensidão de Taehongdan
+더 높이 비약하자 나의 조국아 | Salte ainda mais alto, minha pátria
+더 좋은 래일로 | Para um amanhã melhor
+동방의 새 조선은 빛난다 | Brilha a nova Coreia do Oriente
+동지애의 노래 | Canção da camaradagem
+령장이 지켜 선 땅 | A terra que o grande comandante defende
+명령만 내리시라 우리 사단에 | Basta dar a ordem à nossa divisão
+발 맞춰 가자 하나둘셋 | Vamos no mesmo passo, um, dois, três
+밤하늘에 내리는 눈송이야 | Ó flocos de neve que caem do céu da noite
+백두산군대 조선인민군 | Exército Popular da Coreia, o exército do monte Paektu
+백두산바람 분다 | Sopra o vento do monte Paektu
+백두의 말발굽소리 | O som dos cascos no Paektu
+백두의 행군길 이어 우리는 간다 | Seguimos a marcha que veio do Paektu
+병사들 발걸음소리 | O som dos passos dos soldados
+병사들은 군기와 함께 위훈 떨친다 | Os soldados fazem feitos heroicos junto da bandeira
+병사들은 대답했네 | Os soldados responderam
+병사여 총탄 재웟 | Soldado, carregar!
+병사의 발자욱 | As pegadas do soldado
+병사의 행군길 | O caminho de marcha do soldado
+불멸의 선군령도 노래하네 | Cantamos a imortal liderança Songun
+불패의 강국이여 앞으로 | Avante, ó nação invencível
+불패의 무적강군 나간다 | Avança o exército invencível
+붉은기높이 조선은 나간다 | A Coreia avança com a bandeira vermelha ao alto
+붉은 철령 | O passo Chol vermelho
+빛나라 정일봉 | Brilhe, pico Jong Il
+사회주의조국 찬가 | Hino à pátria socialista
+선군승리행진곡 | Marcha da vitória do Songun
+선군의 기치따라 계속혁명 한길로 | Sob a bandeira do Songun, no caminho da revolução contínua
+선군혁명총진군가 | Canção do avanço geral da revolução Songun
+수령님은 영원히 우리와 함께 계시네 | O líder está sempre conosco
+수령님을 따라 천만리 당을 따라 천만리 | Dez milhões de ri com o líder, dez milhões de ri com o partido
+승리에서 승리에로 | De vitória em vitória
+승리의 나팔소리 | O toque de clarim da vitória
+승리의 열병식 | O desfile militar da vitória
+승리의 ５월 | Maio da vitória
+신심드높이 가리라 | Seguiremos cheios de confiança
+어머니당에 드리는 노래 | Canção dedicada ao partido-mãe
+영원한 심장의 노래 | Canção do coração eterno
+영원히 한길을 가리라 | Seguiremos um só caminho para sempre
+오늘도 ７련대는 우리앞에 있어라 | O 7º Regimento ainda hoje está à nossa frente
+오늘의 ７련대 되리라 | Seremos o 7º Regimento de hoje
+오직 조국을 위하여 인민을 위하여 | Só pela pátria, pelo povo
+우리는 더 강해졌다 | Ficamos mais fortes
+우리는 승리자 | Nós somos os vencedores
+우리는 정보로 간다 | Vamos em passo de desfile
+우리 대오 나갈 때 | Quando a nossa tropa avança
+우리를 건드리는자 죽음을 면치못한다 | Quem mexer conosco não escapa da morte
+우리 사단 앞으로 간다 | A nossa divisão avança
+우리 사단 행군해 간다 | A nossa divisão vai em marcha
+우리 식 우리 힘으로 | Do nosso jeito, com a nossa força
+우리의 7.27 | O nosso 27 de julho
+우리의 붉은기 영원히 날려 가리 | Faremos tremular para sempre a nossa bandeira vermelha
+우리의 신념 | A nossa convicção
+우리의 신념은 하나 | A nossa convicção é uma só
+우리의 총대는 용서치 않으리 | As nossas armas não perdoarão
+우리의 총창우에 평화가 있다 | A paz está sobre as nossas baionetas
+우리의 행군길 | O nosso caminho de marcha
+우리 장군님 제일이야 | O nosso general é o melhor
+우리 중대에 사진사 왔네 | O fotógrafo veio à nossa companhia
+위대한 내 나라 | O meu grande país
+위대한 선군령장 만만세 | Viva o grande comandante do Songun
+위대한 선군혁명 만세 | Viva a grande revolução Songun
+위대한 우리 당 찬가 | Hino ao nosso grande partido
+위대한 주체사상 만세 | Viva a grande ideia Juche
+인민은 부르며 따르네 | O povo chama e segue
+일당백의 노래 | Canção do um contra cem
+장군님 걸음에 발을 맞추자 | Acertemos o passo com o do general
+장군님과 붉은기 | O general e a bandeira vermelha
+장군님께 다지는 맹세 | O juramento feito ao general
+장군님께 영광을 | Glória ao general
+장군님 높이 모신 내 조국 | A minha pátria, que honra o general
+장군님 모시여 조선은 빛난다 | Com o general, a Coreia brilha
+장군님 백마타고 달리신다 | O general galopa no cavalo branco
+장군님 선군의 자욱 길이 전하라 | Contem para sempre os passos do general no Songun
+장군님은 백승의 령장 | O general é o comandante das cem vitórias
+장군님은 빨찌산의 아들 | O general é filho de guerrilheiros
+장군님은 새 세기를 향도하신다 | O general guia o novo século
+장군님은 승리의 기치 | O general é a bandeira da vitória
+장군님은 위대한 수호자 | O general é o grande defensor
+장군님은 전초선에 계시네 | O general está no posto avançado
+저녁노을 불탈 때 | Quando o pôr do sol arde
+전사들은 영광을 드리네 | Os combatentes rendem glória
+전사의 념원 | O desejo do combatente
+전선에서 전선에로 | De uma frente a outra
+전진가 | Canção do avanço
+절세의 애국자 김정일장군 | General Kim Jong Il, patriota sem igual
+정일봉에 안개 흐르네 | A névoa corre no pico Jong Il
+정일봉의 우뢰소리 | O trovão do pico Jong Il
+제２의 천리마대진군 앞으로 | Avante, segunda grande marcha Chollima
+조국의 바다 지켜 전대 앞으로 | Avante, frota, defendendo o mar da pátria
+조선아 너를 빛내리 | Coreia, eu te farei brilhar
+조선은 결심하면 한다 | Quando a Coreia decide, faz
+조선의 노래 | Canção da Coreia
+조선의 모습 | O retrato da Coreia
+조선의 장군 | General da Coreia
+조선의 힘 | A força da Coreia
+천리마 달린다 | Corre o Chollima
+철령에 동이 튼다 | Amanhece no passo Chol
+청춘과 용감성 | Juventude e bravura
+청춘송가 | Ode à juventude
+총대로 받들리 우리의 강성대국 | Com as armas sustentaremos a nossa nação próspera
+총대로 시작한 혁명 총대로 완수하리 | A revolução iniciada com armas, com armas a completaremos
+최고사령관동지 건강을 축하함 | Saúde ao camarada comandante supremo
+최고사령관동지를 위하여 복무함 | Servimos ao camarada comandante supremo
+친근한 우리 최고사령관 | O nosso querido comandante supremo
+필승의 그 신념 빛내가리라 | Faremos brilhar a convicção da vitória certa
+하나밖에 없는 조국을 위하여 | Pela pátria, a única que temos
+혁명군가높이 승리해 가리라 | Cantando alto os hinos da revolução, venceremos
+혁명의 눈보라 | A nevasca da revolução
+혁명의 수뇌부 결사옹위하리라 | Defenderemos com a vida o comando da revolução
+혼연일체 | Unidos como um só
+홰불의 대하 흐른다 | Corre o grande rio de tochas
+훈련 또 훈련 | Treino e mais treino
+３대장군의 총 | O fuzil dos três generais

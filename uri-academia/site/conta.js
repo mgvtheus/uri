@@ -2,20 +2,22 @@
 // O app continua funcionando sem internet: o aparelho guarda tudo e envia quando der.
 const CONTA = (() => {
   if (typeof CONFIG === "undefined") return null; // nos testes
-  const ativa = !!(CONFIG.url && CONFIG.chave), GUARDA = "uri-sessao";
+  // Só o endereço do projeto no Supabase serve. Com qualquer outro, o portal segue sem contas em vez de mostrar um formulário que falha.
+  const base = String(CONFIG.url || "").trim().replace(/\/+$/, ""), ativa = /^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(base) && /^(sb_publishable_|eyJ)/.test(CONFIG.chave || ""), GUARDA = "uri-sessao";
   let sessao = null;
   try { sessao = JSON.parse(localStorage.getItem(GUARDA)); } catch { /* sessão inválida: segue sem conta */ }
   const fixa = s => { sessao = s; s ? localStorage.setItem(GUARDA, JSON.stringify(s)) : localStorage.removeItem(GUARDA); };
   const ERROS = {
     invalid_credentials: "E-mail ou senha não conferem.", user_already_exists: "Já existe uma conta com este e-mail. Use Entrar.",
     weak_password: "Senha fraca. Use pelo menos 8 caracteres.", email_not_confirmed: "Confirme o e-mail pelo link que enviamos e tente de novo.",
+    otp_expired: "Este link venceu ou já foi usado. Peça outro.", signup_disabled: "O cadastro está fechado no momento.", PGRST205: "Sua conta existe, mas o servidor ainda não está pronto para guardar o progresso. Avise a Uri Academia.",
     over_email_send_rate_limit: "Muitos e-mails enviados. Tente de novo mais tarde.", validation_failed: "Confira o e-mail digitado.", email_address_invalid: "Confira o e-mail digitado.",
   };
 
   async function pede(caminho, { metodo = "POST", corpo, token, extra } = {}) {
     let r;
     try {
-      r = await fetch(CONFIG.url + caminho, {
+      r = await fetch(base + caminho, {
         method: metodo,
         headers: { apikey: CONFIG.chave, "Content-Type": "application/json", ...(token ? { Authorization: "Bearer " + token } : {}), ...extra },
         body: corpo === undefined ? undefined : JSON.stringify(corpo),
@@ -28,6 +30,7 @@ const CONTA = (() => {
     return j;
   }
   const abre = j => fixa({ token: j.access_token, renova: j.refresh_token, vence: Date.now() + j.expires_in * 1000, id: j.user.id, email: j.user.email });
+  const aqui = () => encodeURIComponent(location.origin + location.pathname); // para onde o link do e-mail volta
   let renovando = null;
   async function token() {
     if (!sessao) throw Error("Entre na sua conta.");
@@ -42,16 +45,17 @@ const CONTA = (() => {
     get id() { return sessao && sessao.id; },
     get email() { return sessao && sessao.email; },
     async criar(email, senha) {
-      const j = await pede("/auth/v1/signup", { corpo: { email, password: senha } });
+      const j = await pede("/auth/v1/signup?redirect_to=" + aqui(), { corpo: { email, password: senha } });
       if (!j.access_token) return false; // falta confirmar o e-mail
       abre(j);
       return true;
     },
     async entrar(email, senha) { abre(await pede("/auth/v1/token?grant_type=password", { corpo: { email, password: senha } })); },
-    esqueci: email => pede("/auth/v1/recover?redirect_to=" + encodeURIComponent(location.origin + location.pathname), { corpo: { email } }),
+    esqueci: email => pede("/auth/v1/recover?redirect_to=" + aqui(), { corpo: { email } }),
     // O link do e-mail volta com a sessão depois do #.
     async doLink() {
       const h = new URLSearchParams(location.hash.slice(1)), t = h.get("access_token");
+      if (ativa && h.get("error")) { history.replaceState(null, "", location.pathname); throw Error(ERROS[h.get("error_code")] || "O link não funcionou. Peça outro."); }
       if (!ativa || !t) return null;
       history.replaceState(null, "", location.pathname);
       const u = await pede("/auth/v1/user", { metodo: "GET", token: t });
@@ -107,7 +111,7 @@ function junta(a, b) {
   return {
     ...velho, ...novo, hist, dia,
     cartas: recente(a.cartas, b.cartas), gram: recente(a.gram, b.gram), letras: recente(a.letras, b.letras), caderno: recente(a.caderno, b.caderno),
-    lidos: { ...a.lidos, ...b.lidos }, inicio: a.inicio || b.inicio, mexido: Math.max(a.mexido || 0, b.mexido || 0),
+    lidos: recente(a.lidos, b.lidos), inicio: a.inicio || b.inicio, mexido: Math.max(a.mexido || 0, b.mexido || 0),
   };
 }
 if (typeof module !== "undefined") module.exports = { junta };

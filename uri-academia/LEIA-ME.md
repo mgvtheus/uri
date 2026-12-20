@@ -17,6 +17,7 @@ Abra http://localhost:8000.
 Os textos ficam em `conteudo/`, e o formato está em `conteudo/FORMATO.md`. Depois de editar, rode `python construir.py`: ele confere tudo, aponta a linha de cada erro e atualiza a versão, para os celulares baixarem a novidade.
 
 - **Manchetes novas:** `python coletar.py`, depois `python construir.py` e publique. Ele guarda só o título, o link e a contagem de palavras, nunca o artigo. No fim, mostra as palavras frequentes que ainda faltam no curso.
+- **Músicas:** `conteudo/canal.txt` tem os títulos e as traduções das músicas do canal Songs from the DPRK. `python canal.py` lê as descrições no YouTube (precisa de `pip install -U yt-dlp` e leva uns 15 minutos) e guarda só contagens de palavras e as lições que cada música ilustra, nunca a letra. Rode de novo depois de acrescentar muitas palavras, e em seguida `python construir.py`.
 - **Voz nativa:** grave cada palavra ou frase em MP3 com o próprio texto no nome, como `안녕하십니까.mp3`, e coloque em `conteudo/gravacoes/`. A gravação passa a tocar no lugar da voz sintética.
 - **Ícone:** o atual é provisório. Troque os arquivos `site/icone-*.png` pelo logo da Uri, nos mesmos tamanhos.
 
@@ -29,9 +30,9 @@ Mudar o título de uma lição de gramática ou o texto de uma palavra reinicia 
 3. Em **Authentication**, escolha uma opção:
    - desligar a confirmação de e-mail, mais simples para começar; ou
    - configurar um servidor de e-mail (SMTP) próprio. O de fábrica é só para testes e envia poucas mensagens. Sem SMTP, "Esqueci a senha" também pode falhar.
-4. Em **Authentication > URL Configuration**, ponha o endereço do portal.
-5. Copie a URL do projeto e a chave pública (`anon` ou `publishable`) para `site/config.js`. Nunca use a chave `service_role`: ela dá acesso aos dados de todos.
-6. Rode `python construir.py` e publique.
+4. Em **Authentication > URL Configuration**, ponha `https://uri-academia.vercel.app` em **Site URL** e `https://uri-academia.vercel.app/**` em **Redirect URLs**. Sem isso, os links dos e-mails abrem no lugar errado.
+5. Copie a URL do projeto (`https://xxxx.supabase.co`, não o endereço do site) e a chave pública (`anon` ou `publishable`) para `site/config.js`. Nunca use a chave `secret` nem a `service_role`: elas dão acesso aos dados de todos.
+6. Rode `python construir.py`, que avisa se as contas ficaram ligadas, e publique.
 
 No plano grátis, o Supabase pausa o projeto depois de cerca de uma semana quase sem uso. O portal continua funcionando nos aparelhos e volta a sincronizar quando você reativar no painel.
 
@@ -66,4 +67,5 @@ node testes/conta.test.js
 - Nenhum falante nativo revisou o conteúdo.
 - A voz sintética tem sotaque de Seul, e nem todo aparelho tem voz em coreano.
 - As contas foram testadas contra um servidor simulado, não contra o Supabase real.
-- O curso tem 380 palavras e cobre cerca de 30% das palavras das notícias analisadas. Ler jornal exige bem mais.
+- As músicas foram analisadas por programa, a partir das letras publicadas no canal. Uma ou outra contagem pode estar errada, e as traduções dos títulos precisam de revisão.
+- O curso tem 432 palavras e cobre cerca de 35% das palavras das notícias e metade das palavras das músicas analisadas. Ler jornal exige bem mais.
