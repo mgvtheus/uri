@@ -466,3 +466,1496 @@
 락원 | s | paraíso | 이 섬은=섬 아이들의=아이 락원입니다=락원. | Esta ilha é um paraíso para as crianças. | No Sul, 낙원.
 령도 | s | liderança, direção | 당의=당 령도를=령도 받습니다=받다. | Recebe a direção do partido. | No Sul, 영도.
 굳다 | a | ser firme, endurecer | 신념이=신념 굳습니다=굳다. | A convicção é firme.
+
+# Leitura 1
+새롭다 | a | ser novo | 새로운=새롭다 기술을=기술 배웁니다=배우다. | Aprendo uma técnica nova.
+자기 | p | si mesmo, próprio | 자기 일을=일 합니다=하다. | Faz o seu próprio trabalho.
+찾다 | v | procurar, encontrar; visitar | 가방을=가방 찾습니다=찾다. | Procuro a bolsa.
+여섯 | n | seis | 여섯 사람이=사람 있습니다=있다. | Há seis pessoas.
+선생님 | s | professor (com respeito) | 선생님, 안녕하십니까? | Olá, professor.
+말씀 | s | palavras (respeitoso) | 선생님의=선생님 말씀입니다=말씀. | São as palavras do professor.
+강조하다 | v | enfatizar, ressaltar | 문제를=문제 다시 강조합니다=강조하다. | Ressalta de novo o problema.
+등 | s | etc., entre outros | 사과, 빵 등을=등 삽니다=사다. | Compro maçãs, pão etc.
+일곱 | n | sete | 일곱 시에=시 일어납니다=일어나다. | Levanto às sete.
+미국 | s | Estados Unidos | 미국 기자가=기자 왔습니다=오다. | Veio um jornalista dos Estados Unidos.
+사업 | s | trabalho, atividade, empreendimento | 사업을=사업 시작합니다=시작하다. | Dá início ao trabalho. | No Norte, 사업 é o trabalho em geral; no Sul, lembra negócios.
+투쟁 | s | luta | 투쟁에서=투쟁 승리합니다=승리하다. | Vencem na luta.
+여덟 | n | oito | 여덟 시에=시 시작합니다=시작하다. | Começo às oito.
+참가자 | s | participante | 참가자들이=참가자 많습니다=많다. | Há muitos participantes.
+훌륭하다 | a | ser excelente | 음식이=음식 훌륭합니다=훌륭하다. | A comida é excelente.
+맞다 | v | estar certo; receber, acolher | 대답이=대답하다 맞습니다=맞다. | A resposta está certa.
+아홉 | n | nove | 아홉 시입니다=시. | São nove horas.
+높다 | a | ser alto, elevado | 산이=산 높습니다=높다. | A montanha é alta.
+못하다 | v | não conseguir, não poder | 오늘은=오늘 가지=가다 못합니다=못하다. | Hoje não posso ir.
+당중앙위원회 | s | Comitê Central do Partido | 당중앙위원회 회의가=회의 있습니다=있다. | Há uma reunião do Comitê Central do Partido.
+한 | n | um, uma (antes do que se conta) | 한 사람이=사람 있습니다=있다. | Há uma pessoa.
+권 | n | volume (contador de livros) | 책 한 권을=권 읽습니다=읽다. | Leio um livro.
+세 | n | três (antes do que se conta) | 책 세 권이=권 있습니다=있다. | Há três livros.
+의하다 | v | basear-se em (에 의하여: por, segundo) | 계획에=계획 의하여=의하다 일합니다=일하다. | Trabalhamos conforme o plano.
+돌아보다 | v | percorrer, visitar; olhar para trás | 공장을=공장 돌아봅니다=돌아보다. | Percorre a fábrica.
+같다 | a | ser igual, parecer | 색이=색 같습니다=같다. | A cor é igual.
+안다 | v | abraçar, carregar nos braços | 어머니가=어머니 아이를=아이 안습니다=안다. | A mãe abraça a criança.
+두 | n | dois, duas (antes do que se conta) | 두 사람이=사람 왔습니다=오다. | Vieram duas pessoas.
+강력하다 | a | ser poderoso | 강력한=강력하다 힘이=힘 있습니다=있다. | Tem uma força poderosa.
+명 | n | contador de pessoas | 학생 세 명이=명 있습니다=있다. | Há três alunos.
+중요하다 | a | ser importante | 건강이=건강 중요합니다=중요하다. | A saúde é importante.
+시작되다 | v | começar, ser iniciado | 공연이=공연 시작됩니다=시작되다. | O espetáculo começa.
+새시대 | s | nova era | 새시대가=새시대 시작됩니다=시작되다. | Começa uma nova era.
+준비 | s | preparação | 회의 준비를=준비 합니다=하다. | Faço os preparativos da reunião.
+철저하다 | a | ser rigoroso, completo | 준비가=준비 철저합니다=철저하다. | A preparação é rigorosa.
+언급하다 | v | mencionar | 그 문제도=문제 언급했습니다=언급하다. | Mencionou também esse problema.
+
+# Leitura 2
+수령 | s | líder (título político) | 인민은=인민 수령을=수령 따릅니다=따르다. | O povo segue o líder.
+열렬하다 | a | ser caloroso, fervoroso | 손님을=손님 열렬하게=열렬하다 환영합니다=환영하다. | Recebem o visitante calorosamente.
+이다 | x | ser (colado ao substantivo) | 나는=나 학생이다=이다. | Sou estudante. | Gruda no substantivo: 학생이다, 학생입니다, 학생이였다.
+위원 | s | membro de comitê | 위원들이=위원 참가했습니다=참가하다. | Os membros do comitê participaram.
+일본 | s | Japão | 일본은=일본 섬 나라입니다=나라. | O Japão é um país insular.
+정치국 | s | Birô Político | 정치국 회의를=회의 진행합니다=진행하다. | Realiza-se a reunião do Birô Político.
+웃다 | v | rir, sorrir | 아이가=아이 웃습니다=웃다. | A criança ri.
+왜 | d | por que | 왜 웃습니까=웃다? | Por que está rindo?
+지역 | s | região, área | 이 지역은=지역 춥습니다=춥다. | Esta região é fria.
+평가하다 | v | avaliar, apreciar | 성과를=성과 높이 평가합니다=평가하다. | Avaliam muito bem o resultado.
+한국 | s | "Hanguk", nome da Coreia do Sul | 한국에=한국 대한=대하다 소식입니다=소식. | É uma notícia sobre a Coreia do Sul. | Na imprensa do Norte, por décadas se disse 남조선; 한국 passou a aparecer nos últimos anos.
+잘 | d | bem | 잘 먹었습니다=먹다. | Comi bem, obrigado.
+이번 | p | este, desta vez | 이번 일요일에=일요일 만납니다=만나다. | Nós nos encontramos neste domingo.
+드리다 | v | dar, oferecer (com respeito) | 할머니에게=할머니 꽃을=꽃 드립니다=드리다. | Ofereço flores à avó.
+인사 | s | cumprimento, saudação | 손님에게=손님 인사를=인사 합니다=하다. | Cumprimento o visitante.
+그래서 | d | por isso | 그래서 왔습니다=오다. | Por isso vim.
+조선인민군 | s | Exército Popular da Coreia | 조선인민군 병사입니다=병사. | É um soldado do Exército Popular da Coreia.
+담보하다 | v | garantir | 승리를=승리 담보합니다=담보하다. | Garante a vitória.
+의지 | s | vontade, determinação | 의지가=의지 강철 같습니다=같다. | A vontade é como aço.
+그런데 | d | mas; e a propósito | 그런데 이름이=이름 무엇입니까=무엇? | E a propósito, qual é o seu nome?
+진정하다 | a | ser verdadeiro | 진정한=진정하다 친선입니다=친선. | É uma amizade verdadeira.
+명백하다 | a | ser claro, evidente | 뜻이=뜻 명백합니다=명백하다. | O sentido é claro.
+립장 | s | posição, postura | 립장이=립장 명백합니다=명백하다. | A posição é clara. | No Sul, 입장.
+밝히다 | v | esclarecer, declarar; iluminar | 립장을=립장 밝혔습니다=밝히다. | Declarou a sua posição.
+굳건하다 | a | ser firme, sólido | 신념이=신념 굳건합니다=굳건하다. | A convicção é sólida.
+하지만 | d | mas | 하지만 비쌉니다=비싸다. | Mas é caro.
+힘있다 | a | ser forte, vigoroso | 노래가=노래 힘있습니다=힘있다. | A canção é vigorosa.
+세우다 | v | erguer, estabelecer; parar | 계획을=계획 세웁니다=세우다. | Faço um plano.
+키우다 | v | criar, fazer crescer | 아이를=아이 키웁니다=키우다. | Cria o filho.
+아직 | d | ainda | 아직 오지=오다 않았습니다=않다. | Ainda não veio.
+요구 | s | exigência, demanda | 인민의=인민 요구가=요구 높습니다=높다. | A exigência do povo é alta.
+당세포 | s | célula do Partido | 당세포 회의를=회의 합니다=하다. | Faz-se a reunião da célula do Partido.
+새것 | s | coisa nova | 이 모자는=모자 새것입니다=새것. | Este chapéu é novo.
+창조하다 | v | criar | 새것을=새것 창조합니다=창조하다. | Criam algo novo.
+조금 | d | um pouco | 조금 기다리십시오=기다리다. | Espere um pouco.
+전하다 | v | transmitir, contar | 소식을=소식 전합니다=전하다. | Transmito a notícia.
+
+# Leitura 3
+교육 | s | educação | 교육이=교육 중요합니다=중요하다. | A educação é importante.
+책임적 | s | responsável | 책임적으로=책임적 일합니다=일하다. | Trabalha com responsabilidade.
+녀자 | s | mulher (oposto de homem) | 녀자 선생입니다=선생. | É uma professora. | No Sul, 여자.
+이르다 | v | chegar a; dizer | 아침부터=아침 밤에=밤 이르기까지=이르다 일합니다=일하다. | Trabalha da manhã até a noite.
+여러 | p | vários | 여러 나라에서=나라 왔습니다=오다. | Vieram de vários países.
+세계 | s | mundo (os países), universo | 세계 여러 나라를=나라 려행합니다=려행. | Viajo por vários países do mundo.
+귀중하다 | a | ser precioso | 시간은=시간 귀중합니다=귀중하다. | O tempo é precioso.
+생명 | s | vida | 생명은=생명 귀중합니다=귀중하다. | A vida é preciosa.
+바치다 | v | dedicar, oferecer | 조국에=조국 생명을=생명 바칩니다=바치다. | Dá a vida pela pátria.
+남자 | s | homem | 저 남자는=남자 의사입니다=의사. | Aquele homem é médico.
+당중앙 | s | centro do Partido (a direção central) | 당중앙의=당중앙 령도를=령도 받습니다=받다. | Recebem a direção do centro do Partido.
+제시하다 | v | apresentar, propor | 새 계획을=계획 제시했습니다=제시하다. | Apresentou um novo plano.
+꿈 | s | sonho | 꿈이=꿈 큽니다=크다. | O sonho é grande.
+실현하다 | v | realizar, concretizar | 꿈을=꿈 실현합니다=실현하다. | Realiza o sonho.
+나이 | s | idade | 나이가=나이 많습니다=많다. | É mais velho.
+영웅 | s | herói | 그는=그 영웅입니다=영웅. | Ele é um herói.
+내세우다 | v | pôr à frente, defender, exaltar | 영웅으로=영웅 내세웁니다=내세우다. | Exaltam-no como herói.
+다 | d | tudo, todos | 다 먹었습니다=먹다. | Comi tudo.
+현실 | s | realidade | 꿈이=꿈 현실로=현실 되였습니다=되다. | O sonho virou realidade.
+월요일 | s | segunda-feira | 월요일에=월요일 시작합니다=시작하다. | Começa na segunda-feira.
+이어 | d | em seguida | 이어 공연을=공연 보았습니다=보다. | Em seguida assistiram ao espetáculo.
+통하다 | v | passar por (을 통하여: por meio de) | 신문을=신문 통하여=통하다 배웁니다=배우다. | Aprendo por meio do jornal.
+새해 | s | ano-novo | 새해에=새해 만납시다=만나다. | Vamos nos ver no ano-novo.
+맞이하다 | v | receber, acolher (pessoa, data) | 새해를=새해 맞이합니다=맞이하다. | Recebemos o ano-novo.
+화요일 | s | terça-feira | 화요일은=화요일 바쁩니다=바쁘다. | Terça-feira é corrida.
+새기다 | v | gravar | 가슴에=가슴 새깁니다=새기다. | Grava no coração.
+지니다 | v | ter consigo, possuir | 신념을=신념 지니고=지니다 삽니다=살다. | Vive com convicção.
+그이 | p | ele (com respeito) | 그이는=그이 우리 선생입니다=선생. | Ele é o nosso professor.
+수업 | s | aula | 수업은=수업 아침에=아침 있습니다=있다. | A aula é de manhã.
+수요일 | s | quarta-feira | 수요일에=수요일 수업이=수업 있습니다=있다. | Há aula na quarta-feira.
+관계 | s | relação, relações | 두 나라의=나라 관계가=관계 좋습니다=좋다. | A relação entre os dois países é boa.
+구축하다 | v | construir, estabelecer | 새 관계를=관계 구축합니다=구축하다. | Constroem uma nova relação.
+노력 | s | esforço | 노력이=노력 필요합니다=필요하다. | É preciso esforço.
+목요일 | s | quinta-feira | 목요일에=목요일 만납시다=만나다. | Vamos nos ver na quinta-feira.
+해군 | s | marinha | 해군 병사가=병사 옵니다=오다. | Vem um soldado da marinha.
+중대하다 | a | ser grave, de grande importância | 중대한=중대하다 문제입니다=문제. | É um problema grave.
+
+# Leitura 4
+뜻깊다 | a | ser significativo | 오늘은=오늘 뜻깊은=뜻깊다 날입니다=날. | Hoje é um dia significativo.
+금요일 | s | sexta-feira | 금요일 저녁입니다=저녁. | É sexta-feira à noite.
+수준 | s | nível | 수준이=수준 높습니다=높다. | O nível é alto.
+높이다 | v | elevar, aumentar | 수준을=수준 높입니다=높이다. | Eleva o nível.
+나서다 | v | apresentar-se, sair à frente | 모두가=모두 거리에=거리 나섭니다=나서다. | Todos saem à rua.
+평화 | s | paz | 우리는=우리 평화를=평화 사랑합니다=사랑하다. | Amamos a paz.
+수호하다 | v | defender, proteger | 평화를=평화 수호합니다=수호하다. | Defendem a paz.
+영화 | s | cinema, filme | 영화를=영화 봅니다=보다. | Vejo um filme.
+토요일 | s | sábado | 토요일에=토요일 영화를=영화 봅니다=보다. | Vejo um filme no sábado.
+열다 | v | abrir | 문을=문 엽니다=열다. | Abro a porta.
+계속 | d | continuamente | 비가=비 계속 옵니다=오다. | A chuva não para.
+같이 | d | junto; como | 같이 갑시다=가다. | Vamos juntos.
+들어가다 | v | entrar (para lá) | 방에=방 들어갑니다=들어가다. | Entro no quarto.
+모시다 | v | acompanhar, receber (com respeito) | 손님을=손님 호텔로=호텔 모십니다=모시다. | Acompanho o visitante ao hotel.
+군대 | s | exército, forças armadas | 형님은=형님 군대에=군대 나갑니다=나가다. | Meu irmão vai para o exército.
+나오다 | v | sair, aparecer | 집에서=집 나옵니다=나오다. | Saio de casa.
+애국 | s | patriotismo | 애국의=애국 마음이=마음 뜨겁습니다=뜨겁다. | O sentimento patriótico é ardente.
+줄기차다 | a | ser vigoroso e contínuo | 줄기차게=줄기차다 나갑니다=나가다. | Avançamos sem parar.
+바로 | d | justamente, logo | 바로 이 집입니다=집. | É justamente esta casa.
+친구 | s | amigo | 친구를=친구 만납니다=만나다. | Encontro um amigo. | No Norte, 동무 é a palavra mais tradicional.
+관련하다 | v | relacionar-se com | 건강과=건강 관련한=관련하다 문제입니다=문제. | É um problema relacionado à saúde.
+현대적 | s | moderno | 공장이=공장 현대적입니다=현대적. | A fábrica é moderna.
+확신 | s | convicção, certeza | 승리의=승리 확신이=확신 있습니다=있다. | Há a certeza da vitória.
+입다 | v | vestir | 옷을=옷 입습니다=입다. | Visto a roupa.
+역할 | s | papel, função | 일군의=일군 역할이=역할 큽니다=크다. | O papel do quadro é grande.
+안전 | s | segurança | 안전이=안전 중요합니다=중요하다. | A segurança é importante.
+보장하다 | v | garantir, assegurar | 안전을=안전 보장합니다=보장하다. | Garante a segurança.
+비서 | s | secretário | 비서가=비서 전합니다=전하다. | O secretário transmite.
+전화 | s | telefone | 전화를=전화 합니다=하다. | Faço uma ligação.
+들다 | v | segurar, levantar; entrar | 가방을=가방 듭니다=들다. | Seguro a bolsa.
+계속되다 | v | continuar | 비가=비 계속됩니다=계속되다. | A chuva continua.
+전진 | s | avanço | 전진은=전진 계속됩니다=계속되다. | O avanço continua.
+료해하다 | v | inteirar-se, informar-se | 공장의=공장 생산을=생산하다 료해합니다=료해하다. | Informa-se sobre a produção da fábrica. | Palavra comum na imprensa do Norte; no Sul, 요해하다 é rara.
+안 | s | dentro | 방 안이=안 따뜻합니다=따뜻하다. | Dentro do quarto está quente. | Antes de um verbo, 안 é "não": 안 갑니다, não vou.
+표명하다 | v | expressar, manifestar | 친선의=친선 뜻을=뜻 표명했습니다=표명하다. | Manifestou a intenção de amizade.
+기쁨 | s | alegria | 기쁨이=기쁨 큽니다=크다. | A alegria é grande.
+
+# Leitura 5
+안겨주다 | v | dar, proporcionar (emoção) | 기쁨을=기쁨 안겨줍니다=안겨주다. | Traz alegria.
+옆 | s | ao lado | 병원 옆에=옆 있습니다=있다. | Fica ao lado do hospital.
+뚜렷하다 | a | ser nítido, evidente | 성과가=성과 뚜렷합니다=뚜렷하다. | O resultado é evidente.
+벌리다 | v | desenvolver, realizar; abrir | 투쟁을=투쟁 벌립니다=벌리다. | Trava uma luta. | No Sul, 벌이다 neste sentido.
+책상 | s | escrivaninha | 책상 앞에=앞 앉습니다=앉다. | Sento-me à escrivaninha.
+우 | s | em cima | 책상 우에=우 책이=책 있습니다=있다. | Há um livro sobre a mesa. | No Sul escreve-se 위.
+해당 | s | correspondente, respectivo | 해당 일군에게=일군 물어보십시오=물어보다. | Pergunte ao funcionário responsável.
+마련하다 | v | preparar, providenciar | 음식을=음식 마련했습니다=마련하다. | Preparou a comida.
+그렇다 | a | ser assim, isso mesmo | 예, 그렇습니다=그렇다. | Sim, é isso mesmo.
+나무 | s | árvore, madeira | 나무를=나무 봅니다=보다. | Olho a árvore.
+아래 | s | embaixo | 나무 아래에서=아래 쉽니다=쉬다. | Descanso embaixo da árvore.
+일떠서다 | v | erguer-se, ser construído | 새 공장이=공장 일떠섰습니다=일떠서다. | Ergueu-se uma nova fábrica. | Muito usado no Norte, sobretudo para obras novas.
+경의 | s | respeito, homenagem | 경의를=경의 드립니다=드리다. | Presto minha homenagem.
+기뻐하다 | v | alegrar-se | 어머니가=어머니 기뻐합니다=기뻐하다. | Minha mãe fica contente.
+사명 | s | missão | 기자의=기자 사명입니다=사명. | É a missão do jornalista.
+확고하다 | a | ser firme, inabalável | 신념이=신념 확고합니다=확고하다. | A convicção é inabalável.
+당원 | s | membro do Partido | 아버지는=아버지 당원입니다=당원. | Meu pai é membro do Partido.
+깊다 | a | ser profundo | 바다가 깊습니다=깊다. | O mar é profundo.
+슬픔 | s | tristeza | 슬픔이=슬픔 깊습니다=깊다. | A tristeza é profunda.
+책임 | s | responsabilidade | 책임이=책임 큽니다=크다. | A responsabilidade é grande.
+단위 | s | unidade (de trabalho) | 단위 책임이=책임 큽니다=크다. | A responsabilidade da unidade é grande. | No Norte, 단위 é também a fábrica, escola ou órgão onde se trabalha.
+적 | s | inimigo | 적을=적 이겼습니다=이기다. | Venceu o inimigo.
+최근 | s | recentemente, últimos tempos | 최근에=최근 비가=비 많습니다=많다. | Ultimamente há muita chuva.
+진리 | s | verdade | 진리를=진리 찾습니다=찾다. | Busca a verdade.
+탐구하다 | v | investigar, pesquisar | 진리를=진리 탐구합니다=탐구하다. | Investiga a verdade.
+축하하다 | v | felicitar, parabenizar | 생일을=생일 축하합니다=축하하다. | Feliz aniversário.
+다지다 | v | firmar, consolidar | 땅을=땅 다집니다=다지다. | Firma o solo.
+존엄 | s | dignidade | 나라의=나라 존엄을=존엄 지킵니다=지키다. | Defende a dignidade do país.
+태도 | s | atitude | 태도가=태도 좋습니다=좋다. | A atitude é boa.
+구체적 | s | concreto, específico | 구체적으로=구체적 말하십시오=말하다. | Fale de modo concreto.
+기대 | s | expectativa | 기대가=기대 큽니다=크다. | A expectativa é grande.
+묻다 | v | perguntar (verbo simples) | 길을=길 물었습니다=묻다. | Perguntei o caminho.
+벌써 | d | já (antes do esperado) | 벌써 봄입니다=봄. | Já é primavera.
+목표 | s | objetivo, meta | 목표가=목표 높습니다=높다. | A meta é alta.
+위력 | s | poder, força | 기술의=기술 위력입니다=위력. | É o poder da técnica.
+전개하다 | v | desenrolar, desenvolver | 투쟁을=투쟁 전개합니다=전개하다. | Desenvolvem a luta.
+
+# Leitura 6
+집중하다 | v | concentrar | 힘을=힘 집중합니다=집중하다. | Concentra as forças.
+올리다 | v | levantar, elevar | 손을=손 올립니다=올리다. | Levanta a mão.
+깊이 | d | profundamente | 문제를=문제 깊이 리해합니다=리해하다. | Entende o problema a fundo.
+보이다 | v | ser visto, aparecer; mostrar | 바다가 보입니다=보이다. | Dá para ver o mar.
+모습 | s | aspecto, figura, imagem | 아버지의=아버지 모습이=모습 보입니다=보이다. | Vê-se a figura do pai.
+민주 | s | democracia, democrático | 민주 국가입니다=국가. | É um Estado democrático.
+중화인민공화국 | s | República Popular da China | 중화인민공화국 대표단이=대표단 왔습니다=오다. | Veio a delegação da República Popular da China.
+이바지하다 | v | contribuir para | 평화에=평화 이바지합니다=이바지하다. | Contribui para a paz.
+위협 | s | ameaça | 위협이=위협 큽니다=크다. | A ameaça é grande.
+무기 | s | arma | 무기를=무기 듭니다=들다. | Pega em armas.
+믿다 | v | acreditar, confiar | 동무를=동무 믿습니다=믿다. | Confio no camarada.
+자신 | s | si próprio; confiança | 자신의=자신 힘을=힘 믿습니다=믿다. | Acredita na própria força.
+보고 | s | relatório, informe | 보고를=보고 듣습니다=듣다. | Ouço o relatório.
+상무위원회 | s | presidium, comitê permanente | 상무위원회가=상무위원회 회의를=회의 합니다=하다. | O comitê permanente se reúne.
+참관하다 | v | visitar (museu, fábrica) | 공장을=공장 참관합니다=참관하다. | Visitamos a fábrica.
+박물관 | s | museu | 박물관을=박물관 참관합니다=참관하다. | Visitamos o museu.
+행사 | s | evento, cerimônia | 학교에=학교 행사가=행사 있습니다=있다. | Há um evento na escola.
+이날 | s | neste dia, nesse dia | 이날 행사가=행사 있었습니다=있다. | Nesse dia houve um evento.
+교원 | s | professor, docente | 어머니는=어머니 교원입니다=교원. | Minha mãe é professora. | No Sul, o mais comum é 교사.
+표하다 | v | expressar (감사를 표하다) | 감사를=감사하다 표합니다=표하다. | Expresso gratidão.
+총 | s | fuzil, arma; total | 총을=총 듭니다=들다. | Empunha o fuzil.
+쏘다 | v | atirar, disparar | 총을=총 쏩니다=쏘다. | Dispara o fuzil.
+삶 | s | vida (o viver) | 새 삶을=삶 시작합니다=시작하다. | Começa uma nova vida.
+표시하다 | v | expressar, indicar | 감사의=감사하다 뜻을=뜻 표시합니다=표시하다. | Expressa gratidão.
+만족 | s | satisfação | 만족을=만족 표시했습니다=표시하다. | Expressou satisfação.
+꾸리다 | v | arrumar, montar, organizar | 방을=방 잘 꾸렸습니다=꾸리다. | Arrumou bem o quarto. | No Norte, 꾸리다 é também equipar e decorar um lugar.
+인류 | s | humanidade | 인류의=인류 꿈입니다=꿈. | É o sonho da humanidade.
+끊임없다 | a | ser incessante | 비가=비 끊임없이=끊임없다 옵니다=오다. | Chove sem parar.
+보여주다 | v | mostrar | 사진을=사진 보여줍니다=보여주다. | Mostro a foto.
+생애 | s | vida, trajetória | 과학자의=과학자 생애입니다=생애. | É a vida de um cientista.
+적극 | d | ativamente | 우리는=우리 적극 돕습니다=돕다. | Ajudamos ativamente.
+변화 | s | mudança | 변화가=변화 큽니다=크다. | A mudança é grande.
+우러르다 | v | olhar para o alto, reverenciar | 하늘을=하늘 우러릅니다=우러르다. | Ergue os olhos para o céu.
+한마디 | s | uma palavra, poucas palavras | 한마디 하겠습니다=하다. | Vou dizer uma palavra.
+방법 | s | método, modo | 좋은=좋다 방법이=방법 있습니다=있다. | Há um bom método.
+혁신 | s | inovação | 기술 혁신이=혁신 필요합니다=필요하다. | É preciso inovação técnica.
+
+# Leitura 7
+첫 | p | primeiro | 첫 수업이=수업 시작됩니다=시작되다. | Começa a primeira aula.
+대통령 | s | presidente (de república) | 미국 대통령이=대통령 말했습니다=말하다. | O presidente dos Estados Unidos falou.
+절대 | s | absoluto | 절대 말하지=말하다 마십시오=마시다. | Não fale de jeito nenhum.
+최고인민회의 | s | Assembleia Popular Suprema | 최고인민회의가=최고인민회의 시작되였습니다=시작되다. | Começou a Assembleia Popular Suprema.
+개척하다 | v | desbravar, abrir caminho | 새 길을=길 개척합니다=개척하다. | Abre um novo caminho.
+첫걸음 | s | primeiro passo | 첫걸음이=첫걸음 어렵습니다=어렵다. | O primeiro passo é difícil.
+펼치다 | v | abrir, estender, desdobrar | 책을=책 펼칩니다=펼치다. | Abro o livro.
+속 | s | interior, dentro | 가방 속에=속 책이=책 있습니다=있다. | Dentro da bolsa há um livro.
+다하다 | v | esgotar, dar tudo de si | 힘을=힘 다합니다=다하다. | Dou tudo de mim.
+멋있다 | a | ser bonito, elegante | 모자가=모자 멋있습니다=멋있다. | O chapéu é elegante.
+엄중하다 | a | ser sério, grave | 문제가=문제 엄중합니다=엄중하다. | O problema é grave.
+부단히 | d | sem cessar | 기술이=기술 부단히 발전합니다=발전. | A técnica se desenvolve sem cessar.
+영예 | s | honra | 영예를=영예 지닙니다=지니다. | Tem a honra.
+구조 | s | estrutura; resgate | 집의=집 구조가=구조 좋습니다=좋다. | A estrutura da casa é boa.
+꽃바구니 | s | cesta de flores | 꽃바구니를=꽃바구니 드립니다=드리다. | Oferece uma cesta de flores.
+헌신 | s | dedicação, abnegação | 의사의=의사 헌신에=헌신 감사합니다=감사하다. | Agradeço a dedicação do médico.
+원칙 | s | princípio, regra | 원칙을=원칙 지킵니다=지키다. | Respeita os princípios.
+도달하다 | v | alcançar, chegar a | 목표에=목표 도달했습니다=도달하다. | Chegou à meta.
+과업 | s | tarefa | 과업을=과업 받았습니다=받다. | Recebi a tarefa.
+들어서다 | v | entrar, adentrar | 방에=방 들어섭니다=들어서다. | Entra no quarto.
+졸업하다 | v | formar-se | 대학을=대학 졸업했습니다=졸업하다. | Formei-me na universidade.
+오르다 | v | subir | 산에=산 오릅니다=오르다. | Subo a montanha.
+축원하다 | v | fazer votos, desejar | 건강을=건강 축원합니다=축원하다. | Faço votos de saúde.
+중국 | s | China | 중국에서=중국 손님이=손님 왔습니다=오다. | Veio um visitante da China.
+입학하다 | v | ingressar (na escola) | 소학교에=소학교 입학합니다=입학하다. | Entra na escola primária.
+교시하다 | v | dar instruções (só de líderes) | 령도자가=령도자 문제를=문제 교시하였습니다=교시하다. | O dirigente deu instruções sobre o problema.
+충성 | s | lealdade | 조국에=조국 충성을=충성 다합니다=다하다. | Dedica toda a lealdade à pátria.
+충실하다 | a | ser fiel, leal | 일에=일 충실합니다=충실하다. | É dedicado ao trabalho.
+리론 | s | teoria | 리론을=리론 배웁니다=배우다. | Aprendo a teoria. | No Sul, 이론.
+노래하다 | v | cantar | 아이가=아이 노래합니다=노래하다. | A criança canta.
+청년 | s | jovem | 청년들이=청년 노래합니다=노래하다. | Os jovens cantam.
+반드시 | d | sem falta, necessariamente | 반드시 승리합니다=승리하다. | Vamos vencer sem falta.
+사실 | s | fato; na verdade | 그것은=그것 사실입니다=사실. | Isso é um fato.
+작품 | s | obra (arte) | 작품을=작품 봅니다=보다. | Vejo a obra.
+완성하다 | v | completar, concluir | 작품을=작품 완성했습니다=완성하다. | Concluiu a obra.
+성스럽다 | a | ser sagrado | 성스러운=성스럽다 땅입니다=땅. | É uma terra sagrada.
+
+# Leitura 8
+각급 | s | de todos os níveis | 각급 학교가=학교 참가합니다=참가하다. | Participam escolas de todos os níveis.
+제고하다 | v | elevar, melhorar | 생산을=생산하다 제고합니다=제고하다. | Eleva a produção.
+밝다 | a | ser claro, luminoso | 방이=방 밝습니다=밝다. | O quarto é claro.
+앞날 | s | futuro (os dias à frente) | 앞날이=앞날 밝습니다=밝다. | O futuro é promissor.
+축복하다 | v | abençoar, felicitar | 앞날을=앞날 축복합니다=축복하다. | Abençoa o futuro.
+바라다 | v | desejar, esperar | 건강을=건강 바랍니다=바라다. | Desejo saúde.
+번영 | s | prosperidade | 나라의=나라 번영을=번영 바랍니다=바라다. | Desejo a prosperidade do país.
+조성하다 | v | criar, formar (ambiente) | 공원을=공원 조성합니다=조성하다. | Criam um parque.
+크나크다 | a | ser imenso | 크나큰=크나크다 사랑을=사랑하다 받습니다=받다. | Recebe um amor imenso.
+들리다 | v | ser ouvido | 노래가=노래 들립니다=들리다. | Ouve-se uma canção.
+소리 | s | som, voz | 바람 소리가=소리 들립니다=들리다. | Ouve-se o som do vento.
+나다 | v | nascer, surgir, sair | 소리가=소리 납니다=나다. | Sai um som.
+경사 | s | acontecimento feliz | 집에=집 경사가=경사 났습니다=나다. | Houve um acontecimento feliz em casa.
+계기 | s | ocasião, oportunidade | 좋은=좋다 계기로=계기 됩니다=되다. | Torna-se uma boa ocasião.
+거창하다 | a | ser grandioso | 거창한=거창하다 계획입니다=계획. | É um plano grandioso.
+당하다 | v | sofrer (algo ruim) | 위협을=위협 당했습니다=당하다. | Sofreu ameaças.
+열정 | s | paixão, entusiasmo | 열정이=열정 뜨겁습니다=뜨겁다. | O entusiasmo é ardente.
+위원장 | s | presidente de comitê | 위원장이=위원장 말합니다=말하다. | O presidente do comitê fala.
+성원 | s | membro (de grupo) | 대표단 성원들이=성원 왔습니다=오다. | Vieram os membros da delegação.
+반대하다 | v | opor-se | 그 계획을=계획 반대합니다=반대하다. | Opõe-se a esse plano.
+침략 | s | invasão, agressão | 침략을=침략 반대합니다=반대하다. | Opõem-se à agressão.
+규탄하다 | v | condenar, denunciar | 침략을=침략 규탄합니다=규탄하다. | Condenam a agressão.
+도발 | s | provocação | 도발을=도발 규탄합니다=규탄하다. | Condenam a provocação.
+설비 | s | equipamento, instalações | 새 설비가=설비 있습니다=있다. | Há equipamento novo.
+갖추다 | v | estar equipado com, reunir | 설비를=설비 갖추었습니다=갖추다. | Está equipado.
+걸다 | v | pendurar; ligar (telefone) | 전화를=전화 겁니다=걸다. | Faço uma ligação.
+공화국 | s | república | 우리 공화국을=공화국 사랑합니다=사랑하다. | Amamos a nossa república. | Na imprensa do Norte, 공화국 sozinho costuma ser a RPDC.
+믿음 | s | confiança, fé | 믿음이=믿음 큽니다=크다. | A confiança é grande.
+완벽하다 | a | ser perfeito | 기술이=기술 완벽합니다=완벽하다. | A técnica é perfeita.
+강대하다 | a | ser poderoso, forte | 강대한=강대하다 나라입니다=나라. | É um país poderoso.
+대표 | s | representante, delegado | 대표들이=대표 도착했습니다=도착하다. | Os delegados chegaram.
+로동계급 | s | classe operária | 로동계급의=로동계급 나라입니다=나라. | É o país da classe operária. | No Sul, 노동계급.
+연설 | s | discurso | 연설을=연설 들었습니다=들다. | Ouvi o discurso.
+리상 | s | ideal | 리상이=리상 높습니다=높다. | O ideal é elevado. | No Sul, 이상.
+소개하다 | v | apresentar | 친구를=친구 소개합니다=소개하다. | Apresento um amigo.
+최대 | s | máximo | 최대의=최대 성과입니다=성과. | É o máximo resultado.
+
+# Leitura 9
+격정 | s | emoção forte | 격정이=격정 큽니다=크다. | A emoção é forte.
+전국 | s | o país inteiro | 전국에서=전국 왔습니다=오다. | Vieram do país inteiro.
+국경 | s | fronteira | 국경을=국경 지킵니다=지키다. | Protege a fronteira.
+강하다 | a | ser forte | 바람이=바람 강합니다=강하다. | O vento é forte.
+살림집 | s | casa, moradia | 새 살림집이=살림집 많습니다=많다. | Há muitas moradias novas. | No Sul, o comum é 주택 ou 집.
+출연하다 | v | atuar, participar (espetáculo) | 공연에=공연 출연합니다=출연하다. | Atua no espetáculo.
+군 | s | condado; exército | 우리 군은=군 작습니다=작다. | Nosso condado é pequeno.
+이러하다 | a | ser assim, tal | 이러한=이러하다 문제가=문제 많습니다=많다. | Há muitos problemas assim.
+수도 | s | capital (cidade) | 평양은=평양 수도입니다=수도. | Pyongyang é a capital.
+감정 | s | sentimento | 감정이=감정 깊습니다=깊다. | O sentimento é profundo.
+통제하다 | v | controlar | 감정을=감정 통제합니다=통제하다. | Controla as emoções.
+명예 | s | honra, reputação | 명예를=명예 지킵니다=지키다. | Protege a honra.
+건설 | s | construção | 건설이=건설 끝났습니다=끝나다. | A construção terminou.
+전통 | s | tradição | 전통이=전통 깊습니다=깊다. | A tradição é profunda.
+복잡하다 | a | ser complicado | 문제가=문제 복잡합니다=복잡하다. | O problema é complicado.
+정세 | s | conjuntura, situação política | 정세가=정세 복잡합니다=복잡하다. | A situação é complicada.
+무한하다 | a | ser infinito | 힘이=힘 무한합니다=무한하다. | A força é infinita.
+간직하다 | v | guardar, conservar | 사진을=사진 간직합니다=간직하다. | Guardo a foto.
+삼가 | d | respeitosamente | 삼가 인사를=인사 드립니다=드리다. | Apresento respeitosamente meus cumprimentos.
+힘차다 | a | ser vigoroso | 힘차게=힘차다 걷습니다=걷다. | Caminha com vigor.
+관심 | s | interesse, atenção | 음식에=음식 관심이=관심 많습니다=많다. | Tenho muito interesse por comida.
+자각 | s | consciência | 책임의=책임 자각이=자각 높습니다=높다. | A consciência da responsabilidade é alta.
+긴장하다 | v | ficar tenso, nervoso | 시험에서=시험 긴장합니다=긴장하다. | Fico nervoso na prova.
+현대화 | s | modernização | 공장의=공장 현대화를=현대화 합니다=하다. | Faz-se a modernização da fábrica.
+이루다 | v | formar, realizar | 꿈을=꿈 이룹니다=이루다. | Realiza o sonho.
+커다랗다 | a | ser enorme | 커다란=커다랗다 나무가=나무 있습니다=있다. | Há uma árvore enorme.
+대사 | s | embaixador | 대사가=대사 도착했습니다=도착하다. | O embaixador chegou.
+임명하다 | v | nomear | 새 대사를=대사 임명했습니다=임명하다. | Nomearam um novo embaixador.
+또한 | d | além disso, também | 또한 값이=값 눅습니다=눅다. | Além disso, o preço é baixo.
+단계 | s | etapa, fase | 첫 단계가=단계 끝났습니다=끝나다. | Terminou a primeira etapa.
+적극적 | s | ativo, positivo | 적극적인=적극적 사람입니다=사람. | É uma pessoa ativa.
+행동 | s | ação, conduta | 행동이=행동 중요합니다=중요하다. | A ação é importante.
+대담하다 | a | ser ousado | 행동이=행동 대담합니다=대담하다. | A ação é ousada.
+력사적 | s | histórico | 력사적인=력사적 날입니다=날. | É um dia histórico. | No Sul, 역사적.
+고생 | s | sofrimento, vida dura | 고생이=고생 많았습니다=많다. | Houve muito sofrimento.
+사회 | s | sociedade | 사회를=사회 위하여=위하다 일합니다=일하다. | Trabalha pela sociedade.
+
+# Leitura 10
+안되다 | v | não dar certo, não poder | 지금은=지금 안됩니다=안되다. | Agora não pode.
+생각하다 | v | pensar | 나는=나 다르게=다르다 생각합니다=생각하다. | Penso de outro modo.
+돌리다 | v | girar, voltar, dirigir (atenção) | 머리를=머리 돌립니다=돌리다. | Vira a cabeça.
+주의 | s | atenção; doutrina (-ismo) | 주의를=주의 돌립니다=돌리다. | Dá atenção.
+넘치다 | v | transbordar | 기쁨이=기쁨 넘칩니다=넘치다. | A alegria transborda.
+제기하다 | v | levantar (questão) | 문제를=문제 제기합니다=제기하다. | Levanta uma questão.
+추진하다 | v | promover, levar adiante | 건설을=건설 추진합니다=추진하다. | Leva adiante a construção.
+기분 | s | humor, disposição | 기분이=기분 좋습니다=좋다. | Estou de bom humor.
+그날 | s | aquele dia | 그날을=그날 잊지=잊다 않습니다=않다. | Não esqueço aquele dia.
+서다 | v | ficar de pé, parar | 뻐스가=뻐스 섭니다=서다. | O ônibus para.
+동상 | s | estátua | 동상 앞에=앞 섰습니다=서다. | Parei diante da estátua.
+인재 | s | pessoa de talento | 인재가=인재 많습니다=많다. | Há muitas pessoas de talento.
+의리 | s | lealdade, dever moral | 의리를=의리 지킵니다=지키다. | É leal.
+중대 | s | companhia (militar) | 중대 병사들이=병사 옵니다=오다. | Vêm os soldados da companhia.
+신성하다 | a | ser sagrado, inviolável | 신성한=신성하다 땅을=땅 지킵니다=지키다. | Protegem a terra sagrada.
+지향 | s | aspiração | 인민의=인민 지향입니다=지향. | É a aspiração do povo.
+스승 | s | mestre | 스승의=스승 사랑입니다=사랑하다. | É o amor do mestre.
+정하다 | v | decidir, fixar | 시간을=시간 정합시다=정하다. | Vamos marcar a hora.
+이렇다 | a | ser assim | 이렇게=이렇다 쓰십시오=쓰다. | Escreva assim.
+시기 | s | período, época | 중요한=중요하다 시기입니다=시기. | É um período importante.
+농장원 | s | trabalhador de fazenda | 농장원들이=농장원 일합니다=일하다. | Os trabalhadores da fazenda trabalham.
+문명 | s | civilização | 문명의=문명 력사입니다=력사. | É a história da civilização.
+그대로 | d | tal como está | 그대로 쓰십시오=쓰다. | Escreva tal como está.
+리용하다 | v | usar, utilizar | 지하철도를=지하철도 리용합니다=리용하다. | Uso o metrô. | No Sul, 이용하다.
+광활하다 | a | ser vasto | 땅이=땅 광활합니다=광활하다. | A terra é vasta.
+이어지다 | v | ligar-se, prosseguir | 길이=길 바다로=바다 이어집니다=이어지다. | O caminho segue até o mar.
+믿음직하다 | a | ser confiável | 믿음직한=믿음직하다 동무입니다=동무. | É um camarada confiável.
+튼튼하다 | a | ser forte, robusto | 몸이=몸 튼튼합니다=튼튼하다. | O corpo é robusto.
+호상 | s | mútuo, recíproco | 호상 리해가=리해하다 필요합니다=필요하다. | É preciso compreensão mútua. | No Sul, 상호.
+긍지 | s | orgulho (bom), dignidade | 긍지가=긍지 높습니다=높다. | O orgulho é grande.
+능숙하다 | a | ser hábil | 기술이=기술 능숙합니다=능숙하다. | A técnica é hábil.
+바라보다 | v | contemplar | 바다를=바다 바라봅니다=바라보다. | Contemplo o mar.
+혁명적 | s | revolucionário | 혁명적인=혁명적 변화입니다=변화. | É uma mudança revolucionária.
+끝없다 | a | ser sem fim | 길이=길 끝없습니다=끝없다. | A estrada não tem fim.
+설명하다 | v | explicar | 뜻을=뜻 설명합니다=설명하다. | Explica o significado.
+개념 | s | conceito | 개념을=개념 설명합니다=설명하다. | Explica o conceito.
+
+# Leitura 11
+현재 | s | presente, atualmente | 현재 시간은=시간 세 시입니다=시. | Agora são três horas.
+결과 | s | resultado | 결과가=결과 좋습니다=좋다. | O resultado é bom.
+그림 | s | desenho, quadro | 그림이=그림 아름답습니다=아름답다. | O quadro é bonito.
+지속적 | s | contínuo, sustentado | 지속적인=지속적 발전이=발전 필요합니다=필요하다. | É preciso desenvolvimento contínuo.
+목적 | s | finalidade | 려행의=려행 목적이=목적 무엇입니까=무엇? | Qual é a finalidade da viagem?
+특히 | d | especialmente | 특히 겨울이=겨울 춥습니다=춥다. | O inverno, em especial, é frio.
+대신하다 | v | substituir | 선생님을=선생님 대신합니다=대신하다. | Substitui o professor.
+확언하다 | v | afirmar, assegurar | 승리를=승리 확언했습니다=확언하다. | Assegurou a vitória.
+열흘 | n | dez dias | 열흘을=열흘 쉽니다=쉬다. | Descanso dez dias.
+기간 | s | período | 려행 기간은=기간 열흘입니다=열흘. | O período da viagem é de dez dias.
+능력 | s | capacidade | 능력이=능력 높습니다=높다. | A capacidade é alta.
+직업 | s | profissão | 직업이=직업 무엇입니까=무엇? | Qual é a sua profissão?
+방도 | s | meio, modo de resolver | 좋은=좋다 방도를=방도 찾았습니다=찾다. | Encontrou um bom meio.
+경험 | s | experiência | 경험이=경험 많습니다=많다. | Tem muita experiência.
+내용 | s | conteúdo | 내용이=내용 좋습니다=좋다. | O conteúdo é bom.
+떠오르다 | v | surgir, vir à mente | 해가=해 떠오릅니다=떠오르다. | O sol surge.
+현 | p | atual | 현 시대의=시대 요구입니다=요구. | É uma exigência da época atual.
+행복하다 | a | ser feliz | 우리는=우리 행복합니다=행복하다. | Somos felizes.
+나날 | s | os dias, dia após dia | 행복한=행복하다 나날입니다=나날. | São dias felizes.
+자체 | s | por si mesmo, próprio | 자체의=자체 힘으로=힘 합니다=하다. | Faz com a própria força.
+남다 | v | sobrar, ficar | 돈이=돈 남았습니다=남다. | Sobrou dinheiro.
+발자욱 | s | pegada, passo | 발자욱이=발자욱 남았습니다=남다. | Ficaram as pegadas. | No Sul, 발자국.
+년대 | s | década, era | 년대가=년대 다릅니다=다르다. | A época é outra.
+확대하다 | v | ampliar | 생산을=생산하다 확대합니다=확대하다. | Ampliam a produção.
+늘이다 | v | aumentar, alongar | 생산을=생산하다 늘입니다=늘이다. | Aumentam a produção. | No Sul, 늘리다 neste sentido.
+확정하다 | v | confirmar, fixar | 날을=날 확정했습니다=확정하다. | Fixaram o dia.
+탁월하다 | a | ser eminente, notável | 탁월한=탁월하다 과학자입니다=과학자. | É um cientista notável.
+과학 | s | ciência | 과학을=과학 배웁니다=배우다. | Estudo ciências.
+령역 | s | área, domínio | 과학의=과학 령역입니다=령역. | É o domínio da ciência. | No Sul, 영역.
+변혁 | s | transformação | 변혁의=변혁 시대입니다=시대. | É a era da transformação.
+기차 | s | trem | 기차를=기차 탑니다=타다. | Pego o trem.
+빠르다 | a | ser rápido | 기차가=기차 빠릅니다=빠르다. | O trem é rápido.
+속도 | s | velocidade | 속도가=속도 빠릅니다=빠르다. | A velocidade é alta.
+받아안다 | v | receber com emoção | 사랑을=사랑하다 받아안습니다=받아안다. | Recebe o amor, comovido.
+결실 | s | fruto, resultado | 노력의=노력 결실입니다=결실. | É o fruto do esforço.
+개선하다 | v | melhorar | 생활을=생활 개선합니다=개선하다. | Melhora a vida.
+
+# Leitura 12
+의심하다 | v | duvidar, suspeitar | 그 말을=말 의심합니다=의심하다. | Duvido dessas palavras.
+결정 | s | decisão | 결정을=결정 받았습니다=받다. | Recebi a decisão.
+집행하다 | v | executar, cumprir | 결정을=결정 집행합니다=집행하다. | Executa a decisão.
+넣다 | v | colocar dentro | 가방에=가방 책을=책 넣습니다=넣다. | Ponho o livro na bolsa.
+놓다 | v | largar, colocar | 책을=책 놓습니다=놓다. | Ponho o livro.
+대화 | s | diálogo | 대화를=대화 시작합니다=시작하다. | Começam o diálogo.
+곧 | d | logo, em breve; ou seja | 곧 떠나겠습니다=떠나다. | Vou partir logo.
+향하다 | v | dirigir-se a, voltar-se para | 바다로=바다 향합니다=향하다. | Vai em direção ao mar.
+처지 | s | condição, situação (de alguém) | 처지가=처지 같습니다=같다. | Estão na mesma situação.
+바뀌다 | v | mudar, ser trocado | 시간이=시간 바뀌였습니다=바뀌다. | O horário mudou.
+세대 | s | geração | 세대가=세대 바뀝니다=바뀌다. | As gerações mudam.
+상징 | s | símbolo | 평화의=평화 상징입니다=상징. | É o símbolo da paz.
+국제 | s | internacional | 국제 회의가=회의 있습니다=있다. | Há uma conferência internacional.
+기구 | s | aparelho; organismo | 국제 기구입니다=기구. | É um organismo internacional.
+임무 | s | missão, dever | 임무를=임무 수행합니다=수행하다. | Cumpre a missão.
+맡다 | v | encarregar-se de | 임무를=임무 맡았습니다=맡다. | Encarregou-se da missão.
+절대적 | s | absoluto (adjetivo) | 절대적인=절대적 믿음입니다=믿음. | É uma confiança absoluta.
+결코 | d | de modo nenhum (com negação) | 결코 쉽지=쉽다 않습니다=않다. | Não é nada fácil.
+사고 | s | acidente; pensamento | 사고가=사고 났습니다=나다. | Houve um acidente.
+담다 | v | pôr dentro, conter | 마음을=마음 담아=담다 씁니다=쓰다. | Escrevo com o coração.
+변함없다 | a | ser imutável, constante | 마음이=마음 변함없습니다=변함없다. | O sentimento não muda.
+원수님 | s | marechal (com respeito) | 원수님을=원수님 노래합니다=노래하다. | Cantam o marechal.
+결론 | s | conclusão | 결론을=결론 말합니다=말하다. | Digo a conclusão.
+연구사 | s | pesquisador | 언니는=언니 연구사입니다=연구사. | Minha irmã é pesquisadora. | No Sul, 연구원.
+잘하다 | v | fazer bem | 조선말을=조선말 잘합니다=잘하다. | Fala bem coreano.
+수많다 | a | ser numeroso | 수많은=수많다 별이=별 빛납니다=빛나다. | Brilham inúmeras estrelas.
+원장 | s | diretor (hospital, instituto) | 병원 원장입니다=원장. | É o diretor do hospital.
+공부 | s | estudo | 공부가=공부 즐겁습니다=즐겁다. | O estudo é prazeroso.
+본분 | s | dever próprio | 학생의=학생 본분은=본분 공부입니다=공부. | O dever do estudante é estudar.
+식 | s | modo, estilo; cerimônia | 우리 식으로=식 합시다=하다. | Façamos do nosso jeito.
+종업원 | s | funcionário, empregado | 공장 종업원이=종업원 많습니다=많다. | A fábrica tem muitos empregados.
+편집 | s | edição, redação | 신문 편집을=편집 합니다=하다. | Faço a edição do jornal.
+지적하다 | v | apontar, assinalar | 문제를=문제 지적합니다=지적하다. | Aponta o problema.
+틀어쥐다 | v | agarrar firme, controlar | 총대를=총대 틀어쥡니다=틀어쥐다. | Segura firme o fuzil.
+격려하다 | v | encorajar | 선생이=선생 학생을=학생 격려합니다=격려하다. | O professor encoraja o aluno.
+불길 | s | chama | 불길이=불길 높습니다=높다. | As chamas são altas.
+
+# Leitura 13
+변하다 | v | mudar | 날씨가=날씨 변합니다=변하다. | O tempo muda.
+방문하다 | v | visitar (oficialmente) | 중국을=중국 방문합니다=방문하다. | Visita a China.
+곳곳 | s | por toda parte | 곳곳에=곳곳 꽃이=꽃 핍니다=피다. | Há flores por toda parte.
+각종 | s | de todo tipo | 각종 제품이=제품 있습니다=있다. | Há produtos de todo tipo.
+이곳 | p | este lugar, aqui | 이곳에서=이곳 삽니다=살다. | Moro aqui.
+동행하다 | v | acompanhar | 일군들이=일군 동행합니다=동행하다. | Os funcionários acompanham.
+웨치다 | v | gritar, bradar | 만세를=만세 웨칩니다=웨치다. | Gritam vivas. | No Sul escreve-se 외치다.
+구호 | s | palavra de ordem | 구호를=구호 웨칩니다=웨치다. | Gritam palavras de ordem.
+주권 | s | soberania | 나라의=나라 주권을=주권 지킵니다=지키다. | Protege a soberania do país.
+영광스럽다 | a | ser glorioso | 영광스러운=영광스럽다 날입니다=날. | É um dia glorioso.
+앞서다 | v | ir à frente, adiantar-se | 기술이=기술 앞섭니다=앞서다. | A técnica está à frente.
+억세다 | a | ser forte, resistente | 손이=손 억셉니다=억세다. | A mão é forte.
+지도하다 | v | orientar, dirigir | 교원이=교원 학생을=학생 지도합니다=지도하다. | O professor orienta o aluno.
+질 | s | qualidade | 제품의=제품 질이=질 좋습니다=좋다. | A qualidade do produto é boa.
+심리 | s | psicologia, estado mental | 학생의=학생 심리를=심리 압니다=알다. | Conhece a psicologia do aluno.
+정책 | s | política (diretriz) | 새 정책을=정책 발표합니다=발표하다. | Anuncia uma nova política.
+펼쳐지다 | v | estender-se, abrir-se | 바다가 펼쳐집니다=펼쳐지다. | O mar se estende.
+먼저 | d | primeiro, antes | 먼저 가십시오=가다. | Vá primeiro.
+도로 | s | estrada, rodovia | 도로가=도로 넓습니다=넓다. | A estrada é larga.
+없이 | d | sem | 돈 없이 려행합니다=려행. | Viajo sem dinheiro.
+꽃다발 | s | buquê de flores | 꽃다발을=꽃다발 받았습니다=받다. | Recebi um buquê.
+전면적 | s | completo, em todos os aspectos | 전면적 발전을=발전 말합니다=말하다. | Fala do desenvolvimento em todos os aspectos.
+청사 | s | sede, edifício público | 정부 청사입니다=청사. | É a sede do governo.
+관철하다 | v | levar a cabo, cumprir até o fim | 결정을=결정 관철합니다=관철하다. | Cumpre a decisão até o fim.
+계승하다 | v | herdar, dar continuidade | 전통을=전통 계승합니다=계승하다. | Dá continuidade à tradição.
+발휘하다 | v | demonstrar (talento, força) | 힘을=힘 발휘합니다=발휘하다. | Demonstra força.
+전투 | s | combate, batalha | 전투에서=전투 이겼습니다=이기다. | Venceram o combate.
+치렬하다 | a | ser acirrado | 전투가=전투 치렬합니다=치렬하다. | O combate é acirrado. | No Sul, 치열하다.
+결의 | s | resolução, decisão | 결의가=결의 굳습니다=굳다. | A decisão é firme.
+정말 | d | de verdade | 정말 고맙습니다=고맙다. | Muito obrigado, de verdade.
+의의 | s | significado, importância | 의의가=의의 큽니다=크다. | A importância é grande.
+경기 | s | competição, jogo | 경기에서=경기 이겼습니다=이기다. | Ganhou o jogo.
+대중 | s | massas, público | 대중이=대중 좋아합니다=좋아하다. | O público gosta.
+생각 | s | pensamento, ideia | 좋은=좋다 생각입니다=생각. | É uma boa ideia.
+피력하다 | v | expor (opinião) | 자기의=자기 생각을=생각 피력했습니다=피력하다. | Expôs o seu pensamento.
+참답다 | a | ser autêntico | 참다운=참답다 삶을=삶 삽니다=살다. | Vive uma vida autêntica.
+
+# Leitura 14
+달리다 | v | correr | 기차가=기차 달립니다=달리다. | O trem corre.
+선수 | s | atleta, jogador | 녀자 선수가=선수 달립니다=달리다. | A atleta corre.
+추동하다 | v | impulsionar | 발전을=발전 추동합니다=추동하다. | Impulsiona o desenvolvimento.
+주석 | s | presidente (de país) | 중국 주석이=주석 왔습니다=오다. | Veio o presidente da China.
+빛내다 | v | fazer brilhar | 조국을=조국 빛냅니다=빛내다. | Faz brilhar a pátria.
+축구 | s | futebol | 축구를=축구 좋아합니다=좋아하다. | Gosto de futebol.
+받아들이다 | v | aceitar | 요구를=요구 받아들입니다=받아들이다. | Aceita a exigência.
+방대하다 | a | ser vasto, volumoso | 방대한=방대하다 과업입니다=과업. | É uma tarefa vasta.
+떳떳하다 | a | ter a consciência tranquila | 나는=나 떳떳합니다=떳떳하다. | Tenho a consciência tranquila.
+부문 | s | setor, ramo | 교육 부문에서=부문 일합니다=일하다. | Trabalho no setor da educação.
+지위 | s | posição, status | 지위가=지위 높습니다=높다. | A posição é alta.
+구상 | s | concepção, projeto | 구상이=구상 큽니다=크다. | O projeto é grande.
+전우 | s | companheiro de armas | 전우를=전우 잊지=잊다 않습니다=않다. | Não esquece o companheiro de armas.
+구현하다 | v | concretizar, encarnar | 사상을=사상 구현합니다=구현하다. | Concretiza a ideia.
+거듭 | d | repetidas vezes | 거듭 감사합니다=감사하다. | Agradeço mais uma vez.
+내각 | s | gabinete, conselho de ministros | 내각 회의가=회의 있습니다=있다. | Há uma reunião do gabinete.
+협력 | s | colaboração | 협력을=협력 강화합니다=강화하다. | Reforçam a cooperação.
+다방면 | s | diversas áreas | 다방면으로=다방면 협력합니다=협력. | Cooperam em diversas áreas.
+일관하다 | v | ser coerente, constante | 립장이=립장 일관합니다=일관하다. | A posição é constante.
+정확하다 | a | ser exato, correto | 시간이=시간 정확합니다=정확하다. | A hora está exata.
+국가적 | s | estatal, nacional | 국가적인=국가적 행사입니다=행사. | É um evento nacional.
+분투 | s | luta tenaz, esforço | 분투의=분투 나날입니다=나날. | São dias de grande esforço.
+결심 | s | resolução pessoal | 결심이=결심 굳습니다=굳다. | A resolução é firme.
+지난해 | s | ano passado | 지난해에=지난해 졸업했습니다=졸업하다. | Formei-me no ano passado. | No Sul, o comum é 작년.
+전국적 | s | de âmbito nacional | 전국적인=전국적 대회입니다=대회. | É um congresso nacional.
+서거 | s | falecimento (respeitoso) | 서거 소식을=소식 들었습니다=들다. | Ouvi a notícia do falecimento.
+비상하다 | a | ser extraordinário | 능력이=능력 비상합니다=비상하다. | A capacidade é extraordinária.
+경우 | s | caso, situação | 비가=비 오는=오다 경우에는=경우 쉽니다=쉬다. | No caso de chuva, descansamos.
+영향 | s | influência | 영향이=영향 큽니다=크다. | A influência é grande.
+직접적 | s | direto | 직접적인=직접적 영향이=영향 있습니다=있다. | Há influência direta.
+정신 | s | espírito, mente | 정신이=정신 강합니다=강하다. | O espírito é forte.
+로씨야 | s | Rússia | 로씨야에서=로씨야 왔습니다=오다. | Vim da Rússia. | No Sul, 러시아.
+핵 | s | núcleo; nuclear | 핵 문제를=문제 말합니다=말하다. | Fala da questão nuclear.
+기념일 | s | data comemorativa | 래일은=래일 기념일입니다=기념일. | Amanhã é data comemorativa.
+중시하다 | v | dar importância a | 교육을=교육 중시합니다=중시하다. | Dá importância à educação.
+극장 | s | teatro | 극장은=극장 어디에=어디 있습니까=있다? | Onde fica o teatro?
+
+# Leitura 15
+공연하다 | v | apresentar-se, atuar | 극장에서=극장 공연합니다=공연하다. | Apresentam-se no teatro.
+예술인 | s | artista | 예술인들이=예술인 공연합니다=공연하다. | Os artistas se apresentam.
+실행하다 | v | executar, pôr em prática | 계획을=계획 실행합니다=실행하다. | Executa o plano.
+줄다 | v | diminuir | 비가=비 줄었습니다=줄다. | A chuva diminuiu.
+성과적 | s | bem-sucedido | 회의가=회의 성과적으로=성과적 끝났습니다=끝나다. | A reunião terminou com sucesso.
+이미 | d | já | 기차가=기차 이미 떠났습니다=떠나다. | O trem já partiu.
+공동 | s | comum, conjunto | 공동의=공동 목표가=목표 있습니다=있다. | Temos um objetivo comum.
+공업 | s | indústria | 공업이=공업 발전합니다=발전. | A indústria se desenvolve.
+환호 | s | aclamação, vivas | 환호가=환호 울립니다=울리다. | Soam aclamações.
+모임 | s | encontro, reunião | 저녁에=저녁 모임이=모임 있습니다=있다. | À noite há um encontro.
+분명하다 | a | ser claro, sem dúvida | 대답이=대답하다 분명합니다=분명하다. | A resposta é clara.
+사업소 | s | empresa, posto de serviço | 사업소에서=사업소 일합니다=일하다. | Trabalho na empresa.
+수산 | s | pesca, produtos do mar | 수산 사업소가=사업소 있습니다=있다. | Há uma empresa de pesca.
+고무하다 | v | animar, inspirar | 인민을=인민 고무합니다=고무하다. | Inspira o povo.
+부족하다 | a | faltar, ser insuficiente | 시간이=시간 부족합니다=부족하다. | Falta tempo.
+인식 | s | percepção, consciência | 인식이=인식 부족합니다=부족하다. | Falta consciência.
+곳 | s | lugar | 이곳은=이곳 좋은=좋다 곳입니다=곳. | Este é um bom lugar.
+다함없다 | a | ser inesgotável | 다함없는=다함없다 감사를=감사하다 드립니다=드리다. | Apresento uma gratidão inesgotável.
+피 | s | sangue | 피가=피 붉습니다=붉다. | O sangue é vermelho.
+자리 | s | lugar, assento | 자리에=자리 앉으십시오=앉다. | Sente-se no seu lugar.
+양식 | s | criação no mar ou em tanque; forma | 바다가 양식을=양식 합니다=하다. | Fazem criação no litoral.
+주인 | s | dono, senhor | 이 집의=집 주인입니다=주인. | É o dono desta casa.
+열의 | s | zelo, entusiasmo | 학생들의=학생 열의가=열의 높습니다=높다. | O entusiasmo dos alunos é grande.
+고조시키다 | v | intensificar | 열의를=열의 고조시킵니다=고조시키다. | Intensifica o entusiasmo.
+나누다 | v | dividir, repartir; trocar (palavras) | 빵을=빵 나눕니다=나누다. | Divido o pão.
+온실 | s | estufa | 온실에서=온실 남새를=남새 생산합니다=생산하다. | Produzem verduras na estufa.
+활동 | s | atividade | 활동이=활동 많습니다=많다. | Há muitas atividades.
+감행하다 | v | ousar fazer, realizar | 전투를=전투 감행합니다=감행하다. | Trava o combate.
+하나하나 | d | um por um, cada um | 하나하나 배웁니다=배우다. | Aprendo um por um.
+물자 | s | suprimentos, bens | 물자를=물자 보냅니다=보내다. | Enviam suprimentos.
+느끼다 | v | sentir | 사랑을=사랑하다 느낍니다=느끼다. | Sinto amor.
+물론 | d | claro, naturalmente | 물론 갑니다=가다. | Claro que vou.
+열광 | s | entusiasmo, euforia | 사람들의=사람 열광이=열광 큽니다=크다. | A euforia das pessoas é grande.
+기계 | s | máquina | 기계를=기계 만듭니다=만들다. | Fabricam máquinas.
+전적 | s | total, integral | 전적으로=전적 믿습니다=믿다. | Confio totalmente.
+스스로 | d | por si mesmo | 아이가=아이 스스로 먹습니다=먹다. | A criança come sozinha.
+
+# Leitura 16
+세기 | s | século | 새 세기가=세기 시작되였습니다=시작되다. | Começou um novo século.
+금속 | s | metal | 금속 공장입니다=공장. | É uma fábrica metalúrgica.
+건설되다 | v | ser construído | 호텔이=호텔 건설됩니다=건설되다. | O hotel está sendo construído.
+기쁘다 | a | estar contente | 만나서=만나다 기쁩니다=기쁘다. | Estou contente em ver você.
+드팀없다 | a | ser inabalável | 신념이=신념 드팀없습니다=드팀없다. | A convicção é inabalável. | Típico do Norte.
+화학 | s | química | 화학을=화학 공부합니다=공부하다. | Estudo química.
+대표하다 | v | representar | 나라를=나라 대표합니다=대표하다. | Representa o país.
+농촌 | s | campo, zona rural | 농촌에서=농촌 삽니다=살다. | Moro no campo.
+설계 | s | projeto (técnico) | 설계가=설계 좋습니다=좋다. | O projeto é bom.
+광산 | s | mina | 광산에서=광산 일합니다=일하다. | Trabalha na mina.
+대응하다 | v | responder, reagir | 위협에=위협 대응합니다=대응하다. | Responde à ameaça.
+분야 | s | área, campo | 어느 분야에서=분야 일합니까=일하다? | Em que área você trabalha?
+거두다 | v | colher, obter | 성과를=성과 거두었습니다=거두다. | Obteve resultados.
+벼 | s | arroz (planta) | 가을에=가을 벼를=벼 거둡니다=거두다. | No outono colhem o arroz.
+자애롭다 | a | ser afetuoso, bondoso | 자애로운=자애롭다 어머니입니다=어머니. | É uma mãe afetuosa.
+직접 | d | diretamente, em pessoa | 직접 가보십시오=가다. | Vá ver pessoalmente.
+온갖 | p | toda espécie de | 온갖 꽃이=꽃 핍니다=피다. | Floresce toda espécie de flor.
+쌀 | s | arroz (cru) | 쌀을=쌀 삽니다=사다. | Compro arroz.
+흐르다 | v | correr, fluir | 강이=강 흐릅니다=흐르다. | O rio corre.
+세월 | s | tempo, os anos | 세월이=세월 흐릅니다=흐르다. | O tempo passa.
+조치 | s | medida, providência | 새 조치를=조치 발표했습니다=발표하다. | Anunciou novas medidas.
+기업소 | s | empresa (estatal) | 기업소에서=기업소 일합니다=일하다. | Trabalho numa empresa. | No Sul, 기업.
+농사 | s | lavoura, cultivo | 농민이=농민 농사를=농사 합니다=하다. | O agricultor cultiva a terra.
+밀 | s | trigo | 밀 농사를=농사 합니다=하다. | Cultivam trigo.
+더하다 | v | somar, acrescentar | 둘에=둘 셋을=셋 더합니다=더하다. | Somo três a dois.
+건설자 | s | construtor | 건설자들이=건설자 일합니다=일하다. | Os construtores trabalham.
+감자 | s | batata | 감자가=감자 맛있습니다=맛있다. | A batata é gostosa.
+취하다 | v | tomar (medida, posição) | 조치를=조치 취합니다=취하다. | Toma medidas.
+알리다 | v | informar, avisar | 소식을=소식 알립니다=알리다. | Informo a notícia.
+다양하다 | a | ser variado | 음식이=음식 다양합니다=다양하다. | A comida é variada.
+강냉이 | s | milho | 강냉이를=강냉이 먹습니다=먹다. | Como milho. | No Sul, 옥수수.
+과정 | s | processo, curso | 생산=생산하다 과정을=과정 봅니다=보다. | Vejo o processo de produção.
+환경 | s | ambiente | 환경이=환경 좋습니다=좋다. | O ambiente é bom.
+어린이 | s | criança (termo cortês) | 어린이들이=어린이 놉니다=놀다. | As crianças brincam.
+풍년 | s | ano de boa colheita | 올해는=올해 풍년입니다=풍년. | Este ano a colheita é farta.
+기적 | s | milagre | 기적이=기적 일어났습니다=일어나다. | Aconteceu um milagre.
+
+# Leitura 17
+훈장 | s | medalha, condecoração | 훈장이=훈장 빛납니다=빛나다. | A medalha brilha.
+수여하다 | v | conferir, outorgar | 훈장을=훈장 수여합니다=수여하다. | Confere uma medalha.
+특별하다 | a | ser especial | 특별한=특별하다 음식입니다=음식. | É uma comida especial.
+돼지 | s | porco | 농장에서=농장 돼지를=돼지 키웁니다=키우다. | Criam porcos na fazenda.
+고장 | s | terra, região (natal); defeito | 아름다운=아름답다 고장입니다=고장. | É uma região bonita.
+부여하다 | v | atribuir, conceder | 임무를=임무 부여합니다=부여하다. | Atribui a missão.
+추모하다 | v | homenagear a memória | 전사들을=전사 추모합니다=추모하다. | Homenageiam a memória dos combatentes.
+풀 | s | capim, grama | 풀이=풀 푸릅니다=푸르다. | A grama é verde.
+소 | s | boi, vaca | 소가=소 풀을=풀 먹습니다=먹다. | A vaca come capim.
+가르치심 | s | ensinamento (de um líder) | 가르치심을=가르치심 받았습니다=받다. | Recebeu o ensinamento.
+처음 | s | começo, primeira vez | 처음 만납니다=만나다. | É a primeira vez que nos vemos.
+아낌없다 | a | ser generoso, sem poupar | 아낌없이=아낌없다 줍니다=주다. | Dá sem poupar.
+불과 | d | apenas, não mais que | 불과 세 시간입니다=시간. | São apenas três horas.
+무력 | s | forças armadas | 무력을=무력 강화합니다=강화하다. | Reforçam as forças armadas.
+환희 | s | júbilo | 환희가=환희 넘칩니다=넘치다. | O júbilo transborda.
+아기 | s | bebê | 아기가=아기 웃습니다=웃다. | O bebê sorri.
+울다 | v | chorar; cantar (ave) | 아기가=아기 웁니다=울다. | O bebê chora.
+닭 | s | galinha | 닭이=닭 웁니다=울다. | A galinha cacareja.
+각지 | s | diversos lugares | 각지에서=각지 왔습니다=오다. | Vieram de diversos lugares.
+가정 | s | lar, família | 행복한=행복하다 가정입니다=가정. | É um lar feliz.
+변천 | s | transformação ao longo do tempo | 력사의=력사 변천을=변천 봅니다=보다. | Vê as transformações da história.
+고양이 | s | gato | 고양이가=고양이 잡니다=자다. | O gato dorme.
+토의하다 | v | discutir, deliberar | 문제를=문제 토의합니다=토의하다. | Discutem o problema.
+우수하다 | a | ser excelente, superior | 제품이=제품 우수합니다=우수하다. | O produto é excelente.
+참되다 | a | ser verdadeiro, honesto | 참된=참되다 사랑입니다=사랑하다. | É um amor verdadeiro.
+잎 | s | folha (de planta) | 나무 잎이=잎 붉습니다=붉다. | As folhas da árvore estão vermelhas.
+선진적 | s | avançado | 선진적인=선진적 기술을=기술 배웁니다=배우다. | Aprendem técnicas avançadas.
+형식 | s | forma, formato | 형식이=형식 새롭습니다=새롭다. | O formato é novo.
+숲 | s | floresta, bosque | 숲이=숲 깊습니다=깊다. | A floresta é densa.
+고수하다 | v | manter, defender com firmeza | 원칙을=원칙 고수합니다=고수하다. | Mantém os princípios.
+충분하다 | a | ser suficiente | 시간이=시간 충분합니다=충분하다. | Há tempo suficiente.
+전쟁로병 | s | veterano de guerra | 할아버지는=할아버지 전쟁로병입니다=전쟁로병. | Meu avô é veterano de guerra.
+구름 | s | nuvem | 구름이=구름 많습니다=많다. | Há muitas nuvens.
+인도하다 | v | conduzir a (formal) | 승리로=승리 인도합니다=인도하다. | Conduz à vitória.
+기록 | s | registro, recorde | 새 기록이=기록 나왔습니다=나오다. | Saiu um novo recorde.
+배가하다 | v | redobrar | 노력을=노력 배가합니다=배가하다. | Redobra os esforços.
+
+# Leitura 18
+달 | s | lua; mês | 달이=달 밝습니다=밝다. | A lua está clara.
+의미 | s | significado | 의미가=의미 깊습니다=깊다. | O significado é profundo.
+실천 | s | prática | 실천이=실천 중요합니다=중요하다. | A prática é importante.
+해빛 | s | luz do sol | 해빛이=해빛 따뜻합니다=따뜻하다. | A luz do sol é quentinha. | No Sul escreve-se 햇빛.
+자랑 | s | orgulho | 우리의=우리 자랑입니다=자랑. | É o nosso orgulho.
+기관 | s | órgão, instituição | 정부 기관입니다=기관. | É um órgão do governo.
+중앙 | s | centro, central | 중앙 기관에서=기관 일합니다=일하다. | Trabalha num órgão central.
+영원하다 | a | ser eterno | 사랑은=사랑하다 영원합니다=영원하다. | O amor é eterno.
+파도 | s | onda (do mar) | 파도가=파도 높습니다=높다. | As ondas são altas.
+이런 | p | este tipo de | 이런 책을=책 좋아합니다=좋아하다. | Gosto deste tipo de livro.
+인사하다 | v | cumprimentar | 아이가=아이 인사합니다=인사하다. | A criança cumprimenta.
+정중하다 | a | ser cortês, solene | 정중하게=정중하다 인사합니다=인사하다. | Cumprimenta com cortesia.
+안정 | s | estabilidade | 생활이=생활 안정되였습니다=안정. | A vida se estabilizou.
+호수 | s | lago | 호수가=호수 깊습니다=깊다. | O lago é fundo.
+용기 | s | coragem | 용기가=용기 있습니다=있다. | Tem coragem.
+공헌 | s | contribuição | 공헌이=공헌 큽니다=크다. | A contribuição é grande.
+무겁다 | a | ser pesado | 가방이=가방 무겁습니다=무겁다. | A bolsa é pesada.
+돌 | s | pedra | 돌이=돌 무겁습니다=무겁다. | A pedra é pesada.
+견결하다 | a | ser firme, resoluto | 립장이=립장 견결합니다=견결하다. | A posição é resoluta. | Típico do Norte.
+엄숙하다 | a | ser solene | 식이=식 엄숙합니다=엄숙하다. | A cerimônia é solene.
+포함하다 | v | incluir | 나를=나 포함하여=포함하다 다섯 명입니다=명. | Somos cinco, incluindo a mim.
+얼음 | s | gelo | 얼음이=얼음 찹니다=차다. | O gelo é frio.
+진보 | s | progresso | 과학의=과학 진보입니다=진보. | É o progresso da ciência.
+전환 | s | virada, mudança | 력사의=력사 전환입니다=전환. | É uma virada da história.
+도전 | s | desafio | 도전이=도전 많습니다=많다. | Há muitos desafios.
+공기 | s | ar | 공기가=공기 맑습니다=맑다. | O ar é puro.
+기여하다 | v | contribuir | 발전에=발전 기여합니다=기여하다. | Contribui para o desenvolvimento.
+갱신하다 | v | renovar; bater (recorde) | 기록을=기록 갱신했습니다=갱신하다. | Bateu o recorde.
+열리다 | v | abrir-se, realizar-se | 회의가=회의 열립니다=열리다. | A reunião se realiza.
+동쪽 | s | leste | 해가=해 동쪽에서=동쪽 떠오릅니다=떠오르다. | O sol nasce no leste.
+최고 | s | o mais alto, supremo | 최고의=최고 맛입니다=맛. | É o melhor sabor.
+고결하다 | a | ser nobre, puro | 마음이=마음 고결합니다=고결하다. | O coração é nobre.
+서쪽 | s | oeste | 서쪽 하늘이=하늘 붉습니다=붉다. | O céu a oeste está vermelho.
+념원 | s | anseio, desejo profundo | 평화는=평화 인민의=인민 념원입니다=념원. | A paz é o anseio do povo. | No Sul, 염원.
+기치 | s | bandeira, lema | 평화의=평화 기치를=기치 듭니다=들다. | Levanta a bandeira da paz.
+기술자 | s | técnico, engenheiro | 기술자가=기술자 설비를=설비 봅니다=보다. | O técnico examina o equipamento.
+
+# Leitura 19
+북쪽 | s | norte | 북쪽이=북쪽 춥습니다=춥다. | O norte é frio.
+그리다 | v | desenhar; ter saudade de | 꽃을=꽃 그립니다=그리다. | Desenho uma flor.
+한번 | d | uma vez | 한번 보십시오=보다. | Dê uma olhada.
+세차다 | a | ser intenso, violento | 바람이=바람 세찹니다=세차다. | O vento é violento.
+남쪽 | s | sul | 남쪽으로=남쪽 갑니다=가다. | Vou para o sul.
+현명하다 | a | ser sábio | 현명한=현명하다 대답입니다=대답하다. | É uma resposta sábia.
+호소하다 | v | apelar, fazer um apelo | 평화를=평화 호소합니다=호소하다. | Faz um apelo pela paz.
+눈물 | s | lágrima | 눈물이=눈물 납니다=나다. | Vêm-me as lágrimas.
+부장 | s | chefe de departamento | 부장이=부장 회의를=회의 합니다=하다. | O chefe do departamento faz a reunião.
+주민 | s | morador, habitante | 주민들이=주민 나섭니다=나서다. | Os moradores se apresentam.
+전쟁 | s | guerra | 전쟁이=전쟁 끝났습니다=끝나다. | A guerra terminou.
+귀 | s | orelha, ouvido | 귀가=귀 아픕니다=아프다. | O ouvido dói.
+전달하다 | v | entregar, transmitir | 책을=책 전달합니다=전달하다. | Entrega o livro.
+해결하다 | v | resolver | 문제를=문제 해결합니다=해결하다. | Resolve o problema.
+수단 | s | meio, instrumento | 중요한=중요하다 수단입니다=수단. | É um meio importante.
+입 | s | boca | 입을=입 벌립니다=벌리다. | Abre a boca.
+세계적 | s | mundial | 세계적인=세계적 과학자입니다=과학자. | É um cientista de nível mundial.
+과학적 | s | científico | 과학적인=과학적 방법입니다=방법. | É um método científico.
+각이하다 | a | ser diverso, variado | 색이=색 각이합니다=각이하다. | As cores são variadas. | Típico do Norte.
+코 | s | nariz | 코가=코 높습니다=높다. | O nariz é alto.
+항상 | d | sempre | 그는=그 항상 바쁩니다=바쁘다. | Ele está sempre ocupado.
+정력적 | s | enérgico | 정력적으로=정력적 일합니다=일하다. | Trabalha com energia.
+목 | s | pescoço, garganta | 목이=목 아픕니다=아프다. | A garganta dói.
+리익 | s | interesse, benefício | 나라의=나라 리익을=리익 지킵니다=지키다. | Defende os interesses do país. | No Sul, 이익.
+시각 | s | hora, momento | 떠나는=떠나다 시각입니다=시각. | É a hora de partir.
+동원하다 | v | mobilizar | 사람들을=사람 동원합니다=동원하다. | Mobiliza as pessoas.
+결혼식 | s | casamento (cerimônia) | 래일 결혼식이=결혼식 있습니다=있다. | Amanhã há um casamento.
+완수하다 | v | cumprir por completo | 임무를=임무 완수했습니다=완수하다. | Cumpriu a missão.
+끝 | s | fim, ponta | 길의=길 끝에=끝 집이=집 있습니다=있다. | No fim do caminho há uma casa.
+자욱 | s | pegada, marca | 눈에=눈 자욱이=자욱 있습니다=있다. | Há pegadas na neve. | No Sul, 자국.
+소년 | s | menino, garoto | 소년이=소년 달립니다=달리다. | O menino corre.
+지혜 | s | sabedoria | 할머니의=할머니 지혜입니다=지혜. | É a sabedoria da avó.
+성공 | s | sucesso | 성공을=성공 축하합니다=축하하다. | Parabéns pelo sucesso.
+복무하다 | v | servir | 인민을=인민 위하여=위하다 복무합니다=복무하다. | Serve ao povo.
+소년단 | s | União das Crianças | 소년단 대회가=대회 있습니다=있다. | Há um congresso da União das Crianças.
+누리다 | v | desfrutar | 행복을=행복 누립니다=누리다. | Desfruta a felicidade.
+
+# Leitura 20
+잡다 | v | pegar, segurar | 손을=손 잡습니다=잡다. | Seguro a mão.
+오직 | d | somente, unicamente | 오직 한길로=한길 갑니다=가다. | Segue por um único caminho.
+처녀 | s | moça | 처녀가=처녀 노래합니다=노래하다. | A moça canta.
+사의 | s | agradecimento (formal) | 사의를=사의 표합니다=표하다. | Expressa agradecimento.
+몸소 | d | em pessoa (respeitoso) | 할아버지가=할아버지 몸소 만드셨습니다=만들다. | Foi o próprio avô quem fez.
+비상히 | d | extraordinariamente | 비상히 빨리 발전합니다=발전. | Desenvolve-se com rapidez extraordinária.
+총각 | s | rapaz solteiro | 총각이=총각 처녀를=처녀 만납니다=만나다. | O rapaz encontra a moça.
+후 | s | depois, após | 수업 후에=후 놉니다=놀다. | Depois da aula, brincam.
+로정 | s | percurso, jornada | 로정이=로정 멉니다=멀다. | O percurso é longo. | No Sul, 노정.
+견지하다 | v | manter, persistir | 립장을=립장 견지합니다=견지하다. | Mantém a posição.
+체계 | s | sistema | 교육 체계가=체계 다릅니다=다르다. | O sistema de ensino é diferente.
+확립하다 | v | estabelecer | 체계를=체계 확립합니다=확립하다. | Estabelece o sistema.
+억제하다 | v | conter, dissuadir | 전쟁을=전쟁 억제합니다=억제하다. | Contém a guerra.
+앞당기다 | v | antecipar | 계획을=계획 앞당깁니다=앞당기다. | Antecipam o plano.
+조카 | s | sobrinho | 조카가=조카 소학교에=소학교 갑니다=가다. | Meu sobrinho vai à escola primária.
+선택 | s | escolha | 선택이=선택 어렵습니다=어렵다. | A escolha é difícil.
+상 | s | prêmio; ministro; mesa posta | 학생이=학생 상을=상 받았습니다=받다. | O aluno ganhou um prêmio. | No Norte, 상 é também "ministro": 외무상.
+자라다 | v | crescer | 아이가=아이 잘 자랍니다=자라다. | A criança cresce bem.
+이웃 | s | vizinho | 이웃을=이웃 돕습니다=돕다. | Ajudo o vizinho.
+전기 | s | eletricidade | 전기가=전기 없습니다=없다. | Não há eletricidade.
+당당하다 | a | ser digno, imponente | 당당하게=당당하다 걷습니다=걷다. | Caminha com dignidade.
+도 | s | província; grau | 어느 도에서=도 왔습니까=오다? | De que província você veio?
+늙다 | v | envelhecer | 어머니가=어머니 늙었습니다=늙다. | Minha mãe envelheceu.
+싸우다 | v | lutar, brigar | 적과=적 싸웁니다=싸우다. | Luta contra o inimigo.
+완강하다 | a | ser tenaz | 완강하게=완강하다 싸웁니다=싸우다. | Luta com tenacidade.
+부흥 | s | reconstrução, renascimento | 나라의=나라 부흥을=부흥 바랍니다=바라다. | Desejam o renascimento do país.
+견인하다 | v | puxar, rebocar; liderar | 발전을=발전 견인합니다=견인하다. | Puxa o desenvolvimento.
+젊다 | a | ser jovem | 선생님은=선생님 젊습니다=젊다. | O professor é jovem.
+추억 | s | lembrança | 추억이=추억 많습니다=많다. | Tenho muitas lembranças.
+도입하다 | v | introduzir, adotar | 새 기술을=기술 도입합니다=도입하다. | Introduzem nova tecnologia.
+죽다 | v | morrer | 꽃이=꽃 죽었습니다=죽다. | A flor morreu.
+출발하다 | v | partir (viagem, transporte) | 여섯 시에=시 출발합니다=출발하다. | Parto às seis.
+지나다 | v | passar (tempo, lugar) | 두 시간이=시간 지났습니다=지나다. | Passaram-se duas horas.
+자랑차다 | a | ser motivo de orgulho | 자랑찬=자랑차다 력사입니다=력사. | É uma história de que se orgulhar.
+일련 | s | uma série de | 일련의=일련 문제가=문제 있습니다=있다. | Há uma série de problemas.
+전위 | s | vanguarda | 청년 전위들입니다=전위. | São a vanguarda jovem.
+
+# Leitura 21
+서두르다 | v | apressar-se | 서두르지=서두르다 마십시오=마시다. | Não se apresse.
+대단하다 | a | ser impressionante | 힘이=힘 대단합니다=대단하다. | A força é impressionante.
+면모 | s | aparência, feição | 거리의=거리 면모가=면모 다릅니다=다르다. | A aparência da rua é outra.
+돌아오다 | v | voltar | 집에=집 돌아옵니다=돌아오다. | Volto para casa.
+형상하다 | v | retratar (na arte) | 영웅을=영웅 형상했습니다=형상하다. | Retratou o herói.
+조직하다 | v | organizar | 회의를=회의 조직합니다=조직하다. | Organiza a reunião.
+천 | n | mil | 천 원입니다=원. | São mil wons.
+달하다 | v | atingir, chegar a | 천에=천 달합니다=달하다. | Chega a mil.
+고향 | s | terra natal | 고향이=고향 어디입니까=어디? | Qual é a sua terra natal?
+돌아가다 | v | regressar | 고향으로=고향 돌아갑니다=돌아가다. | Regresso à terra natal.
+조건 | s | condição | 조건이=조건 좋습니다=좋다. | As condições são boas.
+기초 | s | base, fundamento | 기초가=기초 중요합니다=중요하다. | A base é importante.
+발생하다 | v | ocorrer, surgir | 문제가=문제 발생했습니다=발생하다. | Ocorreu um problema.
+어서 | d | depressa; por favor | 어서 앉으십시오=앉다. | Sente-se, por favor.
+들어오다 | v | entrar (para cá) | 어서 들어오십시오=들어오다. | Entre, por favor.
+채택하다 | v | adotar, aprovar | 결의를=결의 채택했습니다=채택하다. | Aprovaram a resolução.
+개발하다 | v | desenvolver, explorar | 새 제품을=제품 개발합니다=개발하다. | Desenvolvem um novo produto.
+상봉하다 | v | encontrar-se, reencontrar-se | 가족과=가족 상봉했습니다=상봉하다. | Reencontrou a família.
+선거 | s | eleição | 선거의=선거 날입니다=날. | É o dia da eleição.
+늘다 | v | aumentar, crescer | 학생이=학생 늘었습니다=늘다. | O número de alunos aumentou.
+내려가다 | v | descer (indo para baixo) | 산에서=산 내려갑니다=내려가다. | Desço da montanha.
+오늘날 | s | hoje em dia | 오늘날은=오늘날 다릅니다=다르다. | Hoje em dia é diferente.
+정의 | s | justiça | 정의를=정의 사랑합니다=사랑하다. | Ama a justiça.
+어버이 | s | pai e mãe, genitor | 어버이의=어버이 사랑입니다=사랑하다. | É o amor dos pais. | Na imprensa do Norte, também é título dado aos líderes.
+건너다 | v | atravessar | 길을=길 건넙니다=건너다. | Atravesso a rua.
+완전하다 | a | ser completo | 리해가=리해하다 완전합니다=완전하다. | A compreensão é completa.
+순간 | s | instante | 기쁜=기쁘다 순간입니다=순간. | É um instante feliz.
+의도 | s | intenção | 의도가=의도 무엇입니까=무엇? | Qual é a intenção?
+옮기다 | v | mudar de lugar, transferir | 책을=책 옮깁니다=옮기다. | Mudo os livros de lugar.
+조선반도 | s | Península Coreana | 조선반도의=조선반도 평화를=평화 바랍니다=바라다. | Desejo a paz na Península Coreana. | No Sul, 한반도.
+후대 | s | gerações futuras | 후대를=후대 위하여=위하다 일합니다=일하다. | Trabalha pelas gerações futuras.
+대책 | s | medida, contramedida | 대책을=대책 세웁니다=세우다. | Define medidas.
+닫다 | v | fechar | 문을=문 닫습니다=닫다. | Fecho a porta.
+불변 | s | imutável | 불변의=불변 원칙입니다=원칙. | É um princípio imutável.
+보유하다 | v | possuir, deter | 기술을=기술 보유하고있습니다=보유하다. | Possuem a tecnologia.
+준공하다 | v | concluir uma obra | 공장을=공장 준공했습니다=준공하다. | Concluíram a fábrica.
+
+# Leitura 22
+불 | s | fogo, luz | 불이=불 뜨겁습니다=뜨겁다. | O fogo é quente.
+켜다 | v | acender, ligar | 불을=불 켭니다=켜다. | Acendo a luz.
+특출하다 | a | ser extraordinário, destacar-se | 기술이=기술 특출합니다=특출하다. | A técnica é extraordinária.
+관건적 | s | decisivo, crucial | 관건적인=관건적 문제입니다=문제. | É um problema crucial.
+한편 | d | por outro lado, enquanto isso | 한편 동생은=동생 잡니다=자다. | Enquanto isso, o irmão dorme.
+끄다 | v | apagar, desligar | 불을=불 끕니다=끄다. | Apago a luz.
+웅대하다 | a | ser grandioso, magnífico | 웅대한=웅대하다 목표입니다=목표. | É uma meta grandiosa.
+명의 | s | nome (em nome de) | 위원회 명의로=명의 보냅니다=보내다. | Envia em nome do comitê.
+진감하다 | v | abalar, fazer tremer | 환호가=환호 하늘을=하늘 진감합니다=진감하다. | As aclamações fazem tremer o céu.
+고치다 | v | consertar, corrigir | 자전거를=자전거 고칩니다=고치다. | Conserto a bicicleta.
+실속있다 | a | ser substancial, proveitoso | 회의가=회의 실속있습니다=실속있다. | A reunião é proveitosa.
+천명하다 | v | declarar com clareza | 립장을=립장 천명했습니다=천명하다. | Declarou a sua posição.
+기회 | s | oportunidade | 좋은=좋다 기회입니다=기회. | É uma boa oportunidade.
+바꾸다 | v | trocar, mudar | 돈을=돈 바꿉니다=바꾸다. | Troco dinheiro.
+다채롭다 | a | ser variado e colorido | 공연이=공연 다채롭습니다=다채롭다. | O espetáculo é variado.
+공적 | s | mérito, feito | 공적이=공적 큽니다=크다. | O mérito é grande.
+자식 | s | filhos, prole | 자식을=자식 사랑합니다=사랑하다. | Ama os filhos.
+고르다 | v | escolher | 모자를=모자 고릅니다=고르다. | Escolho um chapéu.
+마련되다 | v | ser preparado | 음식이=음식 마련되였습니다=마련되다. | A comida foi preparada.
+려정 | s | jornada | 려정을=려정 시작합니다=시작하다. | Começa a jornada. | No Sul, 여정.
+넋 | s | alma, espírito | 조선의=조선 넋입니다=넋. | É a alma da Coreia.
+씻다 | v | lavar | 손을=손 씻습니다=씻다. | Lavo as mãos.
+중심 | s | centro | 평양 중심에=중심 있습니다=있다. | Fica no centro de Pyongyang.
+적수 | s | adversário | 적수가=적수 없습니다=없다. | Não tem adversário.
+강의 | s | aula, palestra (universidade) | 대학 강의를=강의 듣습니다=듣다. | Assisto à aula da universidade.
+흐름 | s | corrente, fluxo | 강의 흐름이=흐름 빠릅니다=빠르다. | A corrente do rio é rápida.
+신다 | v | calçar | 신발을=신발 신습니다=신다. | Calço os sapatos.
+과감하다 | a | ser audaz | 행동이=행동 과감합니다=과감하다. | A ação é audaz.
+총리 | s | primeiro-ministro | 내각 총리가=총리 말합니다=말하다. | O primeiro-ministro fala.
+선물 | s | presente | 선물을=선물 받았습니다=받다. | Ganhei um presente.
+피우다 | v | fazer florescer; acender | 불을=불 피웁니다=피우다. | Acendo o fogo.
+재부 | s | riqueza | 나라의=나라 재부입니다=재부. | É a riqueza do país.
+존경하다 | v | respeitar | 선생님을=선생님 존경합니다=존경하다. | Respeito o professor.
+완공하다 | v | concluir (construção) | 호텔을=호텔 완공했습니다=완공하다. | Concluíram o hotel.
+땀 | s | suor | 땀이=땀 납니다=나다. | Estou suando.
+흘리다 | v | derramar | 땀을=땀 흘립니다=흘리다. | Transpira.
+
+# Leitura 23
+남기다 | v | deixar | 기록을=기록 남깁니다=남기다. | Deixa registro.
+동시 | s | simultaneidade (동시에: ao mesmo tempo) | 동시에=동시 말합니다=말하다. | Falam ao mesmo tempo.
+짐 | s | bagagem, carga | 짐이=짐 무겁습니다=무겁다. | A bagagem é pesada.
+주악하다 | v | executar (música cerimonial) | 국가를=국가 주악합니다=주악하다. | Executam o hino nacional. | 국가 é "Estado" e também "hino nacional".
+거대하다 | a | ser gigantesco | 거대한=거대하다 힘입니다=힘. | É uma força gigantesca.
+오래다 | a | fazer muito tempo, ser antigo | 오랜=오래다 친구입니다=친구. | É um velho amigo.
+나르다 | v | transportar | 짐을=짐 나릅니다=나르다. | Transporto a carga.
+급진적 | s | rápido, radical | 급진적으로=급진적 발전합니다=발전. | Desenvolve-se rapidamente.
+너무 | d | demais | 너무 덥습니다=덥다. | Está quente demais.
+참석하다 | v | estar presente, comparecer | 회의에=회의 참석합니다=참석하다. | Compareço à reunião.
+찾아가다 | v | ir visitar | 친구를=친구 찾아갑니다=찾아가다. | Vou visitar um amigo.
+방향 | s | direção | 어느 방향입니까=방향? | Em que direção fica?
+당부하다 | v | recomendar com insistência | 아이에게=아이 당부합니다=당부하다. | Recomenda com insistência à criança.
+잇다 | v | ligar, dar continuidade | 전통을=전통 잇습니다=잇다. | Dá continuidade à tradição.
+마주하다 | v | ficar frente a frente | 친구와=친구 마주하였습니다=마주하다. | Fiquei frente a frente com o amigo.
+든든하다 | a | ser sólido, dar segurança | 마음이=마음 든든합니다=든든하다. | Sinto-me seguro.
+해방 | s | libertação | 해방의=해방 날입니다=날. | É o dia da libertação.
+문화 | s | cultura | 문화가=문화 다릅니다=다르다. | A cultura é diferente.
+꽃피다 | v | florescer | 문화가=문화 꽃핍니다=꽃피다. | A cultura floresce.
+연구하다 | v | pesquisar, estudar a fundo | 력사를=력사 연구합니다=연구하다. | Pesquisa história.
+세포 | s | célula | 세포를=세포 연구합니다=연구하다. | Pesquisa células.
+권리 | s | direito | 권리가=권리 있습니다=있다. | Tem direito.
+주장하다 | v | sustentar, afirmar | 자기의=자기 권리를=권리 주장합니다=주장하다. | Sustenta os seus direitos.
+총화하다 | v | fazer o balanço | 사업을=사업 총화합니다=총화하다. | Fazem o balanço do trabalho. | Típico do Norte: reunião de avaliação e balanço.
+불타다 | v | arder, pegar fogo | 집이=집 불탑니다=불타다. | A casa está em chamas.
+투철하다 | a | ser firme e claro | 신념이=신념 투철합니다=투철하다. | A convicção é firme.
+독창적 | s | original | 생각이=생각 독창적입니다=독창적. | A ideia é original.
+타오르다 | v | arder | 불길이=불길 타오릅니다=타오르다. | As chamas ardem.
+심각하다 | a | ser sério, preocupante | 문제가=문제 심각합니다=심각하다. | O problema é sério.
+선명하다 | a | ser nítido | 색이=색 선명합니다=선명하다. | A cor é nítida.
+영상 | s | imagem; retrato | 영상이=영상 선명합니다=선명하다. | A imagem é nítida.
+공정 | s | processo (de produção), etapa | 생산=생산하다 공정을=공정 봅니다=보다. | Vejo o processo de produção.
+솟다 | v | erguer-se, brotar | 해가=해 솟습니다=솟다. | O sol se ergue.
+이야기 | s | história, conversa | 할머니의=할머니 이야기를=이야기 듣습니다=듣다. | Ouço a história da avó.
+로선 | s | linha (política ou de transporte) | 뻐스 로선이=로선 많습니다=많다. | Há muitas linhas de ônibus. | No Sul, 노선.
+명령 | s | ordem, comando | 명령을=명령 받았습니다=받다. | Recebeu a ordem.
+
+# Leitura 24
+비치다 | v | brilhar, refletir-se | 달이=달 물에=물 비칩니다=비치다. | A lua se reflete na água.
+포부 | s | ambição, grande aspiração | 포부가=포부 큽니다=크다. | A ambição é grande.
+렬사 | s | mártir | 렬사들을=렬사 잊지=잊다 않습니다=않다. | Não esquecemos os mártires. | No Sul, 열사.
+남 | s | os outros; sul | 남의=남 책입니다=책. | É o livro de outra pessoa.
+새벽 | s | madrugada | 새벽에=새벽 일어납니다=일어나다. | Levanto de madrugada.
+밝아오다 | v | clarear, amanhecer | 새벽이=새벽 밝아옵니다=밝아오다. | A madrugada clareia.
+진실하다 | a | ser sincero | 마음이=마음 진실합니다=진실하다. | O coração é sincero.
+지지하다 | v | apoiar | 그 립장을=립장 지지합니다=지지하다. | Apoia essa posição.
+연구 | s | pesquisa | 연구가=연구 어렵습니다=어렵다. | A pesquisa é difícil.
+잠 | s | sono | 잠이=잠 부족합니다=부족하다. | Falta sono.
+깨다 | v | acordar; quebrar | 잠에서=잠 깹니다=깨다. | Acordo.
+태여나다 | v | nascer | 평양에서=평양 태여났습니다=태여나다. | Nasci em Pyongyang. | No Sul escreve-se 태어나다.
+전통적 | s | tradicional | 전통적인=전통적 음식입니다=음식. | É uma comida tradicional.
+두다 | v | pôr, deixar | 가방을=가방 여기에=여기 둡니다=두다. | Deixo a bolsa aqui.
+충심 | s | sinceridade (충심으로: de coração) | 충심으로=충심 감사합니다=감사하다. | Agradeço de coração.
+토론 | s | debate, intervenção | 토론을=토론 시작합니다=시작하다. | Começa o debate.
+활발하다 | a | ser ativo, animado | 토론이=토론 활발합니다=활발하다. | O debate é animado.
+꾸다 | v | sonhar (꿈을 꾸다) | 꿈을=꿈 꿉니다=꾸다. | Tenho um sonho.
+성실하다 | a | ser sincero, aplicado | 학생이=학생 성실합니다=성실하다. | O aluno é aplicado.
+관람하다 | v | assistir (espetáculo) | 공연을=공연 관람합니다=관람하다. | Assistimos ao espetáculo.
+마땅하다 | a | ser devido, adequado | 마땅한=마땅하다 책이=책 없습니다=없다. | Não há um livro adequado.
+북 | s | tambor; norte | 북이=북 울립니다=울리다. | O tambor soa.
+치다 | v | bater, golpear | 북을=북 칩니다=치다. | Toco tambor.
+눈보라 | s | nevasca | 눈보라가=눈보라 칩니다=치다. | Há uma nevasca.
+헤치다 | v | abrir caminho por entre | 눈보라를=눈보라 헤칩니다=헤치다. | Avança pela nevasca.
+획기적 | s | que marca época | 획기적인=획기적 성과입니다=성과. | É um resultado que marca época.
+뭉치다 | v | unir-se | 인민이=인민 하나로=하나 뭉칩니다=뭉치다. | O povo se une como um só.
+깨끗하다 | a | ser limpo | 방이=방 깨끗합니다=깨끗하다. | O quarto está limpo.
+량심 | s | consciência (moral) | 량심이=량심 깨끗합니다=깨끗하다. | A consciência está limpa. | No Sul, 양심.
+부합하다 | v | corresponder, ajustar-se | 현실에=현실 부합합니다=부합하다. | Corresponde à realidade.
+영생하다 | v | viver eternamente | 영웅은=영웅 영생합니다=영생하다. | O herói vive eternamente.
+싸움 | s | luta, briga | 싸움이=싸움 끝났습니다=끝나다. | A luta terminou.
+과제 | s | tarefa, problema a resolver | 중요한=중요하다 과제입니다=과제. | É uma tarefa importante.
+달성하다 | v | alcançar | 목표를=목표 달성했습니다=달성하다. | Alcançou a meta.
+한마음 | s | um só coração | 모두가=모두 한마음입니다=한마음. | Todos são um só coração.
+길다 | a | ser longo | 강이=강 깁니다=길다. | O rio é longo.
+
+# Leitura 25
+위험 | s | perigo | 위험이=위험 큽니다=크다. | O perigo é grande.
+초래하다 | v | acarretar | 위험을=위험 초래합니다=초래하다. | Acarreta perigo.
+견해 | s | opinião | 견해를=견해 나눕니다=나누다. | Trocam opiniões.
+춤 | s | dança | 춤을=춤 배웁니다=배우다. | Aprendo a dançar.
+원만하다 | a | ser satisfatório, sem atritos | 관계가=관계 원만합니다=원만하다. | A relação é boa.
+전문 | s | especialidade; telegrama, texto completo | 전문이=전문 무엇입니까=무엇? | Qual é a sua especialidade?
+추다 | v | dançar (춤을 추다) | 춤을=춤 추고있습니다=추다. | Estão dançando.
+자주 | s | independência, soberania; com frequência | 자주 국가입니다=국가. | É um Estado soberano. | Como advérbio: 자주 갑니다, vou com frequência.
+립각하다 | v | basear-se em | 사실에=사실 립각합니다=립각하다. | Baseia-se nos fatos. | No Sul, 입각하다.
+연회 | s | banquete | 저녁에=저녁 연회가=연회 있습니다=있다. | À noite há um banquete.
+음악 | s | música | 음악을=음악 듣습니다=듣다. | Ouço música.
+전승 | s | vitória na guerra | 전승의=전승 날입니다=날. | É o dia da vitória.
+경건하다 | a | ser reverente | 경건하게=경건하다 서있습니다=서다. | Está de pé, com reverência.
+수고 | s | trabalho, esforço | 수고하셨습니다=수고. | Obrigado pelo seu esforço.
+무대 | s | palco | 무대에=무대 나섭니다=나서다. | Sobe ao palco.
+가수 | s | cantor | 가수가=가수 무대에=무대 나옵니다=나오다. | O cantor entra no palco.
+집단 | s | coletivo, grupo | 집단의=집단 힘이=힘 큽니다=크다. | A força do coletivo é grande.
+군인 | s | militar | 군인들이=군인 건설합니다=건설하다. | Os militares constroem.
+자재 | s | material (de construção) | 자재가=자재 부족합니다=부족하다. | Faltam materiais.
+예술 | s | arte | 예술을=예술 사랑합니다=사랑하다. | Amo a arte.
+지식 | s | conhecimento | 지식은=지식 힘입니다=힘. | Conhecimento é força.
+실질적 | s | efetivo, substancial | 실질적인=실질적 대책입니다=대책. | É uma medida efetiva.
+보답하다 | v | retribuir | 사랑에=사랑하다 보답합니다=보답하다. | Retribui o amor.
+계속하다 | v | continuar (algo) | 일을=일 계속합니다=계속하다. | Continuo o trabalho.
+자랑스럽다 | a | sentir orgulho de | 아들이=아들 자랑스럽습니다=자랑스럽다. | Tenho orgulho do meu filho.
+배우 | s | ator, atriz | 영화 배우입니다=배우. | É ator de cinema.
+단호하다 | a | ser decidido, categórico | 립장이=립장 단호합니다=단호하다. | A posição é categórica.
+잘못 | s | erro, culpa | 내 잘못입니다=잘못. | É culpa minha.
+인정하다 | v | reconhecer | 잘못을=잘못 인정합니다=인정하다. | Reconhece o erro.
+소설 | s | romance (livro) | 소설을=소설 읽습니다=읽다. | Leio um romance.
+소집하다 | v | convocar | 회의를=회의 소집합니다=소집하다. | Convoca a reunião.
+심다 | v | plantar | 나무를=나무 심습니다=심다. | Planto uma árvore.
+시인 | s | poeta | 시인이=시인 노래를=노래 씁니다=쓰다. | O poeta escreve a canção.
+막다 | v | impedir, bloquear | 길을=길 막습니다=막다. | Bloqueia o caminho.
+다짐하다 | v | prometer com firmeza | 승리를=승리 다짐합니다=다짐하다. | Promete a vitória.
+경이적 | s | admirável, assombroso | 경이적인=경이적 성과입니다=성과. | É um resultado assombroso.
+
+# Leitura 26
+잡지 | s | revista | 잡지를=잡지 삽니다=사다. | Compro uma revista.
+충직하다 | a | ser leal, honesto | 충직한=충직하다 일군입니다=일군. | É um funcionário leal.
+마음속 | s | íntimo, coração | 마음속에=마음속 간직합니다=간직하다. | Guardo no coração.
+기사 | s | artigo, notícia; engenheiro | 신문 기사를=기사 읽습니다=읽다. | Leio um artigo do jornal.
+기능 | s | função; habilidade | 기능이=기능 많습니다=많다. | Tem muitas funções.
+서방 | s | Ocidente | 서방 나라들이=나라 반대합니다=반대하다. | Os países ocidentais se opõem.
+리념 | s | ideal, ideologia | 리념이=리념 다릅니다=다르다. | Os ideais são diferentes. | No Sul, 이념.
+방송 | s | transmissão, rádio e TV | 방송을=방송 듣습니다=듣다. | Ouço a transmissão.
+강사 | s | instrutor, palestrante; guia | 강사가=강사 설명합니다=설명하다. | A guia explica.
+해설 | s | explicação, comentário | 강사의=강사 해설을=해설 듣습니다=듣다. | Ouço a explicação do instrutor.
+활용하다 | v | aproveitar, aplicar | 기술을=기술 활용합니다=활용하다. | Aplica a técnica.
+추구하다 | v | buscar, perseguir | 행복을=행복 추구합니다=추구하다. | Busca a felicidade.
+텔레비죤 | s | televisão | 텔레비죤을=텔레비죤 켭니다=켜다. | Ligo a televisão. | No Sul, 텔레비전.
+부상 | s | vice-ministro | 외무성 부상이=부상 말했습니다=말하다. | Falou o vice-ministro das Relações Exteriores.
+군중 | s | multidão, massas | 거리에=거리 군중이=군중 많습니다=많다. | Há uma multidão na rua.
+육성하다 | v | formar, cultivar | 인재를=인재 육성합니다=육성하다. | Formam talentos.
+라지오 | s | rádio | 라지오를=라지오 듣습니다=듣다. | Ouço rádio. | No Sul, 라디오.
+반영하다 | v | refletir | 현실을=현실 반영합니다=반영하다. | Reflete a realidade.
+운영하다 | v | administrar, operar | 식당을=식당 운영합니다=운영하다. | Administra um restaurante.
+일치하다 | v | coincidir | 생각이=생각 일치합니다=일치하다. | As ideias coincidem.
+출판하다 | v | publicar | 책을=책 출판합니다=출판하다. | Publicam o livro.
+차이 | s | diferença | 차이가=차이 큽니다=크다. | A diferença é grande.
+질적 | s | qualitativo | 질적인=질적 차이가=차이 있습니다=있다. | Há uma diferença qualitativa.
+따라서 | d | portanto | 따라서 반대합니다=반대하다. | Portanto, me oponho.
+값높다 | a | ser valioso, digno | 값높은=값높다 삶입니다=삶. | É uma vida valiosa.
+사전 | s | dicionário | 사전을=사전 봅니다=보다. | Consulto o dicionário.
+한결같다 | a | ser constante, invariável | 마음이=마음 한결같습니다=한결같다. | O sentimento é constante.
+못내 | d | profundamente, sem conseguir conter | 못내 기뻤습니다=기쁘다. | Fiquei profundamente feliz.
+정당하다 | a | ser justo, legítimo | 요구가=요구 정당합니다=정당하다. | A exigência é justa.
+문장 | s | frase | 문장을=문장 외웁니다=외우다. | Decoro a frase.
+서로 | d | mutuamente, um ao outro | 서로 돕습니다=돕다. | Ajudam-se mutuamente.
+가다듬다 | v | recompor (voz, espírito) | 마음을=마음 가다듬습니다=가다듬다. | Recompõe-se.
+가운데 | s | meio, entre | 방 가운데 있습니다=있다. | Está no meio do quarto.
+문법 | s | gramática | 문법이=문법 어렵습니다=어렵다. | A gramática é difícil.
+강위력하다 | a | ser forte e poderoso | 강위력한=강위력하다 군대입니다=군대. | É um exército poderoso. | Típico do Norte.
+만 | n | dez mil | 값이=값 만 원입니다=원. | O preço é dez mil wons.
+
+# Leitura 27
+로고 | s | fadiga, trabalho árduo (de líderes) | 로고가=로고 큽니다=크다. | O esforço é grande. | No Sul, 노고.
+발음 | s | pronúncia | 발음이=발음 정확합니다=정확하다. | A pronúncia é correta.
+각오 | s | determinação, disposição | 각오가=각오 되였습니다=되다. | Estou preparado para tudo.
+늘 | d | sempre (coloquial) | 늘 바쁩니다=바쁘다. | Está sempre ocupado.
+단장 | s | chefe de delegação ou grupo | 대표단 단장입니다=단장. | É o chefe da delegação.
+편지 | s | carta | 편지를=편지 씁니다=쓰다. | Escrevo uma carta.
+번역하다 | v | traduzir | 편지를=편지 번역합니다=번역하다. | Traduzo a carta.
+엄격하다 | a | ser rigoroso, severo | 선생이=선생 엄격합니다=엄격하다. | O professor é severo.
+의식 | s | consciência; cerimônia | 의식이=의식 높습니다=높다. | A consciência é alta.
+통역 | s | interpretação, intérprete | 통역이=통역 필요합니다=필요하다. | Preciso de intérprete.
+요소 | s | elemento | 중요한=중요하다 요소입니다=요소. | É um elemento importante.
+공사 | s | obra | 공사가=공사 시작됩니다=시작되다. | A obra começa.
+국기 | s | bandeira nacional | 국기가=국기 날립니다=날리다. | A bandeira nacional tremula.
+수학 | s | matemática | 수학 시험이=시험 있습니다=있다. | Há prova de matemática.
+힘들다 | a | ser difícil, cansativo | 일이=일 힘듭니다=힘들다. | O trabalho é cansativo.
+가하다 | v | aplicar, exercer | 힘을=힘 가합니다=가하다. | Aplica força.
+풍부하다 | a | ser rico, abundante | 경험이=경험 풍부합니다=풍부하다. | A experiência é rica.
+방학 | s | férias escolares | 방학에=방학 려행합니다=려행. | Viajo nas férias.
+헌법 | s | constituição | 헌법을=헌법 채택했습니다=채택하다. | Adotaram a constituição.
+도시 | s | cidade | 도시에서=도시 삽니다=살다. | Moro na cidade.
+파괴하다 | v | destruir | 전쟁은=전쟁 도시를=도시 파괴합니다=파괴하다. | A guerra destrói cidades.
+휴식 | s | descanso | 휴식 시간입니다=시간. | É hora do descanso.
+신뢰 | s | confiança | 신뢰가=신뢰 깊습니다=깊다. | A confiança é profunda.
+조작하다 | v | operar, manejar; forjar | 콤퓨터를=콤퓨터 조작합니다=조작하다. | Opera o computador.
+찾아오다 | v | vir visitar | 손님이=손님 찾아왔습니다=찾아오다. | Veio uma visita.
+산보 | s | caminhada, passeio | 저녁에=저녁 산보를=산보 합니다=하다. | À noite dou um passeio. | No Sul, 산책.
+련이어 | d | um após o outro | 손님들이=손님 련이어 옵니다=오다. | Os clientes chegam um após o outro. | No Sul, 연이어.
+제반 | s | todos os, os diversos | 제반 문제를=문제 토론합니다=토론. | Debatem os diversos problemas.
+체육 | s | esporte, educação física | 체육 시간이=시간 즐겁습니다=즐겁다. | A aula de esporte é divertida.
+꿋꿋하다 | a | ser firme, não se dobrar | 마음이=마음 꿋꿋합니다=꿋꿋하다. | Tem o ânimo firme.
+보람차다 | a | ser gratificante | 보람찬=보람차다 하루입니다=하루. | É um dia gratificante.
+헌신적 | s | abnegado, dedicado | 의사는=의사 헌신적입니다=헌신적. | O médico é dedicado.
+회관 | s | salão, centro social | 회관에=회관 사람이=사람 많습니다=많다. | Há muita gente no salão.
+성격 | s | caráter, natureza | 성격이=성격 좋습니다=좋다. | Tem bom caráter.
+심정 | s | sentimento, estado de espírito | 어머니의=어머니 심정입니다=심정. | É o sentimento de uma mãe.
+륭성 | s | florescimento, prosperidade | 국가의=국가 륭성을=륭성 바랍니다=바라다. | Desejam o florescimento do Estado. | No Sul, 융성.
+
+# Leitura 28
+건물 | s | prédio | 건물이=건물 높습니다=높다. | O prédio é alto.
+토대 | s | base, alicerce | 토대가=토대 튼튼합니다=튼튼하다. | O alicerce é sólido.
+학생소년 | s | crianças e adolescentes escolares | 학생소년들이=학생소년 노래합니다=노래하다. | Os jovens escolares cantam.
+층 | n | andar | 식당은=식당 이 층에=층 있습니다=있다. | O restaurante fica neste andar.
+립증하다 | v | comprovar | 사실을=사실 립증합니다=립증하다. | Comprova o fato. | No Sul, 입증하다.
+그리움 | s | saudade | 그리움이=그리움 큽니다=크다. | A saudade é grande.
+대상 | s | objeto, alvo; projeto | 연구 대상입니다=대상. | É o objeto de pesquisa.
+승강기 | s | elevador | 승강기를=승강기 탑니다=타다. | Pego o elevador. | No Sul, 엘리베이터.
+확인하다 | v | confirmar, verificar | 시간을=시간 확인합니다=확인하다. | Confirmo a hora.
+불빛 | s | luz (de lâmpada, fogo) | 불빛이=불빛 보입니다=보이다. | Vê-se uma luz.
+휘황하다 | a | ser resplandecente | 불빛이=불빛 휘황합니다=휘황하다. | As luzes resplandecem.
+부엌 | s | cozinha | 부엌에서=부엌 밥을=밥 만듭니다=만들다. | Faço comida na cozinha.
+아무리 | d | por mais que | 아무리 바빠도=바쁘다 갑니다=가다. | Por mais ocupado que esteja, eu vou.
+준엄하다 | a | ser severo, duro | 시련이=시련 준엄합니다=준엄하다. | A provação é dura.
+평범하다 | a | ser comum, simples | 평범한=평범하다 로동자입니다=로동자. | É um trabalhador comum.
+권익 | s | direitos e interesses | 인민의=인민 권익을=권익 지킵니다=지키다. | Defende os direitos do povo.
+강렬하다 | a | ser intenso | 색이=색 강렬합니다=강렬하다. | A cor é intensa.
+전성기 | s | auge, apogeu | 지금이=지금 전성기입니다=전성기. | Agora é o auge.
+의자 | s | cadeira | 의자에=의자 앉습니다=앉다. | Sento-me na cadeira.
+참신하다 | a | ser novo, original | 생각이=생각 참신합니다=참신하다. | A ideia é original.
+비하다 | v | comparar (에 비하여: comparado a) | 어제에=어제 비하여=비하다 춥습니다=춥다. | Está frio comparado a ontem.
+보람 | s | satisfação, recompensa do esforço | 일의=일 보람이=보람 큽니다=크다. | O trabalho dá muita satisfação.
+창문 | s | janela | 창문을=창문 엽니다=열다. | Abro a janela.
+의거하다 | v | apoiar-se em | 자기의=자기 힘에=힘 의거합니다=의거하다. | Apoia-se na própria força.
+자질 | s | qualificação, aptidão | 교원의=교원 자질을=자질 높입니다=높이다. | Eleva a qualificação dos professores.
+로인 | s | idoso | 로인을=로인 돕습니다=돕다. | Ajudo um idoso. | No Sul, 노인.
+시계 | s | relógio | 시계를=시계 봅니다=보다. | Olho o relógio.
+교훈 | s | lição | 력사의=력사 교훈입니다=교훈. | É uma lição da história.
+외무상 | s | ministro das Relações Exteriores | 외무상이=외무상 도착했습니다=도착하다. | O ministro das Relações Exteriores chegou. | No Sul, 외교부 장관.
+탄생 | s | nascimento | 아이의=아이 탄생을=탄생 축하합니다=축하하다. | Felicitações pelo nascimento da criança.
+치마 | s | saia | 치마를=치마 입습니다=입다. | Visto uma saia.
+탄광 | s | mina de carvão | 탄광이=탄광 깊습니다=깊다. | A mina de carvão é funda.
+탄부 | s | mineiro de carvão | 탄부는=탄부 탄광에서=탄광 일합니다=일하다. | O mineiro trabalha na mina de carvão.
+전도 | s | futuro, perspectivas | 전도가=전도 밝습니다=밝다. | O futuro é promissor.
+시공하다 | v | executar a obra | 군인들이=군인 시공합니다=시공하다. | Os militares executam a obra.
+곱다 | a | ser bonito, delicado | 꽃이=꽃 곱습니다=곱다. | A flor é bonita.
+
+# Leitura 29
+조선옷 | s | roupa tradicional coreana | 조선옷이=조선옷 곱습니다=곱다. | A roupa tradicional é bonita. | No Sul, 한복.
+유지하다 | v | manter | 건강을=건강 유지합니다=유지하다. | Mantenho a saúde.
+일환 | s | parte (de um conjunto) | 계획의=계획 일환입니다=일환. | É parte do plano.
+인권 | s | direitos humanos | 인권 문제를=문제 토의합니다=토의하다. | Discutem a questão dos direitos humanos.
+선언하다 | v | proclamar | 승리를=승리 선언했습니다=선언하다. | Proclamou a vitória.
+회담 | s | conversações | 두 나라가=나라 회담합니다=회담. | Os dois países têm conversações.
+무궁하다 | a | ser eterno, infinito | 번영이=번영 무궁합니다=무궁하다. | A prosperidade é infinita.
+첫째 | n | primeiro (ordem) | 첫째 딸입니다=딸. | É a primeira filha.
+일일이 | d | um por um | 일일이 물어봅니다=물어보다. | Pergunta um por um.
+비록 | d | ainda que | 비록 작아도=작다 좋습니다=좋다. | Ainda que pequeno, é bom.
+주석단 | s | tribuna de honra | 주석단에=주석단 앉습니다=앉다. | Senta-se na tribuna de honra.
+둘째 | n | segundo (ordem) | 둘째 문제가=문제 어렵습니다=어렵다. | A segunda questão é difícil.
+응당 | d | naturalmente, como é devido | 응당 해야=해 합니다=하다. | É claro que se deve fazer.
+쟁취하다 | v | conquistar | 승리를=승리 쟁취합니다=쟁취하다. | Conquista a vitória.
+복리 | s | bem-estar (público) | 인민의=인민 복리를=복리 생각합니다=생각하다. | Pensa no bem-estar do povo.
+스물 | n | vinte | 나이는=나이 스물입니다=스물. | Tenho vinte anos.
+단결 | s | união, unidade | 단결의=단결 힘이=힘 큽니다=크다. | A força da união é grande.
+준비하다 | v | preparar | 시험을=시험 준비합니다=준비하다. | Preparo-me para a prova.
+차지하다 | v | ocupar, obter | 첫 자리를=자리 차지했습니다=차지하다. | Ficou em primeiro lugar.
+번 | n | vez; número | 세 번 읽습니다=읽다. | Leio três vezes.
+치하하다 | v | elogiar, felicitar (a subordinados) | 일군들을=일군 치하했습니다=치하하다. | Elogiou os funcionários.
+공민 | s | cidadão | 공화국 공민입니다=공민. | É cidadão da República. | No Sul, 국민 ou 시민.
+열망 | s | desejo ardente | 통일의=통일 열망이=열망 높습니다=높다. | É grande o desejo de reunificação.
+킬로메터 | n | quilômetro | 열 킬로메터를=킬로메터 걷습니다=걷다. | Caminho dez quilômetros. | No Sul, 킬로미터.
+강요하다 | v | forçar, impor | 일을=일 강요하지=강요하다 마십시오=마시다. | Não imponha o trabalho.
+총련 | s | Chongryon (associação de coreanos no Japão) | 총련 일군을=일군 만났습니다=만나다. | Encontrei um funcionário da Chongryon.
+원아 | s | criança de orfanato | 원아들이=원아 노래합니다=노래하다. | As crianças do orfanato cantam.
+백 | n | cem | 사람이=사람 백 명 있습니다=있다. | Há cem pessoas.
+메터 | n | metro | 백 메터를=메터 달립니다=달리다. | Corro cem metros. | No Sul, 미터.
+필수적 | s | indispensável | 물은=물 필수적입니다=필수적. | A água é indispensável.
+발전소 | s | usina elétrica | 발전소를=발전소 건설합니다=건설하다. | Constroem uma usina.
+주목하다 | v | prestar atenção | 세계가=세계 주목합니다=주목하다. | O mundo presta atenção.
+톤 | n | tonelada | 쌀 백 톤입니다=톤. | São cem toneladas de arroz.
+건축물 | s | edifício, construção | 건축물이=건축물 아름답습니다=아름답다. | O edifício é bonito.
+악단 | s | banda, conjunto musical | 악단이=악단 공연합니다=공연하다. | A banda se apresenta.
+존재하다 | v | existir | 문제가=문제 존재합니다=존재하다. | O problema existe.
+
+# Leitura 30
+정도 | s | cerca de; grau | 한 시간 정도 기다립니다=기다리다. | Espero cerca de uma hora.
+성장 | s | crescimento | 경제의=경제 성장입니다=성장. | É o crescimento da economia.
+간부 | s | quadro dirigente | 간부들이=간부 회의를=회의 합니다=하다. | Os quadros dirigentes fazem reunião.
+절반 | s | metade | 절반을=절반 먹었습니다=먹다. | Comi a metade.
+창작하다 | v | criar (arte) | 노래를=노래 창작합니다=창작하다. | Compõe uma canção.
+최상 | s | o melhor, supremo | 최상의=최상 봉사입니다=봉사. | É o melhor atendimento.
+전부 | s | tudo, o total | 전부 얼마입니까=얼마? | Quanto é tudo?
+청춘 | s | juventude | 청춘은=청춘 아름답습니다=아름답다. | A juventude é bela.
+심혈 | s | alma e sangue, todo o empenho | 심혈을=심혈 바칩니다=바치다. | Dedica todo o seu empenho.
+방면 | s | direção, aspecto | 원산 방면으로=방면 갑니다=가다. | Vou em direção a Wonsan.
+거의 | d | quase | 거의 끝났습니다=끝나다. | Está quase terminado.
+얼굴 | s | rosto | 얼굴이=얼굴 희다. | O rosto é branco.
+환하다 | a | ser claro, radiante | 얼굴이=얼굴 환합니다=환하다. | O rosto está radiante.
+지침 | s | diretriz | 사업의=사업 지침입니다=지침. | É a diretriz do trabalho.
+가끔 | d | às vezes | 가끔 만납니다=만나다. | Encontramo-nos às vezes.
+훈련 | s | treinamento | 훈련이=훈련 힘듭니다=힘들다. | O treinamento é duro.
+력력하다 | a | ser nítido, visível | 기쁨이=기쁨 력력합니다=력력하다. | A alegria é visível. | No Sul, 역력하다.
+초석 | s | pedra angular | 발전의=발전 초석입니다=초석. | É a pedra angular do desenvolvimento.
+보통 | d | normalmente; comum | 보통 여섯 시에=시 일어납니다=일어나다. | Normalmente levanto às seis.
+투지 | s | combatividade | 투지가=투지 강합니다=강하다. | A combatividade é forte.
+웃음 | s | riso | 웃음이=웃음 넘칩니다=넘치다. | Há muitos risos.
+비약 | s | salto, grande avanço | 생산의=생산하다 비약입니다=비약. | É um salto na produção.
+아마 | d | talvez | 아마 래일 오겠습니다=오다. | Talvez venha amanhã.
+확실하다 | a | ser certo, seguro | 승리가=승리 확실합니다=확실하다. | A vitória é certa.
+용감하다 | a | ser valente | 병사들이=병사 용감합니다=용감하다. | Os soldados são valentes.
+만일 | d | se, caso | 만일 비가=비 오면=오다 쉽니다=쉬다. | Se chover, descansamos.
+학습 | s | estudo, aprendizagem | 학습을=학습 잘합니다=잘하다. | Estuda bem.
+기풍 | s | estilo, espírito de conduta | 학습 기풍이=기풍 좋습니다=좋다. | O espírito de estudo é bom.
+상황 | s | situação | 상황이=상황 어렵습니다=어렵다. | A situação é difícil.
+함선 | s | navio (de guerra) | 함선이=함선 바다로=바다 나갑니다=나가다. | O navio sai para o mar.
+혹시 | d | por acaso | 혹시 의사입니까=의사? | Por acaso é médico?
+주력하다 | v | concentrar esforços | 교육에=교육 주력합니다=주력하다. | Concentra esforços na educação.
+핵무기 | s | arma nuclear | 핵무기를=핵무기 반대합니다=반대하다. | Opõe-se às armas nucleares.
+결정적 | s | decisivo | 결정적인=결정적 순간입니다=순간. | É o momento decisivo.
+점차 | d | gradualmente | 생활이=생활 점차 개선됩니다=개선하다. | A vida melhora aos poucos.
+공군 | s | força aérea | 공군 비행기입니다=비행기. | É um avião da força aérea.
+
+# Leitura 31
+제국주의 | s | imperialismo | 제국주의를=제국주의 반대합니다=반대하다. | Opõem-se ao imperialismo.
+진출하다 | v | avançar, entrar (em área) | 세계에=세계 진출합니다=진출하다. | Avança para o mundo.
+갑자기 | d | de repente | 갑자기 비가=비 옵니다=오다. | De repente chove.
+하루빨리 | d | o quanto antes | 하루빨리 오십시오=오다. | Venha o quanto antes.
+고상하다 | a | ser nobre, elevado | 고상한=고상하다 정신입니다=정신. | É um espírito nobre.
+유능하다 | a | ser competente | 유능한=유능하다 기술자입니다=기술자. | É um técnico competente.
+드디여 | d | finalmente | 드디여 왔습니다=오다. | Finalmente chegou. | No Sul escreve-se 드디어.
+일대 | s | grande (evento); toda a área | 일대 변혁입니다=변혁. | É uma grande transformação.
+무진하다 | a | ser inesgotável (força, recurso) | 힘이=힘 무진합니다=무진하다. | A força é inesgotável.
+부모 | s | pais (pai e mãe) | 부모와=부모 함께 삽니다=살다. | Moro com meus pais.
+안녕 | s | bem-estar, saúde; paz | 부모의=부모 안녕을=안녕 바랍니다=바라다. | Desejo o bem-estar dos pais. | No Norte não se usa 안녕 como "oi" ou "tchau" informal com a frequência do Sul.
+그러므로 | d | por conseguinte | 그러므로 공부가=공부 필요합니다=필요하다. | Por isso é preciso estudar.
+국면 | s | fase, situação | 새 국면입니다=국면. | É uma nova fase.
+원대하다 | a | ser de longo alcance | 목표가=목표 원대합니다=원대하다. | A meta é de longo alcance.
+도안 | s | desenho, projeto gráfico | 도안이=도안 새롭습니다=새롭다. | O desenho é novo.
+그러면 | d | então, nesse caso | 그러면 갑시다=가다. | Então, vamos.
+위험하다 | a | ser perigoso | 길이=길 위험합니다=위험하다. | O caminho é perigoso.
+실지 | s | prática, real | 실지로=실지 해봅시다=하다. | Vamos tentar na prática.
+압도적 | s | esmagador | 힘이=힘 압도적입니다=압도적. | A força é esmagadora.
+동안 | s | durante, período | 려행하는=려행 동안 쉽니다=쉬다. | Durante a viagem, descanso.
+벗 | s | amigo, companheiro | 벗을=벗 부릅니다=부르다. | Chamo o amigo.
+특성 | s | característica | 지역의=지역 특성입니다=특성. | É a característica da região.
+원동력 | s | força motriz | 발전의=발전 원동력입니다=원동력. | É a força motriz do desenvolvimento.
+사이 | s | entre; relação | 집과=집 학교 사이에=사이 상점이=상점 있습니다=있다. | Entre a casa e a escola há uma loja.
+기억하다 | v | lembrar | 이름을=이름 기억합니다=기억하다. | Lembro o nome.
+단체 | s | organização, entidade | 단체로=단체 려행합니다=려행. | Viajamos em grupo.
+종목 | s | modalidade, número (de programa) | 운동 종목이=종목 많습니다=많다. | Há muitas modalidades de esporte.
+곁 | s | perto, ao lado (afetivo) | 어머니 곁에서=곁 잡니다=자다. | Dorme ao lado da mãe.
+형태 | s | forma | 형태가=형태 다릅니다=다르다. | A forma é diferente.
+기세 | s | ímpeto | 기세가=기세 높습니다=높다. | O ímpeto é grande.
+주변 | s | arredores | 주변에=주변 공원이=공원 있습니다=있다. | Há um parque nos arredores.
+한생 | s | a vida inteira | 한생을=한생 바쳤습니다=바치다. | Dedicou a vida inteira. | No Sul, 한평생 ou 일생.
+위치 | s | posição, localização | 위치가=위치 좋습니다=좋다. | A localização é boa.
+핵심 | s | núcleo, essência | 문제의=문제 핵심입니다=핵심. | É o núcleo do problema.
+주일 | s | semana | 한 주일 쉽니다=쉬다. | Descanso uma semana.
+용납하다 | v | tolerar, admitir | 그것을=그것 용납하지=용납하다 않습니다=않다. | Não tolera isso.
+
+# Leitura 32
+제자 | s | aluno, discípulo | 선생님의=선생님 제자입니다=제자. | Sou aluno do professor.
+조직 | s | organização | 조직 생활을=생활 합니다=하다. | Participa da vida da organização.
+낮 | s | dia (com luz), meio-dia | 낮에는=낮 덥습니다=덥다. | De dia faz calor.
+부정하다 | v | negar | 사실을=사실 부정합니다=부정하다. | Nega o fato.
+목격하다 | v | presenciar | 기적을=기적 목격했습니다=목격하다. | Presenciou um milagre.
+그러나 | d | porém, mas | 비싸다. 그러나 좋다. | É caro. Porém, é bom.
+개막하다 | v | inaugurar, abrir (evento) | 전람회가=전람회 개막하였습니다=개막하다. | A exposição foi aberta.
+드높다 | a | ser muito alto | 하늘이=하늘 드높습니다=드높다. | O céu está altíssimo.
+주되다 | v | ser o principal | 주되는=주되다 문제입니다=문제. | É o problema principal.
+활력 | s | vitalidade | 활력이=활력 넘칩니다=넘치다. | Transborda vitalidade.
+조인하다 | v | assinar (acordo) | 조약에=조약 조인했습니다=조인하다. | Assinaram o tratado.
+약속 | s | promessa, compromisso | 약속을=약속 지킵니다=지키다. | Cumpro a promessa.
+어김없다 | a | ser infalível | 약속이=약속 어김없습니다=어김없다. | A promessa é cumprida sem falta.
+품속 | s | regaço, colo | 아이가=아이 어머니 품속에서=품속 잡니다=자다. | A criança dorme no colo da mãe.
+우려 | s | preocupação, receio | 우려를=우려 표시합니다=표시하다. | Expressa preocupação.
+합의하다 | v | chegar a um acordo | 두 나라가=나라 합의했습니다=합의하다. | Os dois países chegaram a um acordo.
+장엄하다 | a | ser majestoso | 산이=산 장엄합니다=장엄하다. | A montanha é majestosa.
+외부 | s | exterior, fora | 외부의=외부 위협이=위협 있습니다=있다. | Há ameaça externa.
+배격하다 | v | rejeitar | 침략 전쟁을=전쟁 배격합니다=배격하다. | Rejeitam a guerra de agressão.
+사건 | s | caso, acontecimento | 큰=크다 사건이=사건 일어났습니다=일어나다. | Houve um grande acontecimento.
+보도하다 | v | noticiar | 신문이=신문 사건을=사건 보도합니다=보도하다. | O jornal noticia o caso.
+기둥 | s | pilar | 집의=집 기둥입니다=기둥. | É o pilar da casa.
+세심하다 | a | ser atencioso, minucioso | 간호원이=간호원 세심합니다=세심하다. | A enfermeira é atenciosa.
+부탁하다 | v | pedir um favor | 동무에게=동무 부탁합니다=부탁하다. | Peço um favor ao camarada.
+제재 | s | sanção | 제재를=제재 반대합니다=반대하다. | Opõem-se às sanções.
+초소 | s | posto (de guarda, de trabalho) | 병사가=병사 초소에=초소 섭니다=서다. | O soldado monta guarda no posto.
+과거 | s | passado | 과거를=과거 잊지=잊다 않습니다=않다. | Não esqueço o passado.
+난관 | s | dificuldade, obstáculo | 난관이=난관 많습니다=많다. | Há muitos obstáculos.
+광장 | s | praça | 광장에=광장 사람이=사람 많습니다=많다. | Há muita gente na praça.
+열병식 | s | parada militar | 광장에서=광장 열병식을=열병식 합니다=하다. | Há uma parada militar na praça.
+소중하다 | a | ser valioso, querido | 가족은=가족 소중합니다=소중하다. | A família é preciosa.
+자원 | s | recurso | 자원이=자원 풍부합니다=풍부하다. | Os recursos são abundantes.
+기대하다 | v | esperar, contar com | 좋은=좋다 소식을=소식 기대합니다=기대하다. | Espero boas notícias.
+위성 | s | satélite | 위성이=위성 하늘에=하늘 있습니다=있다. | O satélite está no céu.
+발사하다 | v | lançar, disparar | 위성을=위성 발사합니다=발사하다. | Lançam um satélite.
+로케트 | s | foguete | 로케트를=로케트 발사합니다=발사하다. | Lançam um foguete. | No Sul, 로켓.
+
+# Leitura 33
+일본새 | s | modo de trabalhar | 일본새가=일본새 좋습니다=좋다. | Trabalha bem. | Só no Norte. Não tem relação com 일본 (Japão): é 일 + 본새.
+방침 | s | orientação, diretriz | 당의=당 방침입니다=방침. | É a orientação do Partido.
+습득하다 | v | adquirir (conhecimento) | 기술을=기술 습득합니다=습득하다. | Adquire a técnica.
+우주 | s | espaço, universo | 우주를=우주 연구합니다=연구하다. | Pesquisam o espaço.
+특유 | s | peculiar, próprio de | 이 고장 특유의=특유 맛입니다=맛. | É o sabor próprio desta região.
+부대 | s | unidade militar | 부대로=부대 갑니다=가다. | Vou para a unidade militar.
+금하다 | v | proibir; conter (emoção) | 기쁨을=기쁨 금할수=금하다 없습니다=없다. | Não consigo conter a alegria.
+에네르기 | s | energia | 에네르기가=에네르기 필요합니다=필요하다. | É preciso energia. | No Sul, 에너지.
+전망 | s | perspectiva; vista | 전망이=전망 밝습니다=밝다. | A perspectiva é boa.
+세련되다 | a | ser refinado | 도안이=도안 세련되였습니다=세련되다. | O desenho é refinado.
+남다르다 | a | ser diferente dos outros | 열정이=열정 남다릅니다=남다르다. | O entusiasmo é fora do comum.
+큰물 | s | enchente | 큰물이=큰물 났습니다=나다. | Houve enchente. | No Sul, 홍수.
+피해 | s | dano, prejuízo | 큰물 피해가=피해 큽니다=크다. | Os danos da enchente são grandes.
+곧다 | a | ser reto | 길이=길 곧습니다=곧다. | O caminho é reto.
+선 | s | linha | 선이=선 곧습니다=곧다. | A linha é reta.
+초월하다 | v | transcender | 시대를=시대 초월합니다=초월하다. | Transcende a época.
+진심 | s | sinceridade | 진심으로=진심 감사합니다=감사하다. | Agradeço sinceramente.
+고유하다 | a | ser próprio, característico | 고유한=고유하다 전통입니다=전통. | É uma tradição própria.
+명절 | s | festa, feriado | 명절을=명절 기다립니다=기다리다. | Espero a festa.
+복구하다 | v | reconstruir, restaurar | 도로를=도로 복구합니다=복구하다. | Reconstroem a estrada.
+초대하다 | v | convidar | 친구를=친구 초대합니다=초대하다. | Convido um amigo.
+실력 | s | capacidade, nível real | 실력이=실력 좋습니다=좋다. | Tem boa capacidade.
+제도 | s | sistema, regime | 사회 제도가=제도 다릅니다=다르다. | O sistema social é diferente.
+방역 | s | prevenção de epidemias | 방역을=방역 강화합니다=강화하다. | Reforçam a prevenção de epidemias.
+간곡하다 | a | ser insistente e cordial | 간곡하게=간곡하다 부탁합니다=부탁하다. | Pede com insistência e cordialidade.
+진지하다 | a | ser sério, aplicado | 토론이=토론 진지합니다=진지하다. | O debate é sério.
+조선소 | s | estaleiro | 조선소에서=조선소 함선을=함선 만듭니다=만들다. | No estaleiro fazem navios. | Aqui 조선 é "construção naval", não "Coreia".
+의료 | s | assistência médica | 의료 기구를=기구 만듭니다=만들다. | Fabricam aparelhos médicos.
+규모 | s | escala, dimensão | 규모가=규모 큽니다=크다. | A escala é grande.
+칭송하다 | v | louvar | 인민이=인민 영웅을=영웅 칭송합니다=칭송하다. | O povo louva o herói.
+본보기 | s | exemplo, modelo | 동생의=동생 본보기입니다=본보기. | É um exemplo para o irmão menor.
+의학 | s | medicina | 의학을=의학 공부합니다=공부하다. | Estudo medicina.
+도약 | s | salto | 경제의=경제 도약입니다=도약. | É o salto da economia.
+토끼 | s | coelho | 토끼가=토끼 뜁니다=뛰다. | O coelho pula.
+극복하다 | v | superar | 난관을=난관 극복합니다=극복하다. | Supera os obstáculos.
+로동 | s | trabalho | 로동은=로동 영예입니다=영예. | O trabalho é uma honra. | No Sul, 노동.
+
+# Leitura 34
+하여금 | d | (a alguém) fazer, deixar que | 학생으로=학생 하여금 쓰게=쓰다 합니다=하다. | Faz o aluno escrever.
+로력 | s | mão de obra, trabalho | 로력이=로력 부족합니다=부족하다. | Falta mão de obra. | No Sul, 노력.
+철두철미 | d | do começo ao fim, rigorosamente | 원칙을=원칙 철두철미 지킵니다=지키다. | Segue os princípios rigorosamente.
+값비싸다 | a | ser caro, custoso | 값비싼=값비싸다 옷입니다=옷. | É uma roupa cara.
+일부 | s | uma parte | 일부 학생은=학생 쉽니다=쉬다. | Uma parte dos alunos descansa.
+작업 | s | trabalho, operação | 작업을=작업 시작합니다=시작하다. | Começam o trabalho.
+신심 | s | confiança, fé no êxito | 신심이=신심 넘칩니다=넘치다. | Transborda confiança. | No Norte é "confiança"; no Sul, sobretudo fé religiosa.
+장구하다 | a | ser muito longo (tempo) | 력사가=력사 장구합니다=장구하다. | A história é muito longa.
+무분별하다 | a | ser imprudente | 행동이=행동 무분별합니다=무분별하다. | A conduta é imprudente.
+작업반 | s | equipe de trabalho, brigada | 우리 작업반이=작업반 이겼습니다=이기다. | Nossa equipe venceu.
+더없이 | d | como nunca, extremamente | 더없이 행복합니다=행복하다. | Estou extremamente feliz.
+얼마전 | s | há pouco tempo | 얼마전에=얼마전 만났습니다=만나다. | Encontrei há pouco tempo.
+우렁차다 | a | ser sonoro, retumbante | 노래가=노래 우렁찹니다=우렁차다. | A canção retumba.
+인민반 | s | grupo de vizinhos (unidade de moradores) | 인민반 회의가=회의 있습니다=있다. | Há reunião do grupo de vizinhos. | Só no Norte.
+걸출하다 | a | ser eminente | 걸출한=걸출하다 영웅입니다=영웅. | É um herói eminente.
+실효 | s | eficácia | 실효가=실효 있습니다=있다. | Tem eficácia.
+잠시 | d | por um momento | 잠시 기다리십시오=기다리다. | Espere um momento.
+천리마 | s | Chollima (cavalo lendário, símbolo de rapidez) | 천리마 동상을=동상 봅니다=보다. | Vejo a estátua de Chollima.
+순결하다 | a | ser puro | 마음이=마음 순결합니다=순결하다. | O coração é puro.
+각각 | d | cada um | 각각 다릅니다=다르다. | Cada um é diferente.
+명심하다 | v | ter bem em mente | 말씀을=말씀 명심하십시오=명심하다. | Guarde bem essas palavras.
+학원 | s | escola (especial), academia | 혁명 학원의=학원 학생입니다=학생. | É aluno da escola revolucionária.
+화환 | s | coroa de flores | 화환을=화환 드립니다=드리다. | Oferece uma coroa de flores.
+후손 | s | descendente | 후손들이=후손 기억합니다=기억하다. | Os descendentes recordam.
+숨결 | s | respiração, alento | 아이의=아이 숨결이=숨결 들립니다=들리다. | Ouve-se a respiração da criança.
+절실하다 | a | ser premente | 문제가=문제 절실합니다=절실하다. | O problema é premente.
+기준 | s | critério, padrão | 기준이=기준 높습니다=높다. | O padrão é alto.
+감당하다 | v | dar conta de | 일을=일 감당합니다=감당하다. | Dá conta do trabalho.
+장 | n | folha; capítulo | 사진 한 장이=장 있습니다=있다. | Há uma foto.
+소유하다 | v | possuir | 땅을=땅 소유합니다=소유하다. | Possui terras.
+발 | s | pé | 발이=발 아픕니다=아프다. | O pé dói.
+장려하다 | v | incentivar | 운동을=운동 장려합니다=장려하다. | Incentiva o exercício.
+경고하다 | v | advertir | 위험을=위험 경고합니다=경고하다. | Adverte do perigo.
+두리 | s | em volta, ao redor | 집 두리에=두리 꽃이=꽃 핍니다=피다. | Há flores em volta da casa. | No Sul, 둘레 ou 주위.
+무비 | s | incomparável | 무비의=무비 힘입니다=힘. | É uma força incomparável.
+문득 | d | de repente (pensamento) | 문득 생각했습니다=생각하다. | Pensei de repente.
+
+# Leitura 35
+그토록 | d | tanto assim | 그토록 기다렸습니다=기다리다. | Esperei tanto.
+전경 | s | vista geral | 평양의=평양 전경이=전경 보입니다=보이다. | Vê-se a vista geral de Pyongyang.
+불굴 | s | indomável | 불굴의=불굴 정신입니다=정신. | É um espírito indomável.
+다정하다 | a | ser afetuoso | 언니는=언니 다정합니다=다정하다. | Minha irmã é afetuosa.
+쌓다 | v | empilhar, acumular | 경험을=경험 쌓습니다=쌓다. | Acumula experiência.
+거룩하다 | a | ser sagrado, grandioso | 거룩한=거룩하다 업적입니다=업적. | É uma obra grandiosa.
+명성 | s | fama | 명성이=명성 높습니다=높다. | A fama é grande.
+해상 | s | marítimo, no mar | 해상 훈련을=훈련 합니다=하다. | Fazem treinamento no mar.
+최강 | s | o mais forte | 세계 최강입니다=최강. | É o mais forte do mundo.
+본격적 | s | para valer, em plena escala | 공사가=공사 본격적으로=본격적 시작됩니다=시작되다. | A obra começa para valer.
+축포 | s | fogos de artifício, salva | 축포가=축포 오릅니다=오르다. | Sobem os fogos de artifício.
+철 | s | ferro; estação (do ano) | 철이=철 강합니다=강하다. | O ferro é forte.
+대사관 | s | embaixada | 대사관에=대사관 갑니다=가다. | Vou à embaixada.
+올라가다 | v | subir (indo para cima) | 산에=산 올라갑니다=올라가다. | Subo a montanha.
+단상 | s | tribuna | 단상에=단상 올라갑니다=올라가다. | Sobe à tribuna.
+결정하다 | v | decidir | 려행을=려행 결정했습니다=결정하다. | Decidi viajar.
+대처하다 | v | lidar com, enfrentar | 상황에=상황 대처합니다=대처하다. | Lida com a situação.
+언명하다 | v | declarar (oficialmente) | 대변인이=대변인 언명했습니다=언명하다. | O porta-voz declarou.
+주제 | s | tema | 글의=글 주제입니다=주제. | É o tema do texto.
+기원하다 | v | desejar, rogar | 건강을=건강 기원합니다=기원하다. | Desejo saúde.
+관점 | s | ponto de vista | 관점이=관점 다릅니다=다르다. | Os pontos de vista são diferentes.
+건설장 | s | canteiro de obras | 건설장이=건설장 큽니다=크다. | O canteiro de obras é grande.
+회원 | s | sócio, membro | 나는=나 회원입니다=회원. | Sou membro.
+합리적 | s | racional | 방법이=방법 합리적입니다=합리적. | O método é racional.
+급속하다 | a | ser rápido (processo) | 발전이=발전 급속합니다=급속하다. | O desenvolvimento é rápido.
+이야기하다 | v | conversar, contar | 친구와=친구 이야기합니다=이야기하다. | Converso com um amigo.
+원료 | s | matéria-prima | 원료가=원료 부족합니다=부족하다. | Falta matéria-prima.
+공격 | s | ataque | 공격이=공격 시작되였습니다=시작되다. | O ataque começou.
+의무 | s | dever, obrigação | 공민의=공민 의무입니다=의무. | É um dever do cidadão.
+현상 | s | fenômeno | 새로운=새롭다 현상입니다=현상. | É um fenômeno novo.
+항구 | s | porto | 항구에=항구 함선이=함선 있습니다=있다. | Há um navio no porto.
+끝내다 | v | terminar, concluir | 숙제를=숙제 끝냈습니다=끝내다. | Terminei o dever.
+적대 | s | hostilidade | 적대 관계를=관계 끝냅니다=끝내다. | Põem fim à relação hostil.
+세력 | s | força, grupo de poder | 적대 세력을=세력 말합니다=말하다. | Refere-se às forças hostis.
+농업 | s | agricultura | 농업이=농업 발전합니다=발전. | A agricultura se desenvolve.
+친근하다 | a | ser próximo, familiar | 친근한=친근하다 벗입니다=벗. | É um amigo próximo.
+
+# Leitura 36
+독보적 | s | sem igual | 기술이=기술 독보적입니다=독보적. | A técnica é sem igual.
+오히려 | d | pelo contrário, antes | 오히려 좋습니다=좋다. | Pelo contrário, é bom.
+위용 | s | aspecto imponente | 공장의=공장 위용을=위용 봅니다=보다. | Vejo a imponência da fábrica.
+무상 | s | gratuito | 치료는=치료 무상입니다=무상. | O tratamento é gratuito.
+미소 | s | sorriso | 미소가=미소 아름답습니다=아름답다. | O sorriso é bonito.
+자그마하다 | a | ser pequenino | 자그마한=자그마하다 집입니다=집. | É uma casa pequenina.
+무모하다 | a | ser temerário | 무모한=무모하다 행동입니다=행동. | É uma ação temerária.
+꽃송이 | s | flor (cada uma) | 꽃송이가=꽃송이 큽니다=크다. | As flores são grandes.
+분위기 | s | clima, ambiente | 분위기가=분위기 좋습니다=좋다. | O clima é bom.
+수요 | s | demanda | 수요가=수요 높습니다=높다. | A demanda é alta.
+그곳 | p | aquele lugar | 그곳은=그곳 멉니다=멀다. | Aquele lugar é longe.
+실태 | s | situação concreta | 생산=생산하다 실태를=실태 료해합니다=료해하다. | Informa-se da situação da produção.
+대가 | s | preço, contrapartida | 대가가=대가 큽니다=크다. | O preço é alto.
+축전 | s | festival; telegrama de felicitações | 봄에=봄 축전이=축전 있습니다=있다. | Na primavera há um festival.
+항로 | s | rota (marítima, aérea) | 새 항로를=항로 개척합니다=개척하다. | Abre uma nova rota.
+인민대중 | s | massas populares | 인민대중이=인민대중 주인입니다=주인. | As massas populares são donas.
+절박하다 | a | ser urgente | 문제가=문제 절박합니다=절박하다. | O problema é urgente.
+재능 | s | talento | 재능이=재능 있습니다=있다. | Tem talento.
+서울 | s | Seul | 서울은=서울 멉니다=멀다. | Seul é longe.
+슬기롭다 | a | ser engenhoso, sábio | 슬기로운=슬기롭다 인민입니다=인민. | É um povo engenhoso.
+끊다 | v | cortar, romper | 전화를=전화 끊습니다=끊다. | Desligo o telefone.
+지도 | s | orientação, direção; mapa | 선생의=선생 지도를=지도 받습니다=받다. | Recebo a orientação do professor.
+모범 | s | modelo, exemplo | 모범 학생입니다=학생. | É um aluno exemplar.
+실로 | d | realmente | 실로 큰=크다 힘입니다=힘. | É realmente uma grande força.
+성대하다 | a | ser grandioso (festa, cerimônia) | 연회가=연회 성대합니다=성대하다. | O banquete é grandioso.
+유일하다 | a | ser único | 유일한=유일하다 방법입니다=방법. | É o único método.
+필승 | s | vitória certa | 필승의=필승 신념이=신념 있습니다=있다. | Tem a convicção da vitória.
+민족 | s | nação, povo (étnico) | 우리 민족의=민족 노래입니다=노래. | É uma canção do nosso povo.
+우월하다 | a | ser superior | 기술이=기술 우월합니다=우월하다. | A técnica é superior.
+귀엽다 | a | ser fofo, gracioso | 아이가=아이 귀엽습니다=귀엽다. | A criança é uma graça.
+마음껏 | d | à vontade | 마음껏 놉니다=놀다. | Brincam à vontade.
+량 | s | quantidade | 량이=량 많습니다=많다. | A quantidade é grande. | No Sul, 양.
+당시 | s | naquela época | 당시 나는=나 학생이였습니다=학생. | Naquela época eu era estudante.
+교류 | s | intercâmbio | 문화 교류가=교류 많습니다=많다. | Há muito intercâmbio cultural.
+강인하다 | a | ser resistente, tenaz | 정신이=정신 강인합니다=강인하다. | O espírito é tenaz.
+간고하다 | a | ser árduo | 투쟁이=투쟁 간고합니다=간고하다. | A luta é árdua.
+
+# Leitura 37
+장래 | s | futuro (de uma pessoa) | 장래의=장래 꿈이=꿈 무엇입니까=무엇? | Qual é o seu sonho para o futuro?
+인생 | s | vida (humana) | 인생은=인생 깁니다=길다. | A vida é longa.
+마을 | s | aldeia, vila | 마을에=마을 강이=강 있습니다=있다. | Na aldeia há um rio.
+부러워하다 | v | invejar, admirar | 남을=남 부러워하지=부러워하다 않습니다=않다. | Não invejo os outros.
+목소리 | s | voz | 목소리가=목소리 좋습니다=좋다. | A voz é bonita.
+기록하다 | v | registrar, anotar | 학습장에=학습장 기록합니다=기록하다. | Anoto no caderno.
+덕 | s | virtude | 덕이=덕 높습니다=높다. | A virtude é grande.
+국방 | s | defesa nacional | 국방이=국방 중요합니다=중요하다. | A defesa nacional é importante.
+전시하다 | v | expor | 제품을=제품 전시합니다=전시하다. | Expõem os produtos.
+산길 | s | trilha de montanha | 산길을=산길 걷습니다=걷다. | Caminho pela trilha.
+험하다 | a | ser acidentado, perigoso | 산길이=산길 험합니다=험하다. | A trilha é perigosa.
+박차 | s | espora (박차를 가하다: acelerar) | 건설에=건설 박차를=박차 가합니다=가하다. | Aceleram a construção.
+불순하다 | a | ser impuro, mal-intencionado | 의도가=의도 불순합니다=불순하다. | A intenção é má.
+전혀 | d | de modo algum (com negação) | 전혀 모릅니다=모르다. | Não sei nada.
+박수 | s | aplauso | 박수를=박수 칩니다=치다. | Bato palmas.
+앞장 | s | dianteira | 앞장에=앞장 섭니다=서다. | Toma a dianteira.
+누리 | s | mundo (poético) | 온 누리에=누리 빛납니다=빛나다. | Brilha pelo mundo inteiro.
+편의 | s | comodidade | 편의를=편의 보장합니다=보장하다. | Garante a comodidade.
+외국 | s | país estrangeiro | 외국에서=외국 왔습니다=오다. | Vim do exterior.
+페지 | n | página | 책의=책 첫 페지입니다=페지. | É a primeira página do livro. | No Sul, 페이지.
+질서 | s | ordem | 질서를=질서 지킵니다=지키다. | Respeito a ordem.
+인간 | s | ser humano | 인간의=인간 힘입니다=힘. | É a força do ser humano.
+달리 | d | de outro modo | 달리 생각합니다=생각하다. | Penso de outro modo.
+고려하다 | v | levar em conta | 조건을=조건 고려합니다=고려하다. | Leva em conta as condições.
+실적 | s | desempenho, resultados | 생산=생산하다 실적이=실적 높습니다=높다. | O desempenho da produção é alto.
+위치하다 | v | situar-se | 호텔은=호텔 바다가에=바다가 위치합니다=위치하다. | O hotel fica à beira-mar.
+측면 | s | aspecto, lado | 좋은=좋다 측면도=측면 있습니다=있다. | Também há um lado bom.
+불가피하다 | a | ser inevitável | 변화는=변화 불가피합니다=불가피하다. | A mudança é inevitável.
+제거하다 | v | eliminar | 위협을=위협 제거합니다=제거하다. | Elimina a ameaça.
+단순하다 | a | ser simples | 문제가=문제 단순합니다=단순하다. | O problema é simples.
+자료 | s | dados, material de consulta | 자료를=자료 찾습니다=찾다. | Procuro os dados.
+유리하다 | a | ser vantajoso | 조건이=조건 유리합니다=유리하다. | As condições são vantajosas.
+유엔 | s | ONU | 유엔 회의입니다=회의. | É uma reunião da ONU.
+사연 | s | história por trás de algo | 깊은=깊다 사연이=사연 있습니다=있다. | Há uma longa história por trás.
+대결 | s | confronto | 두 나라의=나라 대결입니다=대결. | É o confronto entre dois países.
+조화 | s | harmonia | 색의=색 조화가=조화 좋습니다=좋다. | A harmonia das cores é boa.
+
+# Leitura 38
+슬프다 | a | ser triste, estar triste | 노래가=노래 슬픕니다=슬프다. | A canção é triste.
+죽음 | s | morte | 죽음은=죽음 슬픕니다=슬프다. | A morte é triste.
+두려워하다 | v | temer | 죽음을=죽음 두려워하지=두려워하다 않습니다=않다. | Não teme a morte.
+정보 | s | informação | 정보가=정보 많습니다=많다. | Há muita informação.
+고난 | s | sofrimento, dificuldade | 고난을=고난 이겼습니다=이기다. | Venceu as dificuldades.
+얼마든지 | d | quanto quiser | 얼마든지 잡수십시오=잡수다. | Coma quanto quiser.
+훨씬 | d | muito mais | 훨씬 좋습니다=좋다. | É muito melhor.
+균형 | s | equilíbrio | 균형이=균형 중요합니다=중요하다. | O equilíbrio é importante.
+영웅적 | s | heroico | 영웅적인=영웅적 투쟁입니다=투쟁. | É uma luta heroica.
+실정 | s | situação real | 실정을=실정 잘 압니다=알다. | Conhece bem a situação real.
+건전하다 | a | ser sadio | 생활이=생활 건전합니다=건전하다. | A vida é sadia.
+눈앞 | s | diante dos olhos | 바다가 눈앞에=눈앞 있습니다=있다. | O mar está diante dos olhos.
+행군 | s | marcha | 병사들이=병사 행군합니다=행군. | Os soldados marcham.
+행정 | s | administração | 행정 기관입니다=기관. | É um órgão administrativo.
+무수하다 | a | ser incontável | 별이=별 무수합니다=무수하다. | As estrelas são incontáveis.
+권위 | s | autoridade, prestígio | 권위가=권위 높습니다=높다. | A autoridade é grande.
+지휘하다 | v | comandar, reger | 공연을=공연 지휘합니다=지휘하다. | Rege o espetáculo.
+용맹 | s | bravura | 용맹을=용맹 떨칩니다=떨치다. | Mostra ao mundo a sua bravura.
+각별하다 | a | ser especial, particular | 사랑이=사랑하다 각별합니다=각별하다. | O amor é especial.
+자립 | s | autossuficiência | 자립 경제를=경제 건설합니다=건설하다. | Constroem uma economia autossuficiente.
+일찌기 | d | cedo; outrora | 일찌기 일어났습니다=일어나다. | Levantei cedo. | No Sul escreve-se 일찍이.
+한계 | s | limite | 힘의=힘 한계입니다=한계. | É o limite das forças.
+평화롭다 | a | ser pacífico | 마을이=마을 평화롭습니다=평화롭다. | A aldeia é tranquila.
+방식 | s | modo, sistema | 생활 방식이=방식 다릅니다=다르다. | O modo de vida é diferente.
+독특하다 | a | ser peculiar | 맛이=맛 독특합니다=독특하다. | O sabor é peculiar.
+자유 | s | liberdade | 자유를=자유 사랑합니다=사랑하다. | Ama a liberdade.
+수반 | s | chefe (de Estado, governo) | 국가 수반이=수반 왔습니다=오다. | Veio o chefe de Estado.
+진두 | s | linha de frente | 진두에서=진두 지휘합니다=지휘하다. | Comanda na linha de frente.
+극히 | d | extremamente | 극히 중요합니다=중요하다. | É extremamente importante.
+손수 | d | com as próprias mãos | 손수 밥을=밥 만듭니다=만들다. | Faz a comida com as próprias mãos.
+꼭 | d | sem falta; exatamente | 꼭 오십시오=오다. | Venha sem falta.
+기슭 | s | sopé, margem | 산 기슭에=기슭 마을이=마을 있습니다=있다. | No sopé da montanha há uma aldeia.
+눈길 | s | olhar; caminho com neve | 눈길이=눈길 따뜻합니다=따뜻하다. | O olhar é caloroso.
+장식하다 | v | enfeitar | 방을=방 꽃으로=꽃 장식합니다=장식하다. | Enfeito o quarto com flores.
+차례 | s | vez, ordem | 내 차례입니다=차례. | É a minha vez.
+특색 | s | característica própria | 음식에=음식 특색이=특색 있습니다=있다. | A comida tem algo próprio.
+
+# Leitura 39
+가치 | s | valor | 가치가=가치 있습니다=있다. | Tem valor.
+광범하다 | a | ser amplo | 광범한=광범하다 대중이=대중 참가합니다=참가하다. | Participam amplas massas.
+무적 | s | invencível | 무적의=무적 군대입니다=군대. | É um exército invencível.
+강국 | s | país poderoso, potência | 강국을=강국 건설합니다=건설하다. | Constroem uma potência.
+정식 | s | formal, oficial | 정식 회원입니다=회원. | É membro oficial.
+짧다 | a | ser curto | 겨울에는=겨울 하루가=하루 짧습니다=짧다. | No inverno o dia é curto.
+소박하다 | a | ser simples, modesto | 옷이=옷 소박합니다=소박하다. | A roupa é simples.
+경공업 | s | indústria leve | 경공업 공장입니다=공장. | É uma fábrica da indústria leve.
+무역 | s | comércio exterior | 무역이=무역 발전합니다=발전. | O comércio exterior cresce.
+빛 | s | luz | 빛이=빛 밝습니다=밝다. | A luz é clara.
+질문 | s | pergunta | 질문이=질문 있습니다=있다. | Tenho uma pergunta.
+따로 | d | à parte, separadamente | 따로 삽니다=살다. | Moram separados.
+아무 | p | qualquer, nenhum | 아무 문제도=문제 없습니다=없다. | Não há nenhum problema.
+면 | s | lado, face; comuna | 좋은=좋다 면을=면 봅니다=보다. | Vejo o lado bom.
+부강하다 | a | ser rico e forte | 부강한=부강하다 나라를=나라 건설합니다=건설하다. | Constroem um país rico e forte.
+어깨 | s | ombro | 어깨가=어깨 아픕니다=아프다. | O ombro dói.
+근본 | s | base, raiz, fundamento | 근본 문제입니다=문제. | É o problema de fundo.
+그립다 | a | dar saudade | 고향이=고향 그립습니다=그립다. | Tenho saudade da terra natal.
+강령 | s | programa (político) | 당의=당 강령입니다=강령. | É o programa do Partido.
+추종하다 | v | seguir cegamente | 남을=남 추종하지=추종하다 않습니다=않다. | Não segue os outros cegamente.
+실제 | s | realidade, prática | 실제로=실제 봤습니다=보다. | Vi de verdade.
+악의 | s | má intenção | 악의가=악의 없습니다=없다. | Não há má intenção.
+석탄 | s | carvão | 석탄이=석탄 많습니다=많다. | Há muito carvão.
+감명 | s | impressão profunda | 감명이=감명 깊습니다=깊다. | A impressão é profunda.
+효과 | s | efeito | 약의=약 효과가=효과 있습니다=있다. | O remédio faz efeito.
+협의하다 | v | consultar, negociar | 문제를=문제 협의합니다=협의하다. | Negociam a questão.
+박사 | s | doutor (título) | 언니는=언니 박사입니다=박사. | Minha irmã é doutora.
+발걸음 | s | passo | 발걸음이=발걸음 빠릅니다=빠르다. | O passo é rápido.
+향기 | s | perfume, aroma | 꽃의=꽃 향기가=향기 좋습니다=좋다. | O perfume da flor é bom.
+폭탄 | s | bomba | 폭탄은=폭탄 위험합니다=위험하다. | A bomba é perigosa.
+터지다 | v | estourar, irromper | 폭탄이=폭탄 터졌습니다=터지다. | A bomba explodiu.
+미싸일 | s | míssil | 미싸일을=미싸일 발사했습니다=발사하다. | Lançaram um míssil. | No Sul, 미사일.
+효률 | s | eficiência | 효률이=효률 높습니다=높다. | A eficiência é alta. | No Sul, 효율.
+윁남 | s | Vietnã | 윁남에서=윁남 왔습니다=오다. | Vim do Vietnã. | No Sul, 베트남.
+공산당 | s | partido comunista | 중국의=중국 공산당입니다=공산당. | É o partido comunista da China.
+군사 | s | assuntos militares | 군사 문제를=문제 말합니다=말하다. | Fala de assuntos militares.
+
+# Leitura 40
+외교 | s | diplomacia | 외교 일군입니다=일군. | É funcionário da diplomacia.
+련방 | s | federação | 로씨야 련방의=련방 대사입니다=대사. | É o embaixador da Federação Russa. | No Sul, 연방.
+녀맹 | s | União das Mulheres | 어머니는=어머니 녀맹 일군입니다=일군. | Minha mãe é funcionária da União das Mulheres. | No Sul, 여맹.
+교향악단 | s | orquestra sinfônica | 교향악단이=교향악단 공연합니다=공연하다. | A orquestra se apresenta.
+의사당 | s | parlamento (edifício) | 의사당에서=의사당 회의를=회의 합니다=하다. | Reúnem-se no parlamento.
+물질 | s | matéria, material | 물질 생활이=생활 개선됩니다=개선하다. | A vida material melhora.
+통신사 | s | agência de notícias | 통신사 기자입니다=기자. | Sou jornalista da agência de notícias.
+식료 | s | gêneros alimentícios | 식료 상점이=상점 있습니다=있다. | Há uma loja de alimentos.
+일과 | s | rotina diária | 나의=나 일과입니다=일과. | É a minha rotina.

@@ -10,6 +10,7 @@ import json
 import re
 import shutil
 import sys
+import coreano
 from pathlib import Path
 
 RAIZ = Path(__file__).parent
@@ -152,6 +153,22 @@ def ler():
                 musicas=musicas, aulas=aulas, alfabeto=alfabeto, classes=CLASSES)
 
 
+def frequencias(d):
+    """Quantas vezes cada palavra apareceu nos textos contados por coletar.py."""
+    arq = CONTEUDO / "_corpus" / "estado.json"
+    if not arq.exists():
+        return
+    estado, conta = json.loads(arq.read_text(encoding="utf-8")), {}
+    sabe = {p["h"] for p in d["palavras"]} | set(d["apoio"])
+    for forma, (n, _) in estado["formas"].items():
+        l = coreano.lemas(forma, sabe)
+        conta[l] = conta.get(l, 0) + n
+    for p in d["palavras"]:
+        if conta.get(p["h"]):
+            p["n"] = conta[p["h"]]
+    d["lidos"] = len(estado["vistos"])
+
+
 def canal(d):
     """Músicas do canal, analisadas por canal.py. Só contagens de palavras do curso; a letra não passa por aqui."""
     arq = CONTEUDO / "_corpus" / "canal.json"
@@ -201,6 +218,12 @@ def main():
     sys.stdout.reconfigure(encoding="utf-8")
     d = ler()
     d["canal"] = canal(d)
+    frequencias(d)
+    vistos = {}
+    for p in d["palavras"]:  # escrever a palavra a partir do português exige sentidos diferentes
+        if p["pt"].lower() in vistos:
+            erros.append(f"'{p['h']}' e '{vistos[p['pt'].lower()]}' têm a mesma tradução: {p['pt']}")
+        vistos[p["pt"].lower()] = p["h"]
     if erros:
         sys.exit(f"{len(erros)} problema(s). Corrija antes de continuar:\n" + "\n".join(erros[:60]))
     d["gravacoes"] = gravacoes()

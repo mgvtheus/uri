@@ -58,7 +58,7 @@ const carta = h => S.cartas[h], vistas = h => !!carta(h);
 const grau = c => !c ? "nova" : c.s >= 14 ? "sei" : "apr";
 const NOME = { nova: "Ainda não vi", apr: "Aprendendo", sei: "Já sei" };
 // Palavra de apoio (nome próprio) conta como conhecida; palavra fora do curso, não.
-const conhece = l => MAPA.has(l) ? vistas(l) : l !== null && l in DADOS.apoio;
+const conhece = l => l && l.includes("+") ? l.split("+").every(conhece) : MAPA.has(l) ? vistas(l) : l !== null && l in DADOS.apoio;
 const pctConhecido = tks => tks.length ? tks.filter(t => conhece(t[1])).length / tks.length : 0;
 const alfabetoPronto = () => LETRAS.every(l => S.letras[l.h]);
 
@@ -163,13 +163,20 @@ function htmlFrase(tks, { alvo, buraco, meio } = {}) {
 /* ---------- ficha da palavra ---------- */
 const PARTICULAS = { 께서는: "sujeito com muito respeito + tópico", 께서: "sujeito com muito respeito", 에서는: "em (lugar da ação) + tópico", 에서: "em (onde a ação acontece) ou de (origem)", 에게: "para (pessoa)", 에는: "em + tópico", 에: "em, a, para (lugar ou hora)", 으로: "para (direção), com, por meio de", 로: "para (direção), com, por meio de", 부터: "desde", 까지: "até", 들: "plural", 들이: "plural + sujeito", 들은: "plural + tópico", 와: "e, com", 과: "e, com", 은: "tópico", 는: "tópico", 이: "sujeito", 가: "sujeito", 을: "objeto", 를: "objeto", 의: "de (posse)", 도: "também", 만: "só" };
 function detalhe(l, forma) {
+  if (l.includes("+") && !MAPA.has(l)) {
+    const d = $("#detalhe"); // palavra composta, que no Norte se escreve sem espaço: mostra as partes
+    d.innerHTML = `<div class="linha"><div class="cresce"><div class="gigante" lang="ko" style="font-size:34px">${esc(forma)}</div><div class="leitura">${latina(forma)}</div></div>${botaoSom(forma)}<button class="fechar" aria-label="Fechar" id="fx">×</button></div><p class="suave">Palavra composta. As partes são:</p>${l.split("+").map(h => `<p><button class="tk" data-pal="${esc(h)}"><span class="han" lang="ko" style="font-size:22px">${esc(h)}</span></button> <span>${esc(MAPA.get(h)?.pt || DADOS.apoio[h] || "")}</span></p>`).join("")}`;
+    if (!d.open) d.showModal();
+    $("#fx").onclick = () => d.close();
+    return;
+  }
   const d = $("#detalhe"), p = MAPA.get(l), c = p && carta(l), cad = !!S.caderno[l] && !S.caderno[l].fora, h = p ? l : forma || l;
   const resto = p && "snp".includes(p.c) && forma && forma.startsWith(l) ? forma.slice(l.length) : "", par = PARTICULAS[resto];
   const canta = p ? CANAL.filter(m => l in m.w).length : 0;
   const usos = p ? FRASES.filter(x => x.p !== p && x.f.some(t => t[1] === l)).slice(0, 3) : [];
   d.innerHTML = `<div class="linha"><div class="cresce"><div class="gigante" lang="ko" style="font-size:40px">${esc(h)}</div><div class="leitura">${latina(h)}</div>${soa(h)}</div>${botaoSom(h)}<button class="fechar" aria-label="Fechar" id="fx">×</button></div>
     ${p ? `<p class="sentido">${esc(p.pt)}</p><p class="peq suave">${DADOS.classes[p.c]} · ${NOME[grau(c)]}${c && !c.est ? `, ${pl(c.n, "revisão", "revisões")}` : ""}</p>
-      ${forma && forma !== l ? `<p class="peq">Na frase: <b lang="ko">${esc(forma)}</b>${par ? ` = ${esc(l)} + ${resto} (${par})` : ` (forma de ${esc(l)})`}</p>` : ""}${canta > 2 ? `<p class="peq suave">Aparece em ${canta} das ${CANAL.length} músicas.</p>` : ""}
+      ${forma && forma !== l ? `<p class="peq">Na frase: <b lang="ko">${esc(forma)}</b>${par ? ` = ${esc(l)} + ${resto} (${par})` : ` (forma de ${esc(l)})`}</p>` : ""}${canta > 2 ? `<p class="peq suave">Aparece em ${canta} das ${CANAL.length} músicas.</p>` : ""}${p.n ? `<p class="peq suave">Apareceu ${pl(p.n, "vez", "vezes")} em ${DADOS.lidos} textos da KCNA e da Voice of Korea.</p>` : ""}
       ${p.d ? `<p class="dica">${esc(p.d)}</p>` : ""}
       <div class="cartao plano-fundo"><div class="linha"><div class="cresce">${htmlFrase(p.f, { alvo: l })}<p class="trad">${esc(p.ft)}</p></div>${botaoSom(textoDe(p.f), "mini")}</div></div>
       ${usos.map(x => `<p class="peq"><b lang="ko">${esc(textoDe(x.f))}</b><br><span class="suave">${esc(x.ft)}</span></p>`).join("")}
@@ -322,7 +329,8 @@ async function telaLer() {
 let filtro = "todas", busca = "";
 function telaPalavras() {
   desenha(`<h1>Palavras</h1><input type="search" id="bus" placeholder="Buscar em coreano ou português" aria-label="Buscar palavra" value="${esc(busca)}">
-    <div class="filtros" role="group" aria-label="Filtro">${[["todas", "Todas"], ["caderno", "Meu caderno"], ["apr", "Aprendendo"], ["sei", "Já sei"], ["nova", "Não vi"]].map(([k, n]) => `<button data-f="${k}" aria-pressed="${k === filtro}">${n}</button>`).join("")}</div><div id="lis"></div>`);
+    <div class="filtros" role="group" aria-label="Filtro">${[["todas", "Todas"], ["caderno", "Meu caderno"], ["apr", "Aprendendo"], ["sei", "Já sei"], ["nova", "Não vi"]].map(([k, n]) => `<button data-f="${k}" aria-pressed="${k === filtro}">${n}</button>`).join("")}</div><label class="peq suave">Ir para a unidade <select id="ir">${DADOS.unidades.map((t, i) => `<option value="${i}">${i + 1}. ${esc(t)}</option>`).join("")}</select></label><div id="lis"></div>`);
+  $("#ir").onchange = e => { busca = $("#bus").value = ""; filtro = "todas"; const n = e.target.value; tela.querySelectorAll("[data-f]").forEach(x => x.setAttribute("aria-pressed", x.dataset.f === filtro)); listaPalavras(); $("#u" + n).scrollIntoView(); };
   $("#bus").oninput = e => { busca = e.target.value; listaPalavras(); };
   $(".filtros").onclick = e => { const b = e.target.closest("[data-f]"); if (!b) return; filtro = b.dataset.f; tela.querySelectorAll("[data-f]").forEach(x => x.setAttribute("aria-pressed", x === b)); listaPalavras(); };
   listaPalavras();
@@ -332,7 +340,7 @@ function listaPalavras() {
   const b = busca.trim(), bp = semAcento(b);
   const l = P.filter(p => (filtro === "todas" || (filtro === "caderno" ? S.caderno[p.h] && !S.caderno[p.h].fora : grau(carta(p.h)) === filtro)) && (!b || p.h.includes(b) || semAcento(p.pt).includes(bp)));
   let u = -1;
-  $("#lis").innerHTML = l.length ? `<ul class="lista">${l.map(p => `${p.u !== u ? (u = p.u, `<li><h2>${u + 1}. ${esc(DADOS.unidades[u])}</h2></li>`) : ""}<li><button class="item" data-pal="${esc(p.h)}"><span class="han" lang="ko">${esc(p.h)}</span><span class="cresce">${esc(p.pt)}</span><span class="ponto ${grau(carta(p.h))}" role="img" aria-label="${NOME[grau(carta(p.h))]}"></span></button></li>`).join("")}</ul>`
+  $("#lis").innerHTML = l.length ? `<ul class="lista">${l.map(p => `${p.u !== u ? (u = p.u, `<li id="u${u}"><h2>${u + 1}. ${esc(DADOS.unidades[u])}</h2></li>`) : ""}<li><button class="item" data-pal="${esc(p.h)}"><span class="han" lang="ko">${esc(p.h)}</span><span class="cresce">${esc(p.pt)}</span><span class="ponto ${grau(carta(p.h))}" role="img" aria-label="${NOME[grau(carta(p.h))]}"></span></button></li>`).join("")}</ul>`
     : `<p class="suave">${filtro === "caderno" && !b ? "Seu caderno está vazio. Toque em qualquer palavra do portal e escolha Guardar no caderno." : "Nenhuma palavra encontrada."}</p>`;
 }
 

@@ -437,6 +437,8 @@ function sessao(pl) {
 const pl_ = n => `${n} ${n === 1 ? "sílaba" : "sílabas"}`;
 
 /* ---------- nivelamento ---------- */
+// O vocabulário tem quase duas mil palavras, em ordem do básico ao raro. A conta usa a raiz da posição: perto do começo
+// o teste é fino, e lá adiante cada passo vale mais palavras.
 // Três partes: leitura, vocabulário (estimativa bayesiana de até onde a pessoa foi no curso) e gramática (busca binária).
 function nivelamento() {
   let q = 0;
@@ -452,16 +454,16 @@ function nivelamento() {
     faz(`<p class="suave">Parte 1 de 3: como se lê?</p><div class="gigante" lang="ko">${alvo}</div>`, embaralha([{ r: latina(alvo), ok: true }, ...ERR[alvo].map(x => ({ r: latina(x) }))]), ok => { if (ok) certasL++; leitura(i + 1); }, true);
   }
 
-  const N = P.length, grade = [], feitas = new Map();
-  for (let t = -30; t <= N + 30; t += 6) grade.push({ t, p: 1 });
+  const N = P.length, pos = i => Math.sqrt(i), grade = [], feitas = new Map();
+  for (let t = -2; t <= pos(N) + 2; t += .25) grade.push({ t, p: Math.exp(-Math.max(0, t) / 14) }); // a maioria chega sabendo pouco
   const normal = () => { const s = grade.reduce((a, g) => a + g.p, 0); grade.forEach(g => { g.p /= s; }); };
-  const chance = (t, i) => 1 / (1 + Math.exp((i - t) / 16)), media = () => grade.reduce((a, g) => a + g.p * g.t, 0);
+  const chance = (t, i) => 1 / (1 + Math.exp((pos(i) - t) / .6)), media = () => grade.reduce((a, g) => a + g.p * g.t, 0);
   const desvio = () => { const m = media(); return Math.sqrt(grade.reduce((a, g) => a + g.p * (g.t - m) ** 2, 0)); };
   const acertos = () => [...feitas.values()].filter(Boolean).length;
   normal();
   function vocabulario() {
-    if (feitas.size >= 22 || feitas.size >= 10 && desvio() < 14 || feitas.size >= 6 && !acertos()) return acertos() > 2 ? gramatica() : fim(feitas, 0);
-    const alvo = Math.min(N - 1, Math.max(0, media() + (Math.random() - .5) * 30));
+    if (feitas.size >= 24 || feitas.size >= 10 && desvio() < .55 || feitas.size >= 6 && !acertos()) return acertos() > 2 ? gramatica() : fim(feitas, 0);
+    const alvo = Math.min(N - 1, Math.max(0, media() + (Math.random() - .5)) ** 2);
     const p = P.filter(x => !feitas.has(x.h)).sort((a, b) => Math.abs(a.i - alvo) - Math.abs(b.i - alvo))[0];
     faz(`<p class="suave">Parte 2 de 3: o que significa?</p><div class="gigante ${p.h.length > 4 ? "longo" : ""}" lang="ko">${esc(p.h)}</div>`, embaralha([p, ...distratores(p)]).map(x => ({ r: esc(x.pt), ok: x === p })), ok => {
       feitas.set(p.h, ok);
