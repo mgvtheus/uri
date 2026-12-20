@@ -1,0 +1,42 @@
+// = título original | título em português | tradicional ou moderna | link ou vazio
+// Letra só em canções populares antigas, de domínio público. Das modernas, apenas título, contexto e gramática.
+
+= 아리랑 | Arirang | tradicional |
+n | Canção popular coreana, conhecida no Norte e no Sul, com muitas versões regionais. Esta é a letra mais difundida.
+g | 는 antes do nome: 버리고 가시는 님 é "a pessoa amada que me deixa e vai". A descrição vem antes do nome.
+g | O 시 de respeito aparece em 가시는, mesmo falando de quem vai embora.
+g | 못가서 junta 못 (não conseguir) e 아서: "sem conseguir andar nem dez ri".
+l | 아리랑 아리랑 아라리요 | Arirang, arirang, arariyo
+l | 아리랑고개를=고개 넘어간다=넘어가다 | Vai atravessando o passo de Arirang
+l | 나를=나 버리고=버리다 가시는=가다 님은=님 | A pessoa amada que me deixa e parte
+l | 십리도=십리 못가서=가다 발병난다=발병나다 | não andará nem dez ri e os pés vão doer
+
+= 도라지 | Doraji | tradicional |
+n | Canção popular sobre colher doraji, uma raiz comestível das montanhas. A letra varia de região para região.
+g | 여도 depois de ㅐ: 캐여도 é "mesmo que se arranque". É a mesma regra de 되였다 e 피였다.
+g | 만 significa "só": 한두뿌리만, "só uma ou duas raízes". O contador vem colado ao número.
+g | 는다 e ㄴ다 são o presente escrito, usado também em letras: 넘는다.
+l | 도라지 도라지 백도라지 | Doraji, doraji, doraji branca
+l | 심심산천에=심심산천 백도라지 | doraji branca das montanhas remotas
+l | 한두뿌리만=뿌리 캐여도=캐다 | mesmo arrancando só uma ou duas raízes
+l | 대바구니에=대바구니 철철 넘는다=넘다 | o cesto de bambu já transborda
+
+= 반갑습니다 | Prazer em ver você | moderna |
+n | Canção de boas-vindas muito conhecida do repertório norte-coreano, associada ao Conjunto Eletrônico Pochonbo. Costuma abrir encontros e apresentações.
+g | O título é um adjetivo no estilo formal: 반갑다 + 습니다. A raiz termina em consoante, por isso 습니다 e não ㅂ니다.
+g | Ouça como a pronúncia muda: ㅂ antes de ㄴ soa ㅁ, e o título se fala [반갑씀니다].
+
+= 다시 만납시다 | Vamos nos ver de novo | moderna |
+n | Canção de despedida, frequente no encerramento de apresentações e encontros.
+g | O título usa o convite ㅂ시다: 만나다, 만납시다.
+g | 다시 quer dizer "outra vez" e vem logo antes do verbo.
+
+= 휘파람 | Assobio | moderna |
+n | Canção de amor popular no Norte, também associada ao Conjunto Eletrônico Pochonbo. Fala de um rapaz que assobia perto da casa de quem ama.
+g | 휘파람을 불다 é "assobiar": o verbo é 불다, o mesmo do vento (바람이 불다).
+g | O ㄹ de 불다 cai antes de ㅂ니다 e ㄴ: 붑니다, 부는.
+
+= 내 나라 제일로 좋아 | O meu país é o melhor | moderna |
+n | Canção patriótica conhecida no Norte.
+g | 내 é a forma curta de 나의: "meu". Compare com 우리 나라, "nosso país", que é mais comum na fala.
+g | 제일로 reforça 제일 (o mais, o melhor). O final 좋아 é informal, sem 습니다.

@@ -1,0 +1,104 @@
+// = título | pergunta | certa | errada | errada
+// Textos originais, do mais fácil ao mais difícil. Os fatos dos textos em estilo de notícia são inventados para estudo.
+
+= Prazer em conhecer | De onde é a Anna? | Do Brasil | Da China | De Pyongyang
+A | 안녕하십니까? | Olá.
+B | 안녕하십니까? 만나서=만나다 반갑습니다=반갑다. | Olá. Prazer em conhecer você.
+A | 저는=저 은정입니다=은정. 이름이=이름 무엇입니까=무엇? | Eu sou a Ŭnjŏng. Qual é o seu nome?
+B | 저는=저 안나입니다=안나. | Eu sou a Anna.
+A | 안나동무는=안나 어느 나라 사람입니까=사람? | De que país você é, Anna?
+B | 저는=저 브라질사람입니다=사람. | Eu sou brasileira.
+
+= Este livro é de quem? | De quem é o caderno? | Da Anna | Do Yŏngnam | Do professor
+A | 이것은=이것 무엇입니까=무엇? | O que é isto?
+B | 그것은=그것 조선말책입니다=책. | Isso é um livro de coreano.
+A | 저것은=저것 누구의=누구 학습장입니까=학습장? | De quem é aquele caderno?
+B | 저것은=저것 안나의=안나 학습장입니다=학습장. | Aquele é o caderno da Anna.
+A | 안나는=안나 어디에=어디 있습니까=있다? | Onde está a Anna?
+B | 학교에=학교 있습니다=있다. | Está na escola.
+
+= A foto da família | O que faz o pai? | É professor | É estudante | Não aparece na foto
+A | 이것은=이것 우리 가족사진입니다=가족. | Esta é uma foto da minha família.
+B | 이 사람은=사람 누구입니까=누구? | Quem é esta pessoa?
+A | 우리 아버지입니다=아버지. 아버지는=아버지 선생입니다=선생. | É o meu pai. Ele é professor.
+B | 이 아이는=아이 동생입니까=동생? | Esta criança é sua irmã mais nova?
+A | 예, 나의=나 동생입니다=동생. 나는=나 동생을=동생 사랑합니다=사랑하다. | Sim, é a minha irmã mais nova. Eu amo a minha irmã.
+
+= Que horas são? | A que horas eles vão se encontrar amanhã? | Às três | Às duas | Às dez
+A | 지금 몇시입니까=시? | Que horas são agora?
+B | 지금 두시=시 10분입니다=분. | São duas e dez.
+A | 오늘은=오늘 시간이=시간 없습니다=없다. | Hoje não tenho tempo.
+B | 래일은=래일 시간이=시간 있습니까=있다? | E amanhã, você tem tempo?
+A | 예, 래일은=래일 있습니다=있다. | Sim, amanhã tenho.
+B | 래일 세시에=시 또 만납시다=만나다. | Então nos vemos amanhã às três.
+
+= O meu dia | O que a pessoa faz à noite? | Lê um livro | Vai à escola | Espera um colega
+N | 나는=나 매일 여섯시에=시 일어납니다=일어나다. | Todo dia eu me levanto às seis.
+N | 아침을=아침 먹고=먹다 학교에=학교 갑니다=가다. | Tomo o café da manhã e vou à escola.
+N | 학교에서=학교 조선말을=조선말 배웁니다=배우다. | Na escola aprendo coreano.
+N | 선생님은=선생 조선말로=조선말 말합니다=말하다. | O professor fala em coreano.
+N | 저녁에=저녁 집에=집 와서=오다 책을=책 읽습니다=읽다. | À noite volto para casa e leio um livro.
+N | 그리고 열시에=시 잡니다=자다. | E durmo às dez.
+
+= No restaurante | O que eles pedem? | Macarrão frio e cerveja | Peixe e chá | Pão e café
+A | 무엇을=무엇 잡수시겠습니까=잡수다? | O que os senhores vão comer?
+B | 랭면이=랭면 있습니까=있다? | Tem macarrão frio?
+A | 예, 우리 식당의=식당 랭면은=랭면 참 맛있습니다=맛있다. | Sim, o macarrão frio do nosso restaurante é muito gostoso.
+B | 랭면=랭면 두그릇과=둘 맥주=맥주 한병=하나 주십시오=주다. | Duas tigelas de macarrão frio e uma garrafa de cerveja, por favor.
+A | 예, 알겠습니다=알다. | Certo, entendido.
+B | 고맙습니다=고맙다. | Obrigado.
+
+= Como chego lá? | Como a pessoa vai à estação? | De ônibus | A pé | De táxi
+A | 미안합니다=미안하다, 평양역이=역 어디에=어디 있습니까=있다? | Com licença, onde fica a estação de Pyongyang?
+B | 여기에서=여기 멉니다=멀다. 뻐스를=뻐스 타십시오=타다. | É longe daqui. Pegue o ônibus.
+A | 뻐스는=뻐스 어디에서=어디 탑니까=타다? | Onde se pega o ônibus?
+B | 이 길로=길 가면=가다 오른쪽에=오른쪽 백화점이=백화점 있습니다=있다. 백화점앞에서=백화점 타십시오=타다. | Indo por este caminho, há uma loja de departamentos à direita. Pegue em frente a ela.
+A | 고맙습니다=고맙다. 안녕히 계십시오=계시다. | Obrigado. Até logo.
+B | 안녕히 가십시오=가다. | Vá em paz.
+
+= Comprando uma lembrança | Por que a pessoa não comprou a bolsa vermelha? | Porque era cara | Porque era pequena | Porque não tinha dinheiro nenhum
+A | 무엇을=무엇 사시겠습니까=사다? | O que deseja comprar?
+B | 기념품을=기념품 사고싶습니다=사다. 이 붉은=붉다 가방은=가방 얼마입니까=얼마? | Quero comprar uma lembrança. Quanto custa esta bolsa vermelha?
+A | 8000원입니다=원. | 8000 wons.
+B | 좀 비쌉니다=비싸다. 다른=다르다 색은=색 없습니까=없다? | É um pouco cara. Não tem outra cor?
+A | 이 푸른=푸르다 가방은=가방 눅습니다=눅다. 5000원입니다=원. | Esta bolsa azul é barata. Custa 5000 wons.
+B | 좋습니다=좋다. 그것을=그것 주십시오=주다. | Está bem. Me dê essa.
+
+= As quatro estações | De que estação a pessoa mais gosta? | Outono | Primavera | Inverno
+N | 봄에는=봄 날씨가=날씨 따뜻하고=따뜻하다 꽃이=꽃 핍니다=피다. | Na primavera o tempo é agradável e as flores se abrem.
+N | 여름은=여름 덥고=덥다 비가=비 많이 옵니다=오다. | O verão é quente e chove muito.
+N | 겨울에는=겨울 춥고=춥다 눈이=눈 옵니다=오다. | No inverno faz frio e neva.
+N | 나는=나 가을을=가을 제일 좋아합니다=좋아하다. | Eu gosto mais do outono.
+N | 가을에는=가을 하늘이=하늘 맑고=맑다 바람이=바람 시원합니다=시원하다. | No outono o céu é limpo e o vento é fresco.
+
+= No hospital | O que a médica recomenda? | Tomar remédio e descansar | Fazer exercício | Voltar ao trabalho
+A | 어디가=어디 아픕니까=아프다? | O que o senhor sente?
+B | 머리가=머리 아프고=아프다 열이=열 있습니다=있다. | Estou com dor de cabeça e febre.
+A | 언제부터=언제 아팠습니까=아프다? | Desde quando está assim?
+B | 어제 저녁부터=저녁 아팠습니다=아프다. | Desde ontem à noite.
+A | 감기입니다=감기. 이 약을=약 하루에=하루 세번=셋 잡수십시오=잡수다. 그리고 집에서=집 쉬십시오=쉬다. | É um resfriado. Tome este remédio três vezes ao dia. E descanse em casa.
+B | 래일 일하러=일하다 갈수=가다 있습니까=있다? | Posso ir trabalhar amanhã?
+A | 하루 더 쉬면=쉬다 일없을것입니다=일없다. | Se descansar mais um dia, vai ficar tudo bem.
+
+= Férias em Wonsan | O que a família fez à tarde? | Nadou no mar | Visitou uma fábrica | Foi às águas termais
+N | 여름에=여름 우리 가족은=가족 원산에=원산 려행을=려행 갔습니다=가다. | No verão a nossa família viajou para Wonsan.
+N | 우리가=우리 쉰=쉬다 호텔은=호텔 바다가에=바다가 있었습니다=있다. | O hotel onde ficamos era na beira-mar.
+N | 봉사원들이=봉사원 우리를=우리 안내해주었습니다=안내하다. | As atendentes nos acompanharam.
+N | 오후에는=오후 바다에서=바다 헤염치고=헤염치다 사진도=사진 찍었습니다=찍다. | À tarde nadamos no mar e também tiramos fotos.
+N | 저녁에는=저녁 물고기국을=물고기 먹었습니다=먹다. | À noite tomamos sopa de peixe.
+N | 바다는=바다 푸르고=푸르다 매우 아름다웠습니다=아름답다. 래년에도=년 가고싶습니다=가다. | O mar estava azul e muito bonito. Quero ir de novo no ano que vem.
+
+= Uma notícia curta (estilo KCNA) | O que foi inaugurado? | Uma fábrica | Um hotel | Uma escola
+N | 지방공장=지방 준공식 진행=진행하다 | Realizada a inauguração de fábrica regional
+N | 공장 준공식이=준공식 12일=일 현지에서=현지 진행되였다=진행되다. | A cerimônia de inauguração da fábrica foi realizada no local no dia 12.
+N | 준공식에는=준공식 당 및 국가의=국가 일군들과=일군 로동자들이=로동자 참가하였다=참가하다. | Participaram da cerimônia quadros do partido e do Estado e operários.
+N | 새 공장에서는=공장 남새와=남새 과일로=과일 여러가지 음식을=음식 생산하게=생산하다 된다=되다. | A nova fábrica vai produzir vários alimentos com verduras e frutas.
+N | 일군들은=일군 지방발전에=발전 대하여=대하다 말하였다=말하다. | Os funcionários falaram sobre o desenvolvimento regional.
+N | 준공식이=준공식 끝난=끝나다 다음 참가자들은=참가하다 공장을=공장 돌아보았다=보다. | Terminada a cerimônia, os participantes percorreram a fábrica.
+
+= Uma visita (estilo KCNA) | Por que houve a apresentação? | Pelos 70 anos da universidade | Pelo ano novo | Pelo fim de uma obra
+N | 대학창립=창립 70돐=돐 기념공연=공연 성대히 진행=진행하다 | Realizada com grande solenidade a apresentação pelos 70 anos da universidade
+N | 대학창립=창립 70돐에=돐 즈음하여=즈음하다 공연이=공연 10일=일 평양에서=평양 진행되였다=진행되다. | Por ocasião dos 70 anos da universidade, uma apresentação foi realizada no dia 10 em Pyongyang.
+N | 공연에는=공연 대학의=대학 선생들과=선생 학생들이=학생 참가하였다=참가하다. | Participaram professores e estudantes da universidade.
+N | 다른=다르다 나라에서=나라 온=오다 대표단도=대표단 공연을=공연 보았다=보다. | Uma delegação vinda de outro país também assistiu à apresentação.
+N | 대표단은=대표단 두=둘 나라사이의=나라 친선을=친선 강화하는것이=강화하다 필요하다고=필요하다 말하였다=말하다. | A delegação disse que é necessário fortalecer a amizade entre os dois países.

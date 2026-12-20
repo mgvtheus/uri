@@ -1,0 +1,69 @@
+# Portal Uri Academia
+
+Site que também se instala no celular. Ensina o coreano de Pyongyang a partir do português.
+Você só precisa de Python para manter o conteúdo. Não há nada para compilar.
+
+## Ver no seu computador
+
+```
+python construir.py
+python -m http.server 8000 --directory site
+```
+
+Abra http://localhost:8000.
+
+## Mudar o conteúdo
+
+Os textos ficam em `conteudo/`, e o formato está em `conteudo/FORMATO.md`. Depois de editar, rode `python construir.py`: ele confere tudo, aponta a linha de cada erro e atualiza a versão, para os celulares baixarem a novidade.
+
+- **Manchetes novas:** `python coletar.py`, depois `python construir.py` e publique. Ele guarda só o título, o link e a contagem de palavras, nunca o artigo. No fim, mostra as palavras frequentes que ainda faltam no curso.
+- **Voz nativa:** grave cada palavra ou frase em MP3 com o próprio texto no nome, como `안녕하십니까.mp3`, e coloque em `conteudo/gravacoes/`. A gravação passa a tocar no lugar da voz sintética.
+- **Ícone:** o atual é provisório. Troque os arquivos `site/icone-*.png` pelo logo da Uri, nos mesmos tamanhos.
+
+Mudar o título de uma lição de gramática ou o texto de uma palavra reinicia o progresso dos alunos nela.
+
+## Ligar as contas (Supabase, grátis)
+
+1. Crie um projeto em https://supabase.com, de preferência na região de São Paulo.
+2. Em **SQL Editor**, cole `supabase/esquema.sql` e execute. Cada aluno só consegue ler e gravar a própria linha.
+3. Em **Authentication**, escolha uma opção:
+   - desligar a confirmação de e-mail, mais simples para começar; ou
+   - configurar um servidor de e-mail (SMTP) próprio. O de fábrica é só para testes e envia poucas mensagens. Sem SMTP, "Esqueci a senha" também pode falhar.
+4. Em **Authentication > URL Configuration**, ponha o endereço do portal.
+5. Copie a URL do projeto e a chave pública (`anon` ou `publishable`) para `site/config.js`. Nunca use a chave `service_role`: ela dá acesso aos dados de todos.
+6. Rode `python construir.py` e publique.
+
+No plano grátis, o Supabase pausa o projeto depois de cerca de uma semana quase sem uso. O portal continua funcionando nos aparelhos e volta a sincronizar quando você reativar no painel.
+
+## Publicar (Vercel, grátis para uso não comercial)
+
+Com a pasta em um repositório do GitHub, importe-o em https://vercel.com/new e escolha `site` como **Root Directory**. Cada envio ao GitHub publica sozinho.
+
+Sem GitHub, com o Node instalado: `npx vercel --prod`, executado dentro de `site/`.
+
+## Celular e lojas
+
+Publicado, o portal já se instala: no Android, pelo botão Instalar; no iPhone, pelo Safari em Compartilhar > Adicionar à Tela de Início.
+
+- **Play Store:** gere o pacote em https://www.pwabuilder.com. A conta de desenvolvedor custa US$ 25, uma vez. Contas pessoais novas precisam de um teste fechado com 12 pessoas por 14 dias.
+- **App Store:** cerca de US$ 99 por ano, e a Apple pode recusar apps que são só um site empacotado.
+- **Antes das duas:** falta criar a exclusão de conta dentro do app, que as lojas costumam exigir. Hoje o aluno pede pelo Instagram da Uri.
+
+Confira custos e regras antes de pagar, porque mudam.
+
+## Testes
+
+```
+node testes/som.test.js
+node testes/junta.test.js
+node testes/conta.test.js
+```
+
+`testes/robo.js` é um aluno automático que estuda vários dias seguidos no navegador.
+
+## O que ainda falta saber
+
+- Nenhum falante nativo revisou o conteúdo.
+- A voz sintética tem sotaque de Seul, e nem todo aparelho tem voz em coreano.
+- As contas foram testadas contra um servidor simulado, não contra o Supabase real.
+- O curso tem 380 palavras e cobre cerca de 30% das palavras das notícias analisadas. Ler jornal exige bem mais.

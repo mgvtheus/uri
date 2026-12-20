@@ -1,0 +1,52 @@
+// # título do grupo | explicação
+// letra | nome em Pyongyang | som para brasileiros | sílaba de exemplo | pista
+// Nomes conforme o 조선말 규범집 de 2026. A ordem e os grupos seguem o programa de 2026 da Uri Academia:
+// 10 vogais simples, 10 consoantes simples, 11 vogais compostas, 4 aspiradas e 5 duplas.
+# Vogais simples 1 (Aula 03) | Toda sílaba é um bloco e começa por consoante. Quando não há som antes da vogal, entra o ㅇ mudo: ㅇ + ㅏ = 아. Vogal em pé fica à direita da consoante, vogal deitada fica embaixo.
+ㅏ | 아 | a de "carro" | 아 | O tracinho aponta para a direita.
+ㅐ | 애 | é de "pé" | 애 | ㅏ + ㅣ.
+ㅓ | 어 | ó de "órgão", com a boca relaxada | 어 | Espelho do ㅏ. Não arredonde tanto os lábios.
+ㅔ | 에 | ê de "você" | 에 | ㅓ + ㅣ. Mais fechada que ㅐ.
+ㅗ | 오 | ô de "ônibus" | 오 | O tracinho aponta para cima.
+# Vogais simples 2 (Aula 04) | Na norma de Pyongyang, ㅚ e ㅟ são vogais únicas, ditas sem deslizar. Para começar, os sons parecidos do português já fazem você ser entendido.
+ㅚ | 외 | parecido com uê; na norma, ê com os lábios de ô | 외 | ㅗ + ㅣ.
+ㅜ | 우 | u de "uva" | 우 | Espelho do ㅗ. É a letra de 우리, "nosso".
+ㅟ | 위 | parecido com ui; na norma, i com os lábios de u | 위 | ㅜ + ㅣ.
+ㅡ | 으 | u sem arredondar os lábios | 으 | Diga "u" sorrindo.
+ㅣ | 이 | i de "igreja" | 이 | Um traço em pé.
+# Consoantes simples 1 (Aula 05) | O desenho imita a boca. A mesma letra pode soar surda no começo da palavra e sonora entre vogais.
+ㄱ | 기윽 | k leve no começo, g entre vogais | 가 | A língua dobrada no fundo da boca. No Sul o nome é 기역.
+ㄴ | 니은 | n de "nuvem" | 나 | A ponta da língua atrás dos dentes.
+ㄷ | 디읃 | t leve no começo, d entre vogais | 다 | ㄴ com uma tampa. No Sul o nome é 디귿.
+ㄹ | 리을 | r de "cara", l no fim da sílaba | 라 | Em Pyongyang se pronuncia também no início da palavra: 로동, 력사.
+ㅁ | 미음 | m de "maçã" | 마 | O formato da boca fechada.
+# Consoantes simples 2 (Aula 06) | Com estas, você já lê boa parte das palavras do começo do curso.
+ㅂ | 비읍 | p leve no começo, b entre vogais | 바 | Um balde com a boca aberta.
+ㅅ | 시읏 | s de "sala"; antes de ㅣ, quase x | 사 | O desenho lembra os dentes. No Sul o nome é 시옷.
+ㅇ | 이응 | mudo no começo, "ng" no fim | 앙 | O desenho da garganta.
+ㅈ | 지읒 | tch leve no começo, dj entre vogais | 자 | ㅅ com uma tampa.
+ㅎ | 히읗 | h do inglês "hello" | 하 | Só ar, sem arranhar.
+# Vogais compostas 1 (Aula 07) | Um tracinho a mais acrescenta um "i" rápido antes da vogal.
+ㅑ | 야 | ya, como em "iate" | 야 | ㅏ com dois tracinhos.
+ㅒ | 얘 | yé, com é aberto | 얘 | ㅑ + ㅣ. É a vogal mais rara de todas.
+ㅕ | 여 | yó, com ó relaxado | 여 | ㅓ com dois tracinhos.
+ㅖ | 예 | yê, com ê fechado | 예 | ㅕ + ㅣ. Sozinha, 예 quer dizer "sim".
+ㅘ | 와 | ua de "água" | 와 | ㅗ + ㅏ.
+# Vogais compostas 2 (Aula 08) | São junções das que você já conhece. Com elas, as 21 vogais estão completas.
+ㅙ | 왜 | ué de "ué!" | 왜 | ㅗ + ㅐ. Sozinha, 왜 quer dizer "por quê?".
+ㅛ | 요 | yô, como em "ioiô" | 요 | ㅗ com dois tracinhos.
+ㅝ | 워 | uó relaxado | 워 | ㅜ + ㅓ.
+ㅞ | 웨 | uê, com ê fechado | 웨 | ㅜ + ㅔ. Aparece quase só em palavras estrangeiras.
+ㅠ | 유 | yu, como em "Yuri" | 유 | ㅜ com dois tracinhos.
+ㅢ | 의 | ㅡ e ㅣ bem juntos | 의 | Como partícula de posse, pode soar quase ê.
+# Consoantes aspiradas (Aula 09) | São as mesmas de antes com um sopro de ar. Ponha a mão na frente da boca: você deve sentir o ar.
+ㅊ | 치읓 | tch com sopro | 차 | ㅈ com mais um traço.
+ㅋ | 키읔 | k com sopro | 카 | ㄱ com mais um traço.
+ㅌ | 티읕 | t com sopro | 타 | ㄷ com mais um traço.
+ㅍ | 피읖 | p com sopro | 파 | Da família do ㅂ.
+# Consoantes duplas (Aula 10) | Letra dobrada: garganta firme, sem nenhum sopro. O trio leve, com sopro e tenso costuma ser difícil para brasileiros, por isso ele volta nas revisões.
+ㄲ | 된기윽 | k seco, como em "casa" | 까 | 된 indica "tenso". No Sul o nome é 쌍기역.
+ㄸ | 된디읃 | t seco, como em "tatu" | 따 | Sem sopro.
+ㅃ | 된비읍 | p seco, como em "pai" | 빠 | Sem sopro.
+ㅆ | 된시읏 | s forte e firme | 싸 | Mais tenso que ㅅ.
+ㅉ | 된지읒 | tch seco, sem sopro | 짜 | Garganta firme.

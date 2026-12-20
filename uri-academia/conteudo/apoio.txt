@@ -1,0 +1,37 @@
+// palavra | português
+// Nomes próprios e palavras que aparecem em frases, mas não viram carta.
+안나 | Anna (nome)
+마리아 | Maria (nome)
+영남 | Yŏngnam (nome)
+은정 | Ŭnjŏng (nome)
+원산 | Wonsan (cidade)
+좀 | um pouco (suaviza pedidos)
+제일 | o mais, em primeiro lugar
+더 | mais
+다음 | depois, seguinte
+현지 | o local, no próprio lugar
+여러가지 | vários, de muitos tipos
+그리고 | e, além disso
+참 | muito, realmente
+아리랑 | Arirang (refrão e nome de canção)
+아라리요 | arariyo (refrão)
+고개 | passo de montanha, ladeira
+넘어가다 | atravessar, passar por cima
+버리다 | abandonar, deixar
+님 | a pessoa amada
+십리 | dez ri (cerca de 4 km)
+발병나다 | ficar com dor nos pés
+도라지 | doraji (campânula de raiz comestível)
+백도라지 | doraji branca
+심심산천 | montanhas e rios remotos
+뿌리 | raiz
+캐다 | arrancar da terra, desenterrar
+대바구니 | cesto de bambu
+철철 | a transbordar
+넘다 | transbordar, ultrapassar
+김정은동지 | Kim Jong Un (nome + camarada)
+김정일동지 | Kim Jong Il (nome + camarada)
+김일성동지 | Kim Il Sung (nome + camarada)
+조선로동당 | Partido do Trabalho da Coreia
+조선중앙통신 | KCNA, Agência Central de Notícias da Coreia
+로동신문 | Rodong Sinmun (jornal)

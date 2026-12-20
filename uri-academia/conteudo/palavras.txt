@@ -1,0 +1,412 @@
+// lema | classe | português | frase marcada | tradução | dica
+# Saudações e identidade
+안녕하십니까 | x | olá, bom dia, como vai | 선생님=선생, 안녕하십니까? | Olá, professor. | Serve para qualquer hora do dia. O final soa [심니까].
+저 | p | eu (humilde) | 저는=저 안나입니다=안나. | Eu sou a Anna. | Use com pessoas mais velhas ou que você não conhece. Antes de um nome, quer dizer "aquele lá".
+학생 | s | estudante, aluno | 저는=저 학생입니다=학생. | Eu sou estudante.
+예 | x | sim | 예, 저는=저 학생입니다=학생. | Sim, eu sou estudante. | É a forma usual no Norte. No Sul se ouve mais 네.
+선생 | s | professor, mestre; senhor(a) | 리선생은=선생 조선사람입니다=사람. | O professor Ri é coreano. | Para chamar a pessoa, diga 선생님. O título vem colado ao nome: 리선생.
+아니다 | a | não ser | 저는=저 선생이=선생 아닙니다=아니다. | Eu não sou professor. | Sozinha, 아닙니다 também responde "não".
+이름 | s | nome | 이름이=이름 무엇입니까=무엇? | Qual é o seu nome?
+무엇 | p | o que, qual | 무엇이=무엇 좋습니까=좋다? | O que é bom?
+사람 | s | pessoa | 안나는=안나 브라질사람입니다=사람. | A Anna é brasileira. | País + 사람 forma a nacionalidade, tudo junto.
+조선 | s | Coreia | 저는=저 조선에=조선 갑니다=가다. | Eu vou à Coreia. | É o nome usado no Norte. No Sul se diz 한국.
+브라질 | s | Brasil | 저는=저 브라질사람입니다=브라질. | Eu sou do Brasil.
+나라 | s | país | 브라질은=브라질 좋은=좋다 나라입니다=나라. | O Brasil é um bom país. | "Nosso país" se escreve separado: 우리 나라.
+어느 | p | qual (entre vários) | 어느 나라 사람입니까=사람? | De que país você é?
+좋다 | a | ser bom | 예, 좋습니다=좋다. | Sim, está bom. | Soa [조타], porque ㅎ + ㄷ vira ㅌ.
+반갑다 | a | estar contente (em ver alguém) | 만나서=만나다 반갑습니다=반갑다. | Prazer em conhecer você. | 반갑습니다 é uma saudação muito comum no Norte.
+만나다 | v | encontrar (alguém) | 저는=저 선생을=선생 만납니다=만나다. | Eu me encontro com o professor. | Pede objeto com 을/를, sem "com".
+고맙다 | a | estar grato | 선생님=선생, 고맙습니다=고맙다. | Obrigado, professor.
+미안하다 | a | sentir muito, desculpar-se | 미안합니다=미안하다, 저는=저 선생이=선생 아닙니다=아니다. | Desculpe, eu não sou professor.
+동무 | s | companheiro, colega, amigo | 영남동무는=동무 학생입니다=학생. | O companheiro Yŏngnam é estudante. | Usa-se entre pessoas da mesma idade ou com mais novos, colado ao nome. No Sul soa político; no Norte é cotidiano.
+안녕히 | d | em paz, bem (em despedidas) | 안녕히 가십시오=가다. | Vá em paz (tchau, para quem vai embora). | Quem vai embora diz 안녕히 계십시오 a quem fica.
+가다 | v | ir | 동무는=동무 어느 나라에=나라 갑니까=가다? | Para que país você vai?
+또 | d | de novo, também | 또 만납시다=만나다. | Vamos nos ver de novo.
+당신 | p | você | 당신의=당신 이름은=이름 무엇입니까=무엇? | Qual é o seu nome? | Com professores e pessoas mais velhas, prefira o título, como 선생님.
+부르다 | v | chamar; chamar-se (com -라고) | 저는=저 안나라고=안나 부릅니다=부르다. | Eu me chamo Anna. | Depois de consoante, 이라고. Também quer dizer "cantar".
+여러분 | p | vocês todos, senhoras e senhores | 여러분, 안녕하십니까? | Olá a todos.
+환영하다 | v | dar as boas-vindas | 여러분을=여러분 환영합니다=환영하다. | Sejam todos bem-vindos.
+어떻다 | a | ser como, estar como | 선생님은=선생 어떻습니까=어떻다? | E o senhor, professor, como está? | 어떻게 é "como, de que modo". Soa [어떠케].
+지내다 | v | passar (o tempo), ir levando | 어떻게=어떻다 지내십니까=지내다? | Como vai?
+괜찮다 | a | estar bem, não ter problema | 저는=저 괜찮습니다=괜찮다. | Eu estou bem. | Soa [괜찬씀니다].
+나쁘다 | a | ser ruim | 안나는=안나 나쁜=나쁘다 사람이=사람 아닙니다=아니다. | A Anna não é uma pessoa ruim.
+감사하다 | v | agradecer | 여러분, 감사합니다=감사하다. | Obrigado a todos. | Mais formal que 고맙습니다.
+실례하다 | v | cometer uma indelicadeza | 실례했습니다=실례하다. | Desculpe a indelicadeza. | Para um erro que você lamenta, use 미안합니다.
+일없다 | a | não ter problema, estar tudo bem | 예, 일없습니다=일없다. | Sim, não tem problema. | Soa [이럽씀니다]. No Norte responde a um pedido de desculpas. No Sul pode soar como "não quero".
+
+# Coisas e lugares ao redor
+나 | p | eu (neutro) | 나는=나 조선말을=조선말 배우는=배우다 학생입니다=학생. | Eu sou um estudante que aprende coreano. | Com 가 vira 내가. Entre iguais; com superiores use 저.
+조선말 | s | língua coreana | 이것은=이것 조선말입니다=조선말. | Isto é coreano. | No Sul, 한국말. A escrita se chama 조선글.
+배우다 | v | aprender | 저는=저 조선말을=조선말 배웁니다=배우다. | Eu aprendo coreano.
+우리 | p | nós; nosso | 우리는=우리 학생입니다=학생. | Nós somos estudantes. | Em coreano se diz "nossa casa", "nossa mãe", mesmo falando só de si.
+동지 | s | camarada (respeitoso) | 이 동지는=동지 우리 선생입니다=선생. | Este camarada é o nosso professor. | Mais respeitoso que 동무, para pessoas mais velhas ou de cargo superior.
+이 | p | este, esta | 이 책은=책 좋습니다=좋다. | Este livro é bom. | Vem antes do nome. É também o número dois de origem chinesa.
+그 | p | esse, essa; ele | 그 사람은=사람 누구입니까=누구? | Quem é essa pessoa?
+이것 | p | isto | 이것은=이것 무엇입니까=무엇? | O que é isto?
+그것 | p | isso | 그것은=그것 책입니다=책. | Isso é um livro.
+저것 | p | aquilo | 저것은=저것 학교입니다=학교. | Aquilo é uma escola.
+누구 | p | quem | 누구를=누구 만납니까=만나다? | Com quem você vai se encontrar? | "Quem" como sujeito é 누가.
+어디 | p | onde | 학교가=학교 어디에=어디 있습니까=있다? | Onde fica a escola?
+여기 | p | aqui | 여기가=여기 우리 학교입니다=학교. | Aqui é a nossa escola.
+저기 | p | ali, lá | 저기에=저기 선생님이=선생 있습니다=있다. | O professor está ali.
+학교 | s | escola | 나는=나 학교에=학교 갑니다=가다. | Eu vou à escola.
+책 | s | livro | 책이=책 여기에=여기 있습니다=있다. | O livro está aqui.
+학습장 | s | caderno | 이것은=이것 안나의=안나 학습장입니다=학습장. | Este é o caderno da Anna. | No Sul, 공책 ou 노트.
+사진 | s | foto | 이 사진은=사진 참 좋습니다=좋다. | Esta foto é muito boa.
+있다 | v | haver, estar, ter | 저에게=저 책이=책 있습니다=있다. | Eu tenho um livro. | Soa [읻씀니다]. "Ter" se diz "a mim existe".
+없다 | v | não haver, não ter | 여기에=여기 학습장이=학습장 없습니다=없다. | Aqui não há caderno. | Soa [업씀니다].
+모두 | d | todos, tudo | 우리는=우리 모두 학생입니다=학생. | Nós todos somos estudantes.
+
+# Casa e família
+집 | s | casa | 우리 집은=집 저기에=저기 있습니다=있다. | A nossa casa fica ali.
+가족 | s | família | 이것은=이것 우리 가족사진입니다=가족. | Esta é uma foto da nossa família.
+아버지 | s | pai | 아버지는=아버지 선생입니다=선생. | Meu pai é professor.
+어머니 | s | mãe | 어머니는=어머니 집에=집 있습니다=있다. | Minha mãe está em casa.
+할아버지 | s | avô | 할아버지는=할아버지 어디에=어디 계십니까=계시다? | Onde está o seu avô?
+할머니 | s | avó | 할머니는=할머니 방에=방 계십니다=계시다. | Minha avó está no quarto.
+계시다 | v | estar (honorífico) | 선생님은=선생 학교에=학교 계십니다=계시다. | O professor está na escola. | Use no lugar de 있다 para pessoas respeitadas. Soa [게시다].
+오빠 | s | irmão mais velho (de mulher) | 은정동무의=은정 오빠는=오빠 학생입니다=학생. | O irmão mais velho da Ŭnjŏng é estudante.
+형님 | s | irmão mais velho (de homem) | 영남의=영남 형님은=형님 선생입니다=선생. | O irmão mais velho do Yŏngnam é professor.
+누나 | s | irmã mais velha (de homem) | 누나는=누나 학교에=학교 갑니다=가다. | Minha irmã mais velha vai à escola.
+언니 | s | irmã mais velha (de mulher) | 언니의=언니 이름은=이름 은정입니다=은정. | O nome da minha irmã mais velha é Ŭnjŏng.
+동생 | s | irmão ou irmã mais novo | 나에게=나 동생이=동생 있습니다=있다. | Eu tenho um irmão mais novo.
+아들 | s | filho | 이 아이는=아이 우리 아들입니다=아들. | Esta criança é o nosso filho.
+딸 | s | filha | 딸은=딸 집에=집 없습니다=없다. | Minha filha não está em casa.
+안해 | s | esposa | 안해의=안해 이름은=이름 마리아입니다=마리아. | O nome da minha esposa é Maria. | Grafia do Norte. No Sul, 아내.
+남편 | s | marido | 남편은=남편 브라질사람입니다=사람. | Meu marido é brasileiro.
+아이 | s | criança | 아이들이=아이 방에=방 있습니다=있다. | As crianças estão no quarto.
+방 | s | quarto, sala | 이 방은=방 큽니다=크다. | Este quarto é grande.
+문 | s | porta | 문이=문 작습니다=작다. | A porta é pequena.
+살다 | v | morar, viver | 우리는=우리 평양에서=평양 삽니다=살다. | Nós moramos em Pyongyang. | O ㄹ cai antes de ㅂ: 살다, 삽니다.
+평양 | s | Pyongyang | 평양은=평양 큽니다=크다. | Pyongyang é grande.
+사랑하다 | v | amar | 나는=나 가족을=가족 사랑합니다=사랑하다. | Eu amo a minha família.
+크다 | a | ser grande | 우리 학교는=학교 큽니다=크다. | A nossa escola é grande.
+작다 | a | ser pequeno | 우리 집은=집 작습니다=작다. | A nossa casa é pequena.
+
+# Números e tempo
+하나 | n | um | 방이=방 하나 있습니다=있다. | Há um quarto. | Antes de contador vira 한: 한개.
+둘 | n | dois | 학습장이=학습장 두개=둘 있습니다=있다. | Há dois cadernos. | Antes de contador vira 두. O contador vem colado.
+셋 | n | três | 동생이=동생 셋 있습니다=있다. | Eu tenho três irmãos mais novos. | Antes de contador vira 세.
+넷 | n | quatro | 우리 가족은=가족 네사람입니다=넷. | A nossa família tem quatro pessoas. | Antes de contador vira 네.
+다섯 | n | cinco | 학생이=학생 다섯사람=다섯 있습니다=있다. | Há cinco estudantes.
+열 | n | dez; febre | 책이=책 열권=열 있습니다=있다. | Há dez livros. | 권 conta livros.
+개 | n | unidade (contador geral) | 이것은=이것 몇개입니까=개? | Quantos são estes?
+몇 | p | quantos | 동생이=동생 몇사람=몇 있습니까=있다? | Quantos irmãos mais novos você tem?
+살 | n | anos (de idade) | 아들은=아들 다섯살입니다=살. | Meu filho tem cinco anos.
+지금 | d | agora | 지금 어디에=어디 있습니까=있다? | Onde você está agora?
+시 | n | hora (do relógio); cidade | 지금 몇시입니까=시? | Que horas são agora? | Horas usam os números nativos: 세시.
+분 | n | minuto; pessoa (respeitoso) | 지금 세시=시 10분입니다=분. | São três e dez. | Minutos usam os números de origem chinesa: 십분.
+년 | n | ano | 지금은=지금 2026년입니다=년. | Estamos em 2026.
+월 | n | mês (em datas) | 오늘은=오늘 12월=월 20일입니다=일. | Hoje é 20 de dezembro. | Em datas, use os números de origem chinesa.
+일 | s | trabalho, assunto; dia (em datas) | 오늘은=오늘 일이=일 있습니다=있다. | Hoje eu tenho trabalho.
+오늘 | d | hoje | 오늘 선생님을=선생 만납니다=만나다. | Hoje vou encontrar o professor.
+래일 | d | amanhã | 래일 또 만납시다=만나다. | Vamos nos ver de novo amanhã. | No Sul se escreve 내일. No Norte o ㄹ inicial é escrito e pronunciado.
+어제 | d | ontem | 어제는=어제 나의=나 생일이였습니다=생일. | Ontem foi o meu aniversário.
+생일 | s | aniversário | 생일이=생일 언제입니까=언제? | Quando é o seu aniversário?
+언제 | p | quando | 언제 평양에=평양 갑니까=가다? | Quando você vai a Pyongyang?
+아침 | s | manhã; café da manhã | 아침에=아침 학교에=학교 갑니다=가다. | De manhã eu vou à escola.
+저녁 | s | fim da tarde, noite; jantar | 저녁에=저녁 집에=집 갑니다=가다. | No fim do dia eu vou para casa.
+시간 | s | tempo, hora (duração) | 지금 시간이=시간 없습니다=없다. | Agora não tenho tempo.
+
+# Verbos do dia a dia
+하다 | v | fazer | 지금 무엇을=무엇 합니까=하다? | O que você está fazendo agora? | Gruda em nomes para formar verbos: 공부하다, 말하다.
+먹다 | v | comer | 아이들이=아이 아침을=아침 먹습니다=먹다. | As crianças tomam o café da manhã. | Soa [먹씀니다].
+물 | s | água | 물이=물 있습니까=있다? | Tem água?
+마시다 | v | beber | 나는=나 물을=물 마십니다=마시다. | Eu bebo água.
+보다 | v | ver, olhar | 사진을=사진 봅니다=보다. | Eu olho a foto. | Colado a outro verbo significa "experimentar": 먹어보다.
+듣다 | v | ouvir | 아버지의=아버지 말을=말 듣습니다=듣다. | Eu escuto o que meu pai diz. | Antes de vogal vira 들: 들어, 들으니.
+말 | s | fala, palavra, língua | 그 말이=말 좋습니다=좋다. | Essas palavras são boas.
+말하다 | v | falar, dizer | 조선말로=조선말 말합시다=말하다. | Vamos falar em coreano.
+읽다 | v | ler | 나는=나 책을=책 읽습니다=읽다. | Eu leio um livro. | Soa [익씀니다].
+쓰다 | v | escrever; usar | 학습장에=학습장 이름을=이름 씁니다=쓰다. | Eu escrevo o nome no caderno.
+신문 | s | jornal | 아버지는=아버지 아침에=아침 신문을=신문 봅니다=보다. | Meu pai lê o jornal de manhã.
+오다 | v | vir | 동생이=동생 집에=집 옵니다=오다. | Meu irmão mais novo vem para casa.
+자다 | v | dormir | 아이가=아이 방에서=방 잡니다=자다. | A criança dorme no quarto.
+일어나다 | v | levantar-se, acordar | 나는=나 여섯시에=시 일어납니다=일어나다. | Eu me levanto às seis.
+앉다 | v | sentar | 여기에=여기 앉으십시오=앉다. | Sente-se aqui. | Soa [안따].
+주다 | v | dar | 동무에게=동무 책을=책 줍니다=주다. | Eu dou um livro ao colega. | Colado a outro verbo, indica favor: 가르쳐주다.
+알다 | v | saber, conhecer | 나는=나 그 사람을=사람 압니다=알다. | Eu conheço essa pessoa.
+모르다 | v | não saber | 나는=나 그것을=그것 모릅니다=모르다. | Eu não sei isso. | Não se nega 알다 no dia a dia: existe este verbo próprio.
+좋아하다 | v | gostar de | 나는=나 조선말을=조선말 좋아합니다=좋아하다. | Eu gosto de coreano.
+가르치다 | v | ensinar | 선생님이=선생 조선말을=조선말 가르칩니다=가르치다. | O professor ensina coreano.
+기다리다 | v | esperar | 여기에서=여기 기다리십시오=기다리다. | Espere aqui, por favor.
+매일 | d | todo dia | 나는=나 매일 조선말을=조선말 배웁니다=배우다. | Eu estudo coreano todo dia.
+많이 | d | muito (quantidade) | 물을=물 많이 마십시오=마시다. | Beba bastante água. | Soa [마니].
+함께 | d | junto | 우리 함께 갑시다=가다. | Vamos juntos.
+
+# Comida
+밥 | s | arroz cozido; refeição | 우리는=우리 함께 밥을=밥 먹습니다=먹다. | Nós comemos juntos.
+음식 | s | comida, prato | 조선음식을=음식 좋아합니까=좋아하다? | Você gosta de comida coreana?
+국 | s | sopa | 아침에=아침 국을=국 먹었습니다=먹다. | De manhã tomei sopa.
+국수 | s | macarrão | 나는=나 국수를=국수 좋아합니다=좋아하다. | Eu gosto de macarrão.
+랭면 | s | naengmyeon, macarrão frio | 평양랭면은=랭면 맛있습니다=맛있다. | O macarrão frio de Pyongyang é gostoso. | No Sul se escreve 냉면.
+맛있다 | a | ser gostoso | 이 음식은=음식 참 맛있습니다=맛있다. | Esta comida é muito gostosa. | Soa [마싣따] ou [마딛따].
+맛 | s | sabor | 국의=국 맛이=맛 좋습니다=좋다. | O sabor da sopa é bom.
+김치 | s | kimchi | 어머니의=어머니 김치가=김치 맛있습니다=맛있다. | O kimchi da minha mãe é gostoso.
+고기 | s | carne | 나는=나 고기를=고기 많이 먹습니다=먹다. | Eu como muita carne.
+물고기 | s | peixe | 남편은=남편 물고기를=물고기 좋아합니다=좋아하다. | Meu marido gosta de peixe. | Serve para o peixe vivo e para a comida. No Sul, o peixe de comer é 생선.
+닭알 | s | ovo (de galinha) | 닭알 세알을=셋 주십시오=주다. | Me dê três ovos. | No Sul, 계란 ou 달걀. 알 conta ovos.
+남새 | s | verduras, legumes | 매일 남새를=남새 먹습니다=먹다. | Como verduras todo dia. | No Sul, 채소 ou 야채.
+과일 | s | fruta | 무슨 과일을=과일 좋아합니까=좋아하다? | De que fruta você gosta?
+무슨 | p | que, que tipo de | 이것은=이것 무슨 음식입니까=음식? | Que comida é esta?
+사과 | s | maçã | 사과 한개=하나 주십시오=주다. | Me dê uma maçã.
+빵 | s | pão | 아침에=아침 빵을=빵 먹었습니다=먹다. | Comi pão de manhã.
+차 | s | chá; carro | 할머니는=할머니 차를=차 마십니다=마시다. | Minha avó toma chá.
+커피 | s | café | 커피를=커피 마시고싶습니다=마시다. | Quero tomar café.
+맥주 | s | cerveja | 대동강맥주는=맥주 맛이=맛 좋습니다=좋다. | A cerveja Taedonggang é saborosa.
+점심 | s | almoço | 점심에=점심 무엇을=무엇 먹었습니까=먹다? | O que você comeu no almoço?
+식당 | s | restaurante, refeitório | 식당에서=식당 점심을=점심 먹습니다=먹다. | Almoço no refeitório.
+배고프다 | a | estar com fome | 지금 배고픕니까=배고프다? | Você está com fome agora?
+
+# Cidade e transporte
+거리 | s | rua, avenida; distância | 이 거리는=거리 큽니다=크다. | Esta avenida é grande.
+길 | s | caminho, rua | 이 길로=길 가십시오=가다. | Vá por este caminho.
+역 | s | estação | 평양역이=역 어디에=어디 있습니까=있다? | Onde fica a estação de Pyongyang?
+지하철도 | s | metrô | 매일 지하철도를=지하철도 탑니다=타다. | Pego o metrô todo dia. | No Sul, 지하철.
+타다 | v | pegar, subir em (transporte) | 여기에서=여기 뻐스를=뻐스 타십시오=타다. | Pegue o ônibus aqui. | Pede 을/를: 뻐스를 타다.
+내리다 | v | descer | 우리는=우리 이 역에서=역 내립니다=내리다. | Nós descemos nesta estação.
+뻐스 | s | ônibus | 뻐스가=뻐스 옵니다=오다. | O ônibus está vindo. | No Sul se escreve 버스. O Norte usa mais consoantes tensas em empréstimos.
+무궤도전차 | s | trólebus | 무궤도전차를=무궤도전차 타고=타다 왔습니다=오다. | Vim de trólebus. | Transporte comum em Pyongyang.
+택시 | s | táxi | 택시를=택시 탑시다=타다. | Vamos pegar um táxi.
+자전거 | s | bicicleta | 오빠는=오빠 자전거를=자전거 탑니다=타다. | Meu irmão anda de bicicleta.
+비행기 | s | avião | 비행기가=비행기 두시에=시 떠납니다=떠나다. | O avião parte às duas.
+비행장 | s | aeroporto | 비행장에서=비행장 선생님을=선생 만났습니다=만나다. | Encontrei o professor no aeroporto. | No Sul, 공항.
+떠나다 | v | partir, sair | 래일 아침에=아침 떠납니다=떠나다. | Parto amanhã de manhã.
+걷다 | v | andar a pé | 나는=나 매일 많이 걷습니다=걷다. | Eu ando muito todo dia. | Antes de vogal vira 걸: 걸어갑니다.
+오른쪽 | s | direita | 오른쪽으로=오른쪽 가십시오=가다. | Vá para a direita.
+왼쪽 | s | esquerda | 식당은=식당 왼쪽에=왼쪽 있습니다=있다. | O restaurante fica à esquerda.
+앞 | s | frente | 학교앞에서=앞 기다립니다=기다리다. | Espero em frente à escola. | Vem colado ao nome: 학교앞, 역앞.
+뒤 | s | atrás; depois | 학교뒤에=뒤 식당이=식당 있습니다=있다. | Atrás da escola há um restaurante.
+멀다 | a | ser longe | 비행장은=비행장 멉니다=멀다. | O aeroporto é longe.
+가깝다 | a | ser perto | 우리 집은=집 역에서=역 가깝습니다=가깝다. | A nossa casa é perto da estação.
+공원 | s | parque | 아이들이=아이 공원에=공원 갑니다=가다. | As crianças vão ao parque.
+위생실 | s | banheiro | 위생실이=위생실 어디에=어디 있습니까=있다? | Onde fica o banheiro? | No Sul, 화장실.
+
+# Compras
+상점 | s | loja | 상점에서=상점 빵을=빵 삽니다=사다. | Compro pão na loja. | No Sul, 가게.
+사다 | v | comprar | 무엇을=무엇 사고싶습니까=사다? | O que você quer comprar?
+팔다 | v | vender | 이 상점에서는=상점 과일을=과일 팝니다=팔다. | Nesta loja vendem frutas.
+백화점 | s | loja de departamentos | 백화점은=백화점 역앞에=역 있습니다=있다. | A loja de departamentos fica em frente à estação.
+돈 | s | dinheiro | 나에게=나 돈이=돈 없습니다=없다. | Não tenho dinheiro.
+값 | s | preço | 사과값이=값 얼마입니까=얼마? | Qual é o preço da maçã?
+얼마 | p | quanto | 이것은=이것 얼마입니까=얼마? | Quanto custa isto?
+원 | n | won (moeda) | 이 빵은=빵 200원입니다=원. | Este pão custa 200 wons.
+비싸다 | a | ser caro | 이 옷은=옷 비쌉니다=비싸다. | Esta roupa é cara.
+눅다 | a | ser barato | 이 상점은=상점 값이=값 눅습니다=눅다. | Nesta loja os preços são baixos. | No Sul, 싸다.
+옷 | s | roupa | 어머니가=어머니 옷을=옷 샀습니다=사다. | Minha mãe comprou roupa.
+신발 | s | calçado | 신발이=신발 작습니다=작다. | O sapato está pequeno.
+모자 | s | chapéu, boné | 할아버지의=할아버지 모자가=모자 여기에=여기 있습니다=있다. | O chapéu do meu avô está aqui.
+가방 | s | bolsa, mochila | 가방에=가방 책이=책 두권=둘 있습니다=있다. | Há dois livros na mochila.
+기념품 | s | lembrança, suvenir | 기념품을=기념품 사고싶습니다=사다. | Quero comprar uma lembrança.
+새 | p | novo | 이것은=이것 새 가방입니다=가방. | Esta é uma bolsa nova.
+색 | s | cor | 무슨 색을=색 좋아합니까=좋아하다? | De que cor você gosta?
+붉다 | a | ser vermelho | 붉은=붉다 모자를=모자 사고싶습니다=사다. | Quero comprar um chapéu vermelho. | Soa [북따]. Antes do nome: 붉은.
+푸르다 | a | ser azul, ser verde | 푸른=푸르다 옷이=옷 좋습니다=좋다. | A roupa azul é boa. | Cobre do azul ao verde.
+희다 | a | ser branco | 흰=희다 신발을=신발 샀습니다=사다. | Comprei um sapato branco.
+다르다 | a | ser diferente, outro | 다른=다르다 색이=색 있습니까=있다? | Tem outra cor?
+필요하다 | a | ser necessário | 나에게=나 가방이=가방 필요합니다=필요하다. | Eu preciso de uma bolsa. | A coisa necessária leva 이/가.
+손전화 | s | celular | 손전화를=손전화 보십시오=보다. | Olhe o celular. | No Sul, 휴대폰 ou 핸드폰.
+
+# Clima e estações
+날씨 | s | tempo (clima) | 오늘은=오늘 날씨가=날씨 좋습니다=좋다. | Hoje o tempo está bom.
+하늘 | s | céu | 하늘이=하늘 맑습니다=맑다. | O céu está limpo.
+맑다 | a | estar limpo, claro | 래일은=래일 날씨가=날씨 맑겠습니다=맑다. | Amanhã o tempo ficará limpo. | Soa [막따].
+흐리다 | a | estar nublado | 오후에는=오후 흐리겠습니다=흐리다. | À tarde ficará nublado.
+비 | s | chuva | 지금 비가=비 옵니다=오다. | Está chovendo agora. | Em coreano a chuva "vem".
+눈 | s | neve; olho | 겨울에는=겨울 눈이=눈 많이 옵니다=오다. | No inverno neva muito.
+바람 | s | vento | 바람이=바람 붑니다=불다. | Está ventando.
+불다 | v | soprar | 매일 바람이=바람 많이 붑니다=불다. | Venta muito todo dia.
+봄 | s | primavera | 봄에는=봄 꽃이=꽃 핍니다=피다. | Na primavera as flores se abrem.
+여름 | s | verão | 여름은=여름 덥습니다=덥다. | O verão é quente.
+가을 | s | outono | 나는=나 가을을=가을 좋아합니다=좋아하다. | Eu gosto do outono.
+겨울 | s | inverno | 평양의=평양 겨울은=겨울 춥습니다=춥다. | O inverno de Pyongyang é frio.
+꽃 | s | flor | 안해에게=안해 꽃을=꽃 주었습니다=주다. | Dei flores à minha esposa.
+피다 | v | florescer, abrir | 공원에=공원 꽃이=꽃 피였습니다=피다. | As flores se abriram no parque. | Passado do Norte: 피였다. No Sul, 피었다.
+덥다 | a | fazer calor | 오늘은=오늘 매우 덥습니다=덥다. | Hoje está muito quente.
+춥다 | a | fazer frio | 방이=방 춥습니다=춥다. | O quarto está frio.
+따뜻하다 | a | ser quente, agradável | 봄은=봄 따뜻합니다=따뜻하다. | A primavera é agradável.
+시원하다 | a | ser fresco, refrescante | 바람이=바람 시원합니다=시원하다. | O vento está fresco.
+매우 | d | muito (intensidade) | 꽃이=꽃 매우 아름답습니다=아름답다. | As flores são muito bonitas.
+아름답다 | a | ser bonito | 우리 나라는=나라 아름답습니다=아름답다. | O nosso país é bonito.
+오전 | s | manhã (a.m.) | 오전 아홉시에=시 떠납니다=떠나다. | Parto às nove da manhã.
+오후 | s | tarde (p.m.) | 오후에=오후 비가=비 왔습니다=오다. | Choveu à tarde.
+밤 | s | noite; castanha | 밤에=밤 눈이=눈 왔습니다=오다. | Nevou à noite.
+
+# Escola e estudo
+공부하다 | v | estudar | 나는=나 매일 조선말을=조선말 공부합니다=공부하다. | Eu estudo coreano todo dia.
+대학 | s | universidade | 언니는=언니 대학에서=대학 배웁니다=배우다. | Minha irmã estuda na universidade.
+교실 | s | sala de aula | 교실에=교실 학생들이=학생 많이 있습니다=있다. | Há muitos alunos na sala de aula.
+단어 | s | palavra (vocabulário) | 매일 새 단어를=단어 배웁니다=배우다. | Aprendo palavras novas todo dia.
+뜻 | s | significado; vontade | 이 단어의=단어 뜻을=뜻 모릅니다=모르다. | Não sei o significado desta palavra.
+글 | s | texto, escrita | 선생님이=선생 글을=글 읽습니다=읽다. | O professor lê o texto.
+외우다 | v | decorar, memorizar | 단어를=단어 많이 외웠습니다=외우다. | Decorei muitas palavras.
+물어보다 | v | perguntar | 선생님에게=선생 물어보십시오=물어보다. | Pergunte ao professor.
+대답하다 | v | responder | 학생이=학생 조선말로=조선말 대답합니다=대답하다. | O aluno responde em coreano.
+문제 | s | questão, problema | 이 문제는=문제 쉽습니다=쉽다. | Esta questão é fácil.
+시험 | s | prova, teste | 래일 시험이=시험 있습니다=있다. | Amanhã tem prova.
+숙제 | s | lição de casa | 아이가=아이 숙제를=숙제 합니다=하다. | A criança faz a lição de casa.
+복습 | s | revisão (do que se estudou) | 지금은=지금 복습시간입니다=복습. | Agora é hora da revisão. | Soa [복쓥].
+쉽다 | a | ser fácil | 조선글은=글 쉽습니다=쉽다. | A escrita coreana é fácil. | 조선글 é o nome do alfabeto no Norte. No Sul, 한글.
+어렵다 | a | ser difícil | 시험이=시험 어려웠습니다=어렵다. | A prova foi difícil. | O ㅂ vira 우 antes de vogal.
+리해하다 | v | entender | 이 글을=글 리해합니까=리해하다? | Você entende este texto? | No Sul se escreve 이해하다.
+다시 | d | de novo, outra vez | 다시 말해주십시오=말하다. | Diga de novo, por favor.
+잊다 | v | esquecer | 나는=나 그 단어를=단어 잊었습니다=잊다. | Esqueci essa palavra.
+도서관 | s | biblioteca | 도서관에서=도서관 책을=책 읽습니다=읽다. | Leio livros na biblioteca.
+콤퓨터 | s | computador | 콤퓨터로=콤퓨터 글을=글 씁니다=쓰다. | Escrevo textos no computador. | No Sul, 컴퓨터.
+력사 | s | história | 나는=나 조선력사를=력사 배웁니다=배우다. | Estudo história da Coreia. | No Sul, 역사.
+연필 | s | lápis | 연필로=연필 씁니다=쓰다. | Escrevo a lápis.
+소학교 | s | escola primária | 아들은=아들 소학교학생입니다=소학교. | Meu filho é aluno do primário. | No Sul, 초등학교.
+
+# Trabalho
+로동자 | s | trabalhador, operário | 아버지는=아버지 로동자입니다=로동자. | Meu pai é operário. | No Sul, 노동자.
+농민 | s | camponês, agricultor | 할아버지는=할아버지 농민입니다=농민. | Meu avô é agricultor.
+의사 | s | médico | 누나는=누나 의사입니다=의사. | Minha irmã é médica.
+기자 | s | jornalista, repórter | 기자가=기자 글을=글 씁니다=쓰다. | O repórter escreve o texto.
+일군 | s | quadro, funcionário com responsabilidade | 일군들이=일군 공장에=공장 왔습니다=오다. | Os funcionários responsáveis vieram à fábrica. | Palavra frequente nas notícias. A grafia do Sul é 일꾼.
+과학자 | s | cientista | 과학자가=과학자 되고싶습니다=되다. | Quero ser cientista.
+되다 | v | tornar-se, virar | 딸이=딸 의사가=의사 되였습니다=되다. | Minha filha virou médica. | Passado do Norte: 되였다. No Sul, 되었다.
+녀성 | s | mulher | 녀성들이=녀성 공장에서=공장 일합니다=일하다. | As mulheres trabalham na fábrica. | No Sul, 여성.
+공장 | s | fábrica | 이 공장은=공장 신발을=신발 만듭니다=만들다. | Esta fábrica faz calçados.
+농장 | s | fazenda, granja | 농장에서=농장 남새를=남새 생산합니다=생산하다. | Na fazenda se produzem verduras.
+일하다 | v | trabalhar | 어디에서=어디 일합니까=일하다? | Onde você trabalha?
+만들다 | v | fazer, fabricar | 어머니가=어머니 국수를=국수 만듭니다=만들다. | Minha mãe faz macarrão.
+생산하다 | v | produzir | 여기에서는=여기 무엇을=무엇 생산합니까=생산하다? | O que se produz aqui?
+기술 | s | técnica, tecnologia | 새 기술을=기술 배웁니다=배우다. | Aprendemos uma nova técnica.
+회의 | s | reunião | 오후에=오후 회의가=회의 있습니다=있다. | À tarde há uma reunião.
+시작하다 | v | começar | 회의를=회의 시작합시다=시작하다. | Vamos começar a reunião.
+끝나다 | v | terminar | 일이=일 다섯시에=시 끝납니다=끝나다. | O trabalho termina às cinco.
+돕다 | v | ajudar | 나는=나 어머니를=어머니 돕습니다=돕다. | Eu ajudo a minha mãe. | Antes de vogal: 도와주다.
+열심히 | d | com dedicação | 학생들이=학생 열심히 공부합니다=공부하다. | Os alunos estudam com dedicação.
+바쁘다 | a | estar ocupado | 오늘은=오늘 매우 바쁩니다=바쁘다. | Hoje estou muito ocupado.
+쉬다 | v | descansar | 일요일에=일요일 집에서=집 쉽니다=쉬다. | Aos domingos descanso em casa.
+일요일 | s | domingo | 일요일에는=일요일 일이=일 없습니다=없다. | Aos domingos não há trabalho. | Os dias: 월, 화, 수, 목, 금, 토, 일 + 요일.
+
+# Saúde
+몸 | s | corpo | 몸이=몸 좋지=좋다 않습니다=않다. | Não estou me sentindo bem.
+않다 | v | não (forma negativa, depois de -지) | 오늘은=오늘 춥지=춥다 않습니다=않다. | Hoje não está frio. | Vem depois do verbo com -지. Soa [안타].
+아프다 | a | doer, estar doente | 어디가=어디 아픕니까=아프다? | Onde dói?
+머리 | s | cabeça; cabelo | 머리가=머리 아픕니다=아프다. | Estou com dor de cabeça.
+배 | s | barriga; barco; pera | 아이가=아이 배가=배 아픕니다=아프다. | A criança está com dor de barriga.
+손 | s | mão | 손이=손 매우 찹니다=차다. | Minhas mãos estão muito frias.
+차다 | a | ser frio (ao toque) | 찬물을=차다 마시지=마시다 마십시오=말다. | Não beba água gelada.
+말다 | v | não (em ordens, depois de -지) | 여기에=여기 앉지=앉다 마십시오=말다. | Não se sente aqui.
+다리 | s | perna; ponte | 많이 걸어서=걷다 다리가=다리 아픕니다=아프다. | Andei muito e minhas pernas doem.
+병원 | s | hospital | 병원에=병원 가야=가다 합니다=하다. | Preciso ir ao hospital.
+약 | s | remédio | 이 약을=약 하루에=하루 세번=셋 잡수십시오=잡수다. | Tome este remédio três vezes ao dia.
+하루 | s | um dia | 하루 쉬였습니다=쉬다. | Descansei um dia.
+잡수다 | v | comer, tomar (honorífico) | 할머니가=할머니 약을=약 잡수십니다=잡수다. | Minha avó toma o remédio.
+감기 | s | resfriado | 감기에=감기 걸렸습니다=걸리다. | Peguei um resfriado.
+걸리다 | v | pegar (doença); levar (tempo) | 두시간이=시간 걸립니다=걸리다. | Leva duas horas.
+건강 | s | saúde | 건강이=건강 어떻습니까=어떻다? | Como está a sua saúde?
+치료 | s | tratamento | 병원에서=병원 치료를=치료 받았습니다=받다. | Recebi tratamento no hospital.
+받다 | v | receber | 동무의=동무 사진을=사진 받았습니다=받다. | Recebi a sua foto.
+간호원 | s | enfermeiro | 간호원이=간호원 약을=약 주었습니다=주다. | A enfermeira me deu o remédio. | No Sul, 간호사.
+운동 | s | exercício; movimento, campanha | 나는=나 아침마다=아침 운동을=운동 합니다=하다. | Faço exercício todas as manhãs. | Nas notícias costuma ser "movimento" político ou de massas.
+이제 | d | agora, a partir de agora | 이제 집에=집 갑시다=가다. | Agora vamos para casa.
+인차 | d | logo, em seguida | 의사가=의사 인차 옵니다=오다. | O médico já vem. | No Sul, 곧 ou 금방.
+천천히 | d | devagar | 천천히 말해주십시오=말하다. | Fale devagar, por favor.
+
+# Viagem
+려행 | s | viagem | 여름에=여름 려행을=려행 갑니다=가다. | No verão vou viajar. | No Sul, 여행.
+바다 | s | mar | 바다가=바다 푸릅니다=푸르다. | O mar é azul.
+바다가 | s | beira-mar, praia | 아이들이=아이 바다가에서=바다가 놉니다=놀다. | As crianças brincam na praia. | No Sul se escreve 바닷가. Soa [바다까].
+산 | s | montanha | 산에=산 꽃이=꽃 피였습니다=피다. | As flores se abriram na montanha.
+강 | s | rio | 강앞에=강 호텔이=호텔 있습니다=있다. | Em frente ao rio há um hotel.
+호텔 | s | hotel | 우리 호텔은=호텔 바다가에=바다가 있습니다=있다. | O nosso hotel fica à beira-mar.
+온천 | s | águas termais | 온천은=온천 건강에=건강 좋습니다=좋다. | As águas termais fazem bem à saúde.
+휴양소 | s | casa de repouso, colônia de férias | 온포휴양소에서=휴양소 쉬였습니다=쉬다. | Descansei na casa de repouso de Onpho. | É o cenário de aulas da Voice of Korea.
+근로자 | s | trabalhador (em geral) | 근로자들이=근로자 휴양소에서=휴양소 쉽니다=쉬다. | Os trabalhadores descansam na casa de repouso. | Soa [글로자].
+해안 | s | costa, litoral | 이 해안은=해안 매우 아름답습니다=아름답다. | Este litoral é muito bonito.
+관광 | s | turismo | 우리는=우리 원산에=원산 관광을=관광 갑니다=가다. | Vamos a Wonsan a turismo.
+지구 | s | zona, distrito; Terra | 갈마해안관광지구는=지구 원산에=원산 있습니다=있다. | A Zona Turística Costeira de Kalma fica em Wonsan.
+손님 | s | visitante, cliente, hóspede | 손님들이=손님 많이 왔습니다=오다. | Vieram muitos visitantes.
+봉사원 | s | atendente | 봉사원이=봉사원 방을=방 안내합니다=안내하다. | A atendente mostra o quarto. | No Sul, 종업원.
+안내하다 | v | guiar, mostrar o caminho | 손님을=손님 안내하십시오=안내하다. | Acompanhe o visitante.
+봉사 | s | serviço, atendimento | 이 식당은=식당 봉사가=봉사 좋습니다=좋다. | Este restaurante tem bom atendimento. | No Sul quer dizer "trabalho voluntário".
+물놀이장 | s | parque aquático | 물놀이장은=물놀이장 여름에=여름 좋습니다=좋다. | O parque aquático é bom no verão.
+헤염치다 | v | nadar | 나는=나 바다에서=바다 헤염칩니다=헤염치다. | Eu nado no mar. | No Sul, 헤엄치다 ou 수영하다.
+놀다 | v | brincar, divertir-se | 일요일에=일요일 공원에서=공원 놀았습니다=놀다. | No domingo nos divertimos no parque.
+즐겁다 | a | ser alegre, divertido | 려행이=려행 매우 즐거웠습니다=즐겁다. | A viagem foi muito divertida.
+유명하다 | a | ser famoso | 이 온천은=온천 유명합니다=유명하다. | Estas águas termais são famosas.
+구경하다 | v | passear olhando, visitar | 우리는=우리 평양의=평양 거리를=거리 구경하였습니다=구경하다. | Passeamos pelas ruas de Pyongyang.
+찍다 | v | tirar (foto) | 여기에서=여기 사진을=사진 찍읍시다=찍다. | Vamos tirar uma foto aqui.
+
+# Notícias 1: instituições e acontecimentos
+통신 | s | agência de notícias; comunicação | 조선중앙통신이=통신 소식을=소식 보냈다=보내다. | A KCNA enviou a notícia. | 조선중앙통신 (Agência Central de Notícias da Coreia) é o nome coreano da KCNA.
+소식 | s | notícia | 신문에서=신문 새 소식을=소식 보았다=보다. | Vi uma nova notícia no jornal.
+인민 | s | povo | 인민들이=인민 공연을=공연 보았다=보다. | O povo assistiu à apresentação.
+공연 | s | apresentação, espetáculo | 저녁에=저녁 공연이=공연 진행되였다=진행되다. | À noite foi realizada a apresentação.
+진행되다 | v | ser realizado, ocorrer | 회의가=회의 평양에서=평양 진행되였다=진행되다. | A reunião foi realizada em Pyongyang.
+진행하다 | v | realizar, conduzir | 공장에서=공장 회의를=회의 진행하였다=진행하다. | Realizaram uma reunião na fábrica. | É o verbo mais típico de manchete.
+조선민주주의인민공화국 | s | República Popular Democrática da Coreia | 조선민주주의인민공화국 정부대표단이=대표단 떠났다=떠나다. | A delegação do governo da República Popular Democrática da Coreia partiu.
+정부 | s | governo | 정부는=정부 새 계획을=계획 발표하였다=발표하다. | O governo anunciou um novo plano.
+계획 | s | plano | 공장에서=공장 올해 계획을=계획 수행하였다=수행하다. | A fábrica cumpriu o plano deste ano.
+올해 | s | este ano | 올해에=올해 학교를=학교 건설하였다=건설하다. | Neste ano construíram a escola.
+수행하다 | v | cumprir, executar | 로동자들이=로동자 계획을=계획 수행한다=수행하다. | Os operários cumprem o plano.
+당 | s | partido | 당회의가=당 진행되였다=진행되다. | Foi realizada a reunião do partido. | Sozinho, nas notícias, 당 é o Partido do Trabalho da Coreia.
+로동당 | s | Partido do Trabalho | 조선로동당=로동당 중앙위원회=위원회 전원회의 진행=진행하다. | Realizada a reunião plenária do Comitê Central do Partido do Trabalho da Coreia. | Manchetes terminam no nome, sem 하다.
+위원회 | s | comitê | 위원회에서=위원회 담화를=담화 발표하였다=발표하다. | O comitê publicou uma declaração.
+전원회의 | s | reunião plenária | 전원회의가=전원회의 시작되였다=시작하다. | Começou a reunião plenária.
+외무성 | s | Ministério das Relações Exteriores | 외무성 대변인 담화 발표=발표하다. | Porta-voz do Ministério das Relações Exteriores divulga declaração. | 성 é "ministério". No Sul, 외교부.
+대변인 | s | porta-voz | 대변인이=대변인 기자들에게=기자 대답하였다=대답하다. | O porta-voz respondeu aos jornalistas.
+담화 | s | declaração (oficial) | 담화의=담화 뜻이=뜻 무엇입니까=무엇? | Qual é o sentido da declaração?
+대표단 | s | delegação | 중국대표단이=대표단 평양에=평양 도착하였다=도착하다. | A delegação da China chegou a Pyongyang.
+도착하다 | v | chegar | 비행기가=비행기 비행장에=비행장 도착하였다=도착하다. | O avião chegou ao aeroporto.
+발표하다 | v | publicar, anunciar | 신문에=신문 글을=글 발표하였다=발표하다. | Publicou um texto no jornal.
+보내다 | v | enviar | 꽃을=꽃 보내시였다=보내다. | Enviou flores. | 보내시였다 tem o -시- de respeito, comum quando o sujeito é um dirigente.
+참가하다 | v | participar | 일군들이=일군 회의에=회의 참가하였다=참가하다. | Os funcionários participaram da reunião. | Pede -에: 회의에 참가하다.
+건설하다 | v | construir | 인민들이=인민 새 거리를=거리 건설한다=건설하다. | O povo constrói uma nova avenida.
+준공식 | s | cerimônia de inauguração (fim de obra) | 호텔 준공식 진행=진행하다. | Realizada a cerimônia de inauguração do hotel.
+
+# Notícias 2: estilo de KCNA e Rodong Sinmun
+국가 | s | Estado, país | 당과=당 국가의=국가 일군들이=일군 참가하였다=참가하다. | Participaram quadros do partido e do Estado.
+경애하다 | v | respeitar e estimar | 경애하는=경애하다 동지께서=동지 공장을=공장 현지지도하시였다=현지지도. | O respeitado camarada fez uma visita de orientação à fábrica. | 경애하는 é um título fixo, posto antes do nome de um dirigente.
+위대하다 | a | ser grande, grandioso | 인민은=인민 위대하다. | O povo é grande. | Nas notícias aparece como título fixo: 위대한 + cargo + nome.
+령도자 | s | líder, dirigente | 위대한=위대하다 령도자의=령도자 사진. | Foto do grande líder. | No Sul se escreve 영도자. Faz parte de títulos fixos nas notícias.
+현지지도 | s | orientação no local (visita de inspeção) | 현지지도소식이=현지지도 신문에=신문 발표되였다=발표하다. | A notícia da visita de orientação saiu no jornal.
+사회주의 | s | socialismo | 사회주의에=사회주의 대하여=대하다 말하였다=말하다. | Falou sobre o socialismo.
+혁명 | s | revolução | 학생들이=학생 혁명력사를=혁명 배운다=배우다. | Os alunos estudam a história da revolução.
+대하다 | v | tratar de, dizer respeito a | 조선력사에=력사 대한=대하다 책입니다=책. | É um livro sobre a história da Coreia. | Use -에 대하여 (sobre) e -에 대한 + nome.
+경제 | s | economia | 신문에서=신문 경제소식을=경제 읽었다=읽다. | Li notícias de economia no jornal.
+지방 | s | região, interior, província | 지방에=지방 새 공장을=공장 건설한다=건설하다. | Constroem novas fábricas no interior.
+발전 | s | desenvolvimento | 지방발전에=발전 대한=대하다 글을=글 발표하였다=발표하다. | Publicou um texto sobre o desenvolvimento regional. | Soa [발쩐].
+성과 | s | resultado, êxito | 농장에서=농장 큰=크다 성과를=성과 이룩하였다=이룩하다. | A fazenda obteve um grande resultado.
+이룩하다 | v | alcançar, conquistar | 과학자들이=과학자 새 성과를=성과 이룩하였다=이룩하다. | Os cientistas alcançaram novos resultados.
+종합 | s | conjunto, complexo, integrado | 남새종합가공공장=종합 준공식 진행=진행하다. | Realizada a inauguração do complexo de processamento de verduras.
+전람회 | s | exposição | 평양에서=평양 사진전람회=전람회 진행=진행하다. | Realizada exposição de fotos em Pyongyang. | Soa [절람회].
+대회 | s | congresso, grande reunião; competição | 대회에=대회 많은=많다 사람들이=사람 참가하였다=참가하다. | Muitas pessoas participaram do congresso.
+많다 | a | ser muito, numeroso | 할=하다 일이=일 많다. | Há muito trabalho a fazer. | Soa [만타].
+기념하다 | v | comemorar | 공장창립=창립 20돐을=돐 기념하여=기념하다 공연을=공연 하였다=하다. | Fizeram uma apresentação em comemoração aos 20 anos da fábrica.
+창립 | s | fundação | 우리 대학은=대학 올해에=올해 창립 70돐입니다=돐. | A nossa universidade completa neste ano 70 anos de fundação. | Soa [창닙].
+돐 | n | aniversário, anos completos (de um evento) | 올해는=올해 공장창립=창립 10돐이=돐 되는=되다 해입니다=해. | Este é o ano do 10º aniversário da fundação da fábrica. | Soa [돌]. O Sul aboliu esta grafia e usa 돌 ou 주년.
+해 | s | ano; sol | 새해에=해 다시 만납시다=만나다. | Vamos nos ver de novo no ano novo.
+즈음하다 | v | ser por ocasião de | 창립 10돐에=돐 즈음하여=즈음하다 회의를=회의 진행하였다=진행하다. | Realizaram uma reunião por ocasião do 10º aniversário da fundação. | Quase sempre na forma -에 즈음하여.
+친선 | s | amizade (entre países) | 두=둘 나라사이의=나라 친선에=친선 대하여=대하다 말하였다=말하다. | Falou sobre a amizade entre os dois países.
+협조 | s | cooperação | 친선 및 협조에=협조 관한=관하다 조약. | Tratado de amizade e cooperação.
+관하다 | v | referir-se a, ser sobre | 경제에=경제 관한=관하다 조약을=조약 발표하였다=발표하다. | Divulgaram o tratado sobre economia.
+및 | d | e, bem como (escrito) | 당 및 국가일군들이=국가 참가하였다=참가하다. | Participaram quadros do partido e do Estado. | Só na escrita formal. Na fala use 과/와.
+조약 | s | tratado | 두=둘 나라가=나라 조약을=조약 발표하였다=발표하다. | Os dois países divulgaram o tratado.
+성대히 | d | com grande solenidade | 준공식이=준공식 성대히 진행되였다=진행되다. | A cerimônia de inauguração foi realizada com grande solenidade. | Advérbio típico de manchetes de festa. Em cerimônias de luto se usa 엄숙히.
+강화하다 | v | fortalecer, reforçar | 두=둘 나라의=나라 친선을=친선 강화한다=강화하다. | Fortalecem a amizade entre os dois países.
+
+# Notícias 3: as palavras mais frequentes da KCNA
+위하다 | v | ser para, ser em favor de | 인민을=인민 위한=위하다 병원입니다=병원. | É um hospital para o povo. | 위하여 é "para, a fim de"; 위한 vem antes de um nome.
+가장 | d | o mais (superlativo) | 이 산이=산 가장 아름답습니다=아름답다. | Esta montanha é a mais bonita.
+모든 | p | todos os, todas as | 모든 학생이=학생 열심히 공부합니다=공부하다. | Todos os alunos estudam com afinco. | Vem antes do nome. Sozinho, use 모두.
+전체 | s | o todo, a totalidade | 전체 인민이=인민 기념합니다=기념하다. | Todo o povo comemora.
+더욱 | d | ainda mais | 날씨가=날씨 더욱 춥습니다=춥다. | O tempo está ainda mais frio.
+높이 | d | alto, a grande altura | 비행기가=비행기 하늘 높이 떠났습니다=떠나다. | O avião partiu alto pelo céu.
+조국 | s | pátria | 우리는=우리 조국을=조국 사랑합니다=사랑하다. | Nós amamos a pátria.
+사상 | s | pensamento, ideologia | 책에서=책 사상을=사상 배웁니다=배우다. | Aprendem-se ideias nos livros. | Em 사상 처음, quer dizer "na história".
+생활 | s | vida (do dia a dia) | 인민의=인민 생활이=생활 좋습니다=좋다. | A vida do povo é boa.
+시대 | s | época, era | 새 시대가=시대 시작되였습니다=시작하다. | Começou uma nova era.
+업적 | s | feitos, realizações | 위대한=위대하다 업적을=업적 기념합니다=기념하다. | Comemoram-se grandes feitos.
+제품 | s | produto | 공장에서=공장 새 제품을=제품 생산합니다=생산하다. | A fábrica produz novos produtos.
+비롯하다 | v | incluir como primeiro exemplo, a começar por | 선생을=선생 비롯한=비롯하다 많은=많다 사람이=사람 왔습니다=오다. | Veio muita gente, a começar pelo professor. | Nas notícias, ...을 비롯한 abre uma lista.
+총비서 | s | secretário-geral | 총비서가=총비서 공장을=공장 현지지도하였습니다=현지지도. | O secretário-geral deu orientação no local em uma fábrica.
+장군 | s | general | 장군이=장군 도착하였습니다=도착하다. | O general chegou. | Com 님, é forma de respeito.
+중앙위원회 | s | comitê central | 당 중앙위원회가=중앙위원회 발표하였습니다=발표하다. | O comitê central do partido anunciou.
+더불어 | d | junto com, ao lado de | 인민과=인민 더불어 일합니다=일하다. | Trabalha junto com o povo. | Pede 와/과 antes.
+불멸 | s | imortalidade; imortal | 불멸의=불멸 업적입니다=업적. | São feitos imortais. | Muito comum no estilo oficial.
+숭고하다 | a | ser sublime, nobre | 숭고한=숭고하다 뜻입니다=뜻. | É um propósito nobre.
+고귀하다 | a | ser precioso, nobre | 고귀한=고귀하다 성과입니다=성과. | É um resultado precioso.
