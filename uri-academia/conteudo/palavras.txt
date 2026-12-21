@@ -3404,3 +3404,547 @@
 공통 | s | comum a todos | 공통의=공통 목표입니다=목표. | É a meta comum.
 부분적 | s | parcial | 부분적인=부분적 문제입니다=문제. | É um problema parcial.
 
+# Matemática 1
+함수 | s | função | 이 함수의=함수 그라프를=그라프 그리십시오=그리다. | Desenhe o gráfico desta função.
+방정식 | s | equação | 방정식을=방정식 풉니다=풀다. | Resolvo a equação.
+련립방정식 | s | sistema de equações | 련립방정식은=련립방정식 어렵습니다=어렵다. | Sistema de equações é difícil.
+안같기식 | s | inequação | 안같기식을=안같기식 풉니다=풀다. | Resolvo a inequação. | No Sul, 부등식.
+같기식 | s | igualdade (expressão) | 두 같기식을=같기식 비교합니다=비교하다. | Comparo as duas igualdades. | No Sul, 등식.
+반경 | s | raio (do círculo) | 원의=원 반경을=반경 잽니다=재다. | Meço o raio do círculo. | No Sul, 반지름.
+선분 | s | segmento de reta | 선분의=선분 길이를=길이 구하십시오=구하다. | Calcule o comprimento do segmento.
+정점 | s | vértice | 삼각형에는=삼각형 정점이=정점 셋 있습니다=있다. | O triângulo tem três vértices. | No Sul, 꼭짓점.
+삼각형 | s | triângulo | 삼각형을=삼각형 그립니다=그리다. | Desenho um triângulo.
+사각형 | s | quadrilátero | 사각형의=사각형 면적을=면적 구합니다=구하다. | Calculo a área do quadrilátero.
+대각선 | s | diagonal | 대각선을=대각선 긋습니다=긋다. | Traço a diagonal.
+원둘레 | s | circunferência | 원둘레의=원둘레 길이를=길이 구합니다=구하다. | Calculo o comprimento da circunferência.
+평행 | s | paralelo (geometria) | 두 직선은=직선 평행입니다=평행. | As duas retas são paralelas.
+직각 | s | ângulo reto | 이 각은=각 직각입니다=직각. | Este ângulo é reto.
+수직 | s | perpendicular, vertical | 두 선은=선 수직입니다=수직. | As duas linhas são perpendiculares.
+수평 | s | horizontal | 선이=선 수평입니다=수평. | A linha é horizontal.
+접선 | s | tangente (reta) | 원의=원 접선을=접선 긋습니다=긋다. | Traço a tangente ao círculo.
+명제 | s | proposição | 이 명제는=명제 옳습니다=옳다. | Esta proposição é verdadeira.
+증명 | s | demonstração | 증명을=증명 씁니다=쓰다. | Escrevo a demonstração.
+확률 | s | probabilidade | 확률을=확률 계산합니다=계산하다. | Calculo a probabilidade.
+분수 | s | fração; chafariz | 분수를=분수 배웁니다=배우다. | Aprendo frações.
+분모 | s | denominador | 분모는=분모 0이=령 아닙니다=아니다. | O denominador não é zero.
+령 | s | zero; ordem; espírito | 령도=령 수자입니다=수자. | Zero é um número. | Também se diz 공.
+옹근수 | s | número inteiro | 옹근수를=옹근수 씁니다=쓰다. | Escrevo números inteiros. | No Sul, 정수.
+자연수 | s | número natural | 하나는=하나 자연수입니다=자연수. | 1 é um número natural.
+소수 | s | número primo; decimal; minoria | 일곱은=일곱 소수입니다=소수. | 7 é um número primo.
+짝수 | s | número par | 2는=늘다 짝수입니다=짝수. | 2 é par.
+홀수 | s | número ímpar | 셋은=셋 홀수입니다=홀수. | 3 é ímpar.
+
+# Matemática 2
+약수 | s | divisor | 6의=의하다 약수를=약수 찾으십시오=찾다. | Ache os divisores de 6.
+배수 | s | múltiplo | 열은=열 다섯의=다섯 배수입니다=배수. | 10 é múltiplo de 5.
+제곱 | s | quadrado (potência) | 3의=의하다 제곱은=제곱 9입니다=제곱. | O quadrado de 3 é 9.
+변수 | s | variável | 변수를=변수 정합니다=정하다. | Defino a variável.
+상수 | s | constante | 이 값은=값 상수입니다=상수. | Este valor é constante.
+최대값 | s | valor máximo | 최대값을=최대값 찾습니다=찾다. | Procuro o valor máximo.
+최소값 | s | valor mínimo | 최소값을=최소값 찾습니다=찾다. | Procuro o valor mínimo.
+절대값 | s | valor absoluto | 절대값을=절대값 구합니다=구하다. | Calculo o valor absoluto.
+근사값 | s | valor aproximado | 근사값을=근사값 씁니다=쓰다. | Escrevo o valor aproximado.
+자리표 | s | coordenada | 점의=점 자리표를=자리표 씁니다=쓰다. | Escrevo a coordenada do ponto. | No Sul, 좌표.
+원점 | s | origem (gráfico) | 원점에서=원점 시작합니다=시작하다. | Começa na origem.
+원기둥 | s | cilindro | 원기둥의=원기둥 체적을=체적 구합니다=구하다. | Calculo o volume do cilindro.
+원뿔 | s | cone | 원뿔의=원뿔 면적을=면적 구합니다=구하다. | Calculo a área do cone.
+각기둥 | s | prisma | 각기둥을=각기둥 만듭니다=만들다. | Faço um prisma.
+다각형 | s | polígono | 다각형의=다각형 각을=각 셉니다=세다. | Conto os ângulos do polígono.
+타원 | s | elipse | 타원을=타원 그립니다=그리다. | Desenho uma elipse.
+포물선 | s | parábola | 공은=공 포물선을=포물선 그립니다=그리다. | A bola descreve uma parábola.
+대칭 | s | simetria | 그림이=그림 대칭입니다=대칭. | A figura é simétrica.
+비례하다 | v | ser proporcional | 힘은=힘 질량에=질량 비례합니다=비례하다. | A força é proporcional à massa.
+더하기 | s | adição, mais | 더하기를=더하기 배웁니다=배우다. | Aprendo a somar.
+빼기 | s | subtração, menos | 빼기는=빼기 쉽습니다=쉽다. | Subtrair é fácil.
+곱하기 | s | multiplicação, vezes | 곱하기를=곱하기 외웁니다=외우다. | Decoro a tabuada.
+나누기 | s | divisão | 나누기 문제입니다=문제. | É um problema de divisão.
+괄호 | s | parênteses | 괄호를=괄호 엽니다=열다. | Abro parênteses.
+통계 | s | estatística | 통계 자료를=자료 봅니다=보다. | Vejo os dados estatísticos.
+도함수 | s | derivada | 도함수를=도함수 구합니다=구하다. | Calculo a derivada.
+적분 | s | integral | 적분을=적분 배웁니다=배우다. | Estudo integral.
+로그 | s | logaritmo | 로그 함수입니다=함수. | É uma função logarítmica.
+
+# Física 1
+가속도 | s | aceleração | 가속도를=가속도 계산합니다=계산하다. | Calculo a aceleração.
+운동량 | s | quantidade de movimento | 운동량을=운동량 구합니다=구하다. | Calculo a quantidade de movimento.
+관성 | s | inércia | 관성의=관성 법칙입니다=법칙. | É a lei da inércia.
+마찰 | s | atrito | 마찰이=마찰 큽니다=크다. | O atrito é grande.
+마찰력 | s | força de atrito | 마찰력이=마찰력 작용합니다=작용하다. | Atua a força de atrito.
+밀도 | s | densidade | 물의=물 밀도는=밀도 1입니다=하나. | A densidade da água é 1.
+뜰힘 | s | empuxo | 배는=배 뜰힘으로=뜰힘 뜹니다=뜨다. | O barco flutua pelo empuxo. | No Sul, 부력.
+뜨다 | v | flutuar; nascer (sol); abrir (olhos) | 나무가=나무 물에=물 뜹니다=뜨다. | A madeira flutua na água.
+튐힘 | s | força elástica | 용수철의=용수철 튐힘입니다=튐힘. | É a força elástica da mola. | No Sul, 탄성력.
+용수철 | s | mola | 용수철이=용수철 늘어납니다=늘어나다. | A mola se estica.
+늘어나다 | v | esticar, aumentar | 고무줄이=고무줄 늘어납니다=늘어나다. | O elástico estica.
+고무줄 | s | elástico | 고무줄로=고무줄 묶습니다=묶다. | Amarro com elástico.
+지레 | s | alavanca | 지레로=지레 돌을=돌 듭니다=들다. | Levanto a pedra com a alavanca.
+도르래 | s | roldana | 도르래로=도르래 짐을=짐 올립니다=올리다. | Subo a carga com a roldana.
+경사면 | s | plano inclinado | 경사면에서=경사면 공이=공 굴러갑니다=굴러가다. | A bola rola no plano inclinado.
+굴러가다 | v | rolar | 공이=공 굴러갑니다=굴러가다. | A bola rola.
+열량 | s | quantidade de calor | 음식의=음식 열량이=열량 높습니다=높다. | A comida é muito calórica.
+비열 | s | calor específico | 물의=물 비열은=비열 큽니다=크다. | O calor específico da água é grande.
+증발 | s | evaporação | 물의=물 증발이=증발 빠릅니다=빠르다. | A água evapora rápido.
+끓음점 | s | ponto de ebulição | 물의=물 끓음점은=끓음점 100도입니다=도. | O ponto de ebulição da água é 100 graus. | No Sul, 끓는점.
+녹음점 | s | ponto de fusão | 얼음의=얼음 녹음점은=녹음점 0도입니다=도. | O ponto de fusão do gelo é 0 grau. | No Sul, 녹는점.
+녹다 | v | derreter | 눈이=눈 녹습니다=녹다. | A neve derrete.
+얼다 | v | congelar | 물이=물 얼었습니다=얼다. | A água congelou.
+기압 | s | pressão atmosférica | 기압이=기압 낮습니다=낮다. | A pressão atmosférica está baixa.
+진동 | s | vibração | 진동이=진동 느껴집니다=느끼다. | Sente-se a vibração.
+주파수 | s | frequência | 주파수를=주파수 맞춥니다=맞추다. | Sintonizo a frequência.
+파동 | s | onda (física) | 소리는=소리 파동입니다=파동. | O som é uma onda.
+렌즈 | s | lente | 렌즈로=렌즈 빛을=빛 모읍니다=모으다. | Concentro a luz com a lente.
+
+# Física 2
+반사 | s | reflexo, reflexão | 빛의=빛 반사를=반사 봅니다=보다. | Vejo a reflexão da luz.
+굴절 | s | refração | 빛의=빛 굴절입니다=굴절. | É a refração da luz.
+자석 | s | ímã | 자석이=자석 쇠를=쇠 끌어당깁니다=끌어당기다. | O ímã atrai o ferro.
+끌어당기다 | v | atrair, puxar para si | 지구가=지구 물체를=물체 끌어당깁니다=끌어당기다. | A Terra atrai os corpos.
+만유인력 | s | gravitação universal | 뉴톤은=뉴톤 만유인력을=만유인력 발견했습니다=발견하다. | Newton descobriu a gravitação universal.
+뉴톤 | s | Newton (pessoa, unidade) | 뉴톤은=뉴톤 과학자입니다=과학자. | Newton é cientista.
+회로 | s | circuito | 전기 회로를=회로 만듭니다=만들다. | Monto um circuito elétrico.
+전원 | s | fonte de energia | 전원을=전원 켭니다=켜다. | Ligo a fonte.
+전지 | s | pilha, bateria | 전지를=전지 바꿉니다=바꾸다. | Troco a pilha.
+축전지 | s | acumulador, bateria de carro | 축전지를=축전지 충전합니다=충전하다. | Carrego a bateria.
+충전하다 | v | carregar (bateria) | 손전화를=손전화 충전합니다=충전하다. | Carrego o celular.
+전압계 | s | voltímetro | 전압계로=전압계 잽니다=재다. | Meço com o voltímetro.
+전류계 | s | amperímetro | 전류계를=전류계 봅니다=보다. | Olho o amperímetro.
+도체 | s | condutor | 쇠는=쇠 도체입니다=도체. | O ferro é condutor.
+반도체 | s | semicondutor | 반도체를=반도체 연구합니다=연구하다. | Pesquiso semicondutores.
+직렬 | s | em série (circuito) | 전지를=전지 직렬로=직렬 련결합니다=련결하다. | Ligo as pilhas em série.
+병렬 | s | em paralelo (circuito) | 전등을=전등 병렬로=병렬 련결합니다=련결하다. | Ligo as lâmpadas em paralelo.
+전자석 | s | eletroímã | 전자석을=전자석 만듭니다=만들다. | Faço um eletroímã.
+변압기 | s | transformador | 변압기가=변압기 고장났습니다=고장나다. | O transformador quebrou.
+고장나다 | v | enguiçar, quebrar (máquina) | 텔레비죤이=텔레비죤 고장났습니다=고장나다. | A televisão quebrou.
+원자력 | s | energia nuclear | 원자력 발전소입니다=발전소. | É uma usina nuclear.
+피스톤 | s | pistão | 피스톤이=피스톤 움직입니다=움직이다. | O pistão se move.
+측정값 | s | valor medido | 측정값을=측정값 기록합니다=기록하다. | Registro o valor medido.
+눈금 | s | graduação, marca de escala | 눈금을=눈금 읽습니다=읽다. | Leio a escala.
+천문학 | s | astronomia | 천문학을=천문학 배웁니다=배우다. | Estudo astronomia.
+망원경 | s | telescópio | 망원경으로=망원경 별을=별 봅니다=보다. | Vejo as estrelas com o telescópio.
+태양계 | s | sistema solar | 태양계에는=태양계 행성이=행성 여덟개=개 있습니다=있다. | O sistema solar tem oito planetas.
+
+# Química 1
+화학식 | s | fórmula química | 물의=물 화학식을=화학식 씁니다=쓰다. | Escrevo a fórmula da água.
+화합물 | s | composto químico | 물은=물 화합물입니다=화합물. | A água é um composto.
+혼합물 | s | mistura | 공기는=공기 혼합물입니다=혼합물. | O ar é uma mistura.
+용액 | s | solução (química) | 소금 용액을=용액 만듭니다=만들다. | Faço uma solução salina.
+수용액 | s | solução aquosa | 설탕의=사탕가루 수용액입니다=수용액. | É uma solução aquosa de açúcar.
+용해되다 | v | dissolver-se | 소금이=소금 물에=물 용해됩니다=용해되다. | O sal se dissolve na água.
+농도 | s | concentração | 용액의=용액 농도가=농도 높습니다=높다. | A concentração da solução é alta.
+시험관 | s | tubo de ensaio | 시험관에=시험관 물을=물 넣습니다=넣다. | Ponho água no tubo de ensaio.
+비커 | s | béquer | 비커로=비커 물을=물 잽니다=재다. | Meço água com o béquer.
+가열하다 | v | aquecer | 시험관을=시험관 가열합니다=가열하다. | Aqueço o tubo de ensaio.
+식히다 | v | esfriar (algo) | 국을=국 식힙니다=식히다. | Esfrio a sopa.
+이온 | s | íon | 이온이=이온 생깁니다=생기다. | Formam-se íons.
+염기 | s | base (química) | 염기는=염기 미끈합니다=미끈하다. | A base é escorregadia.
+미끈하다 | a | ser liso, escorregadio | 얼음이=얼음 미끈합니다=미끈하다. | O gelo é escorregadio.
+염산 | s | ácido clorídrico | 염산은=염산 위험합니다=위험하다. | O ácido clorídrico é perigoso.
+류산 | s | ácido sulfúrico | 류산을=류산 조심하십시오=조심하다. | Cuidado com o ácido sulfúrico. | No Sul, 황산.
+조심하다 | v | tomar cuidado | 길을=길 조심하십시오=조심하다. | Cuidado no caminho.
+질산 | s | ácido nítrico | 질산은=질산 강한=강하다 산입니다=산. | O ácido nítrico é um ácido forte.
+질소 | s | nitrogênio | 공기의=공기 대부분은=대부분 질소입니다=질소. | A maior parte do ar é nitrogênio.
+이산화탄소 | s | dióxido de carbono | 식물은=식물 이산화탄소를=이산화탄소 흡수합니다=흡수하다. | As plantas absorvem dióxido de carbono.
+일산화탄소 | s | monóxido de carbono | 일산화탄소는=일산화탄소 독합니다=독하다. | O monóxido de carbono é venenoso.
+독하다 | a | ser venenoso, forte | 약이=약 독합니다=독하다. | O remédio é forte.
+류황 | s | enxofre | 류황 냄새가=냄새 납니다=나다. | Há cheiro de enxofre. | No Sul, 황.
+아연 | s | zinco | 아연은=아연 금속입니다=금속. | O zinco é um metal.
+동 | s | cobre; leste; bairro | 동은=동 전기를=전기 잘 통합니다=통하다. | O cobre conduz bem a eletricidade.
+금 | s | ouro | 금은=금 비쌉니다=비싸다. | O ouro é caro.
+알루미니움 | s | alumínio | 알루미니움은=알루미니움 가볍습니다=가볍다. | O alumínio é leve. | No Sul, 알루미늄.
+나트리움 | s | sódio | 나트리움은=나트리움 원소입니다=원소. | O sódio é um elemento. | No Sul, 나트륨.
+
+# Química 2
+칼시움 | s | cálcio | 뼈에는=뼈 칼시움이=칼시움 있습니다=있다. | Os ossos têm cálcio. | No Sul, 칼슘.
+마그네시움 | s | magnésio | 마그네시움이=마그네시움 탑니다=타다. | O magnésio queima. | No Sul, 마그네슘.
+수은 | s | mercúrio (metal) | 온도계에=온도계 수은이=수은 있습니다=있다. | Há mercúrio no termômetro.
+합금 | s | liga metálica | 강철은=강철 합금입니다=합금. | O aço é uma liga.
+비금속 | s | não metal | 탄소는=탄소 비금속입니다=비금속. | O carbono é um não metal.
+산화되다 | v | oxidar-se | 쇠가=쇠 산화됩니다=산화되다. | O ferro oxida.
+녹 | s | ferrugem | 쇠에=쇠 녹이=녹 쓸었습니다=쓸다. | O ferro enferrujou.
+쓸다 | v | varrer; (ferrugem) formar-se | 방을=방 씁니다=쓸다. | Varro o quarto.
+연소 | s | combustão | 연소에는=연소 산소가=산소 필요합니다=필요하다. | A combustão precisa de oxigênio.
+반응하다 | v | reagir | 산과=산 염기가=염기 반응합니다=반응하다. | Ácido e base reagem.
+촉매 | s | catalisador | 촉매를=촉매 넣습니다=넣다. | Coloco o catalisador.
+침전물 | s | precipitado, sedimento | 침전물이=침전물 생겼습니다=생기다. | Formou-se um precipitado.
+알콜 | s | álcool | 알콜은=알콜 잘 탑니다=타다. | O álcool queima bem. | No Sul, 알코올.
+휘발유 | s | gasolina | 차에=차 휘발유를=휘발유 넣습니다=넣다. | Ponho gasolina no carro.
+디젤유 | s | óleo diesel | 디젤유로=디젤유 갑니다=가다. | Funciona a diesel.
+원유 | s | petróleo bruto | 원유를=원유 정제합니다=정제하다. | Refinam o petróleo bruto.
+정제하다 | v | refinar, purificar | 소금을=소금 정제합니다=정제하다. | Refinam o sal.
+섬유 | s | fibra | 섬유로=섬유 옷을=옷 만듭니다=만들다. | Fazem roupa de fibra.
+비날론 | s | vinalon (fibra nacional) | 비날론은=비날론 조선의=조선 섬유입니다=섬유. | O vinalon é a fibra coreana. | Fibra sintética desenvolvida na RPDC, símbolo do 주체 na indústria.
+암모니아 | s | amônia | 암모니아 냄새가=냄새 납니다=나다. | Há cheiro de amônia.
+원자량 | s | massa atômica | 원자량을=원자량 찾습니다=찾다. | Procuro a massa atômica.
+주기표 | s | tabela periódica | 주기표를=주기표 외웁니다=외우다. | Decoro a tabela periódica.
+전자층 | s | camada eletrônica | 전자층을=전자층 그립니다=그리다. | Desenho as camadas eletrônicas.
+용광로 | s | alto-forno | 용광로에서=용광로 쇠물이=쇠물 나옵니다=나오다. | Do alto-forno sai ferro fundido.
+쇠물 | s | ferro fundido (líquido) | 쇠물이=쇠물 뜨겁습니다=뜨겁다. | O ferro fundido está quente.
+석회석 | s | calcário | 석회석으로=석회석 세멘트를=세멘트 만듭니다=만들다. | Faz-se cimento com calcário.
+무연탄 | s | antracito | 무연탄을=무연탄 캡니다=캐다. | Extraem antracito.
+
+# Biologia e agricultura 1
+세포막 | s | membrana celular | 세포막은=세포막 얇습니다=얇다. | A membrana celular é fina.
+유전자 | s | gene | 유전자를=유전자 연구합니다=연구하다. | Pesquisam genes.
+유전 | s | hereditariedade | 유전의=유전 법칙을=법칙 배웁니다=배우다. | Aprendo as leis da hereditariedade.
+빛합성 | s | fotossíntese | 식물은=식물 빛합성을=빛합성 합니다=하다. | As plantas fazem fotossíntese. | No Sul, 광합성.
+엽록소 | s | clorofila | 잎에는=잎 엽록소가=엽록소 있습니다=있다. | As folhas têm clorofila.
+효소 | s | enzima | 효소가=효소 작용합니다=작용하다. | A enzima atua.
+호르몬 | s | hormônio | 호르몬이=호르몬 분비됩니다=분비되다. | Secreta-se hormônio.
+분비되다 | v | ser secretado | 침이=침 분비됩니다=분비되다. | Secreta-se saliva.
+침 | s | saliva; agulha de acupuntura | 침을=침 삼킵니다=삼키다. | Engulo a saliva.
+힘살 | s | músculo | 힘살이=힘살 강합니다=강하다. | Os músculos são fortes. | No Sul, 근육.
+신경 | s | nervo | 신경이=신경 예민합니다=예민하다. | Os nervos estão sensíveis.
+예민하다 | a | ser sensível | 귀가=귀 예민합니다=예민하다. | O ouvido é sensível.
+페 | s | pulmão | 페로=페 숨을=숨 쉽니다=쉬다. | Respira-se com os pulmões. | No Sul, 폐.
+위 | s | estômago; acima | 위가=위 아픕니다=아프다. | O estômago dói.
+콩팥 | s | rim | 콩팥은=콩팥 피를=피 깨끗이=깨끗하다 합니다=하다. | O rim limpa o sangue.
+간 | s | fígado | 간이=간 중요합니다=중요하다. | O fígado é importante.
+피알 | s | glóbulo do sangue | 붉은피알과=피알 흰피알이=피알 있습니다=있다. | Há glóbulos vermelhos e brancos. | 붉은피알 = hemácia; 흰피알 = leucócito.
+면역 | s | imunidade | 면역이=면역 약해졌습니다=약해지다. | A imunidade enfraqueceu.
+약해지다 | v | enfraquecer | 몸이=몸 약해졌습니다=약해지다. | O corpo enfraqueceu.
+항체 | s | anticorpo | 항체가=항체 생겼습니다=생기다. | Formaram-se anticorpos.
+전염병 | s | doença contagiosa | 전염병을=전염병 막습니다=막다. | Combatem a epidemia.
+소화 | s | digestão | 소화가=소화 잘 됩니다=되다. | A digestão vai bem.
+영양물질 | s | nutriente | 영양물질을=영양물질 흡수합니다=흡수하다. | Absorvem nutrientes.
+생태계 | s | ecossistema | 생태계를=생태계 보호합니다=보호하다. | Protegem o ecossistema.
+먹이사슬 | s | cadeia alimentar | 먹이사슬을=먹이사슬 그립니다=그리다. | Desenho a cadeia alimentar.
+번식하다 | v | reproduzir-se | 세균이=세균 번식합니다=번식하다. | As bactérias se reproduzem.
+알 | s | ovo; grão | 알이=알 큽니다=크다. | O ovo é grande.
+
+# Biologia e agricultura 2
+낳다 | v | dar à luz, botar (ovo) | 닭이=닭 알을=알 낳습니다=낳다. | A galinha bota ovos.
+암컷 | s | fêmea | 암컷이=암컷 알을=알 낳습니다=낳다. | A fêmea põe ovos.
+수컷 | s | macho | 수컷은=수컷 큽니다=크다. | O macho é grande.
+줄기 | s | caule, tronco | 줄기가=줄기 굵습니다=굵다. | O caule é grosso.
+이삭 | s | espiga | 벼 이삭이=이삭 여물었습니다=여물다. | As espigas de arroz amadureceram.
+여물다 | v | amadurecer (grão) | 곡식이=곡식 여뭅니다=여물다. | O grão amadurece.
+버섯 | s | cogumelo | 산에서=산 버섯을=버섯 땁니다=따다. | Colho cogumelos na montanha.
+따다 | v | colher, apanhar | 사과를=사과 땁니다=따다. | Colho maçãs.
+꿀벌 | s | abelha (de mel) | 꿀벌이=꿀벌 꽃에=꽃 옵니다=오다. | A abelha vem à flor.
+꿀 | s | mel | 꿀이=꿀 답니다=달다. | O mel é doce.
+달다 | a | ser doce | 사과가=사과 답니다=달다. | A maçã é doce.
+짜다 | a | ser salgado | 국이=국 짭니다=짜다. | A sopa está salgada.
+맵다 | a | ser picante | 고추가=고추 맵습니다=맵다. | A pimenta é picante.
+고추 | s | pimenta | 고추가=고추 붉습니다=붉다. | A pimenta é vermelha.
+도마도 | s | tomate | 도마도가=도마도 익었습니다=익다. | O tomate amadureceu. | No Sul, 토마토.
+가두배추 | s | repolho | 가두배추를=가두배추 심습니다=심다. | Planto repolho. | No Sul, 양배추.
+강냉이밭 | s | milharal | 강냉이밭이=강냉이밭 넓습니다=넓다. | O milharal é extenso.
+병해충 | s | pragas e doenças | 병해충을=병해충 막습니다=막다. | Combatem as pragas.
+농사짓다 | v | cultivar a terra | 아버지는=아버지 농사짓습니다=농사짓다. | Meu pai cultiva a terra.
+밭갈이 | s | aração | 봄에=봄 밭갈이를=밭갈이 합니다=하다. | Na primavera aram o campo.
+씨뿌리기 | s | semeadura | 씨뿌리기를=씨뿌리기 시작했습니다=시작하다. | Começou a semeadura.
+물주기 | s | rega | 물주기가=물주기 중요합니다=중요하다. | A rega é importante.
+양어 | s | piscicultura | 양어장에서=양어 물고기를=물고기 기릅니다=기르다. | Criam peixes no viveiro.
+축산 | s | pecuária | 축산을=축산 발전시킵니다=발전시키다. | Desenvolvem a pecuária.
+발전시키다 | v | desenvolver (algo) | 공업을=공업 발전시킵니다=발전시키다. | Desenvolvem a indústria.
+산불 | s | incêndio florestal | 산불을=산불 막읍시다=막다. | Previnamos incêndios florestais.
+나무심기 | s | plantio de árvores | 봄에=봄 나무심기를=나무심기 합니다=하다. | Na primavera plantam árvores.
+
+# Geografia 1
+지형 | s | relevo | 지형이=지형 복잡합니다=복잡하다. | O relevo é complicado.
+고원 | s | planalto | 백두고원은=고원 높습니다=높다. | O planalto de Paektu é alto.
+평야 | s | planície | 평야에서=평야 벼를=벼 심습니다=심다. | Planta-se arroz na planície.
+산줄기 | s | cordilheira | 산줄기가=산줄기 깁니다=길다. | A cordilheira é longa.
+반도 | s | península | 조선은=조선 반도입니다=반도. | A Coreia é uma península.
+해안선 | s | litoral | 해안선이=해안선 복잡합니다=복잡하다. | O litoral é recortado.
+상류 | s | curso superior (rio) | 강의 상류입니다=상류. | É o alto curso do rio.
+하류 | s | curso inferior (rio) | 강의 하류는=하류 넓습니다=넓다. | O baixo curso do rio é largo.
+지류 | s | afluente | 대동강의=대동강 지류입니다=지류. | É um afluente do Taedong.
+강수량 | s | precipitação, chuva acumulada | 강수량이=강수량 많습니다=많다. | A precipitação é alta.
+기후대 | s | zona climática | 열대 기후대입니다=기후대. | É zona climática tropical.
+열대 | s | trópicos, tropical | 열대 지방은=지방 덥습니다=덥다. | As regiões tropicais são quentes.
+적도 | s | equador | 적도는=적도 덥습니다=덥다. | O equador é quente.
+위도 | s | latitude | 위도를=위도 찾습니다=찾다. | Procuro a latitude.
+경도 | s | longitude | 경도를=경도 읽습니다=읽다. | Leio a longitude.
+북반구 | s | hemisfério norte | 조선은=조선 북반구에=북반구 있습니다=있다. | A Coreia fica no hemisfério norte.
+남반구 | s | hemisfério sul | 브라질은=브라질 남반구에=남반구 있습니다=있다. | O Brasil fica no hemisfério sul.
+화산 | s | vulcão | 백두산은=백두산 화산입니다=화산. | O Paektu é um vulcão.
+용암 | s | lava | 용암이=용암 흘렀습니다=흐르다. | A lava escorreu.
+지층 | s | camada geológica | 지층에서=지층 화석이=화석 나왔습니다=나오다. | Saíram fósseis da camada.
+화석 | s | fóssil | 화석을=화석 발견했습니다=발견하다. | Descobriram um fóssil.
+지하수 | s | água subterrânea | 지하수를=지하수 퍼올립니다=퍼올리다. | Bombeiam água subterrânea.
+퍼올리다 | v | bombear, tirar para cima | 물을=물 퍼올립니다=퍼올리다. | Tiro água.
+사막 | s | deserto | 사막은=사막 건조합니다=건조하다. | O deserto é seco.
+빙하 | s | geleira | 빙하가=빙하 녹습니다=녹다. | A geleira derrete.
+해류 | s | corrente marítima | 따뜻한=따뜻하다 해류가=해류 흐릅니다=흐르다. | Corre uma corrente quente.
+지하자원 | s | recursos minerais | 지하자원이=지하자원 많습니다=많다. | Há muitos recursos minerais.
+매장되다 | v | estar jazendo (minério) | 석탄이=석탄 매장되여있습니다=매장되다. | Há carvão no subsolo.
+천연가스 | s | gás natural | 천연가스를=천연가스 수입합니다=수입하다. | Importam gás natural.
+
+# Geografia 2
+축척 | s | escala (mapa) | 지도의=지도 축척을=축척 봅니다=보다. | Vejo a escala do mapa.
+등고선 | s | curva de nível | 등고선을=등고선 읽습니다=읽다. | Leio as curvas de nível.
+대양 | s | oceano | 대양은=대양 넓습니다=넓다. | O oceano é vasto.
+대서양 | s | oceano Atlântico | 브라질은=브라질 대서양에=대서양 있습니다=있다. | O Brasil é banhado pelo Atlântico.
+인디아양 | s | oceano Índico | 인디아양은=인디아양 따뜻합니다=따뜻하다. | O Índico é quente. | No Sul, 인도양.
+지중해 | s | mar Mediterrâneo | 지중해는=지중해 푸릅니다=푸르다. | O Mediterrâneo é azul.
+남극 | s | Polo Sul, Antártida | 남극은=남극 춥습니다=춥다. | A Antártida é fria.
+북극 | s | Polo Norte, Ártico | 북극에는=북극 곰이=곰 있습니다=있다. | No Ártico há ursos.
+조선동해 | s | mar do Leste da Coreia | 조선동해는=조선동해 깊습니다=깊다. | O mar do Leste é fundo.
+조선서해 | s | mar do Oeste da Coreia | 조선서해에=조선서해 섬이=섬 많습니다=많다. | No mar do Oeste há muitas ilhas.
+간석지 | s | terra de maré (aterro) | 간석지를=간석지 개간합니다=개간하다. | Recuperam terras de maré.
+개간하다 | v | desbravar terra para cultivo | 땅을=땅 개간합니다=개간하다. | Desbravam a terra.
+남아메리카 | s | América do Sul | 브라질은=브라질 남아메리카에=남아메리카 있습니다=있다. | O Brasil fica na América do Sul.
+북아메리카 | s | América do Norte | 카나다는=카나다 북아메리카에=북아메리카 있습니다=있다. | O Canadá fica na América do Norte.
+카나다 | s | Canadá | 카나다는=카나다 큽니다=크다. | O Canadá é grande. | No Sul, 캐나다.
+메히꼬 | s | México | 메히꼬에=메히꼬 갔습니다=가다. | Fui ao México. | No Sul, 멕시코.
+에짚트 | s | Egito | 에짚트의=에짚트 피라미드입니다=피라미드. | São as pirâmides do Egito. | No Sul, 이집트.
+피라미드 | s | pirâmide | 피라미드는=피라미드 높습니다=높다. | A pirâmide é alta.
+자강도 | s | província de Jagang | 자강도는=자강도 산이=산 많습니다=많다. | Jagang tem muitas montanhas.
+평안남도 | s | província de Phyŏngan do Sul | 평안남도에=평안남도 갑니다=가다. | Vou a Phyŏngan do Sul.
+함경북도 | s | província de Hamgyŏng do Norte | 함경북도는=함경북도 춥습니다=춥다. | Hamgyŏng do Norte é fria.
+황해남도 | s | província de Hwanghae do Sul | 황해남도는=황해남도 곡창입니다=곡창. | Hwanghae do Sul é celeiro.
+곡창 | s | celeiro | 이 벌은=벌 나라의=나라 곡창입니다=곡창. | Esta planície é o celeiro do país.
+칠보산 | s | monte Chilbo | 칠보산은=칠보산 아름답습니다=아름답다. | O monte Chilbo é lindo.
+구월산 | s | monte Kuwŏl | 구월산에=구월산 올랐습니다=오르다. | Subi o monte Kuwŏl.
+락동강 | s | rio Nakdong | 락동강은=락동강 남쪽에=남쪽 있습니다=있다. | O rio Nakdong fica no sul.
+한강 | s | rio Han | 한강은=한강 서울을=서울 흐릅니다=흐르다. | O rio Han corre por Seul.
+제주도 | s | ilha de Jeju | 제주도는=제주도 섬입니다=섬. | Jeju é uma ilha.
+
+# História 1
+력사적사실 | s | fato histórico | 력사적사실을=력사적사실 배웁니다=배우다. | Aprendo fatos históricos.
+원시사회 | s | sociedade primitiva | 원시사회를=원시사회 배웁니다=배우다. | Estudo a sociedade primitiva.
+노예소유자 | s | senhor de escravos | 노예소유자는=노예소유자 노예를=노예 착취했습니다=착취하다. | Os senhores de escravos exploravam os escravos.
+봉건국가 | s | Estado feudal | 고려는=고려 봉건국가였습니다=봉건국가. | Koryŏ era um Estado feudal.
+봉건통치배 | s | dominadores feudais | 봉건통치배가=봉건통치배 백성을=백성 착취했습니다=착취하다. | Os dominadores feudais exploravam o povo.
+왕조 | s | dinastia | 리조 왕조가=왕조 망했습니다=망하다. | A dinastia Ri caiu.
+리조 | s | dinastia Ri (Joseon) | 리조 시기의=시기 그림입니다=그림. | É uma pintura da época Ri. | No Sul, 조선 왕조.
+왕건 | s | Wang Kŏn, fundador de Koryŏ | 왕건은=왕건 고려를=고려 세웠습니다=세우다. | Wang Kŏn fundou Koryŏ.
+리성계 | s | Ri Sŏng Gye | 리성계는=리성계 왕이=왕 되였습니다=되다. | Ri Sŏng Gye virou rei. | No Sul, 이성계.
+리순신 | s | almirante Ri Sun Sin | 리순신은=리순신 왜적을=왜적 물리쳤습니다=물리치다. | Ri Sun Sin repeliu os piratas japoneses. | No Sul, 이순신.
+거북선 | s | navio-tartaruga | 거북선은=거북선 유명합니다=유명하다. | O navio-tartaruga é famoso.
+왜적 | s | inimigo japonês (histórico) | 왜적이=왜적 쳐들어왔습니다=쳐들어오다. | O inimigo japonês invadiu.
+쳐들어오다 | v | invadir (atacando) | 적이=적 쳐들어왔습니다=쳐들어오다. | O inimigo invadiu.
+의병 | s | exército de voluntários | 의병이=의병 일어났습니다=일어나다. | Ergueu-se um exército de voluntários.
+농민군 | s | exército camponês | 농민군이=농민군 싸웠습니다=싸우다. | O exército camponês lutou.
+금속활자 | s | tipos móveis de metal | 금속활자를=금속활자 만들었습니다=만들다. | Fizeram tipos móveis de metal.
+안중근 | s | An Jung Gŭn (patriota) | 안중근은=안중근 애국자입니다=애국자. | An Jung Gŭn é patriota.
+조선인민혁명군 | s | Exército Revolucionário Popular da Coreia | 조선인민혁명군은=조선인민혁명군 일제와=일제 싸웠습니다=싸우다. | O Exército Revolucionário Popular lutou contra o Japão.
+밀영 | s | acampamento secreto | 백두산밀영을=밀영 참관합니다=참관하다. | Visito o acampamento secreto do Paektu.
+해방되다 | v | ser libertado | 나라가=나라 해방되였습니다=해방되다. | O país foi libertado.
+토지개혁 | s | reforma agrária | 토지개혁을=토지개혁 했습니다=하다. | Fizeram a reforma agrária.
+조국해방전쟁 | s | Guerra de Libertação da Pátria | 조국해방전쟁은=조국해방전쟁 1950년에=년 시작되였습니다=시작되다. | A Guerra de Libertação começou em 1950. | É o nome na RPDC da Guerra da Coreia.
+정전협정 | s | acordo de armistício | 정전협정을=정전협정 맺었습니다=맺다. | Firmaram o armistício.
+전후복구 | s | reconstrução do pós-guerra | 전후복구 건설을=건설 했습니다=하다. | Fizeram a reconstrução do pós-guerra.
+
+# História 2
+천리마운동 | s | Movimento Chollima | 천리마운동이=천리마운동 벌어졌습니다=벌어지다. | Desenrolou-se o Movimento Chollima.
+세계대전 | s | guerra mundial | 두차례의=차례 세계대전이=세계대전 있었습니다=있다. | Houve duas guerras mundiais.
+파쑈 | s | fascismo, fascista | 파쑈를=파쑈 반대합니다=반대하다. | Opõem-se ao fascismo. | No Sul, 파쇼.
+레닌 | s | Lênin | 레닌은=레닌 혁명가입니다=혁명가. | Lênin é revolucionário.
+식민지통치 | s | dominação colonial | 식민지통치를=식민지통치 끝냈습니다=끝내다. | Puseram fim à dominação colonial.
+청나라 | s | dinastia Qing | 청나라는=청나라 중국에=중국 있었습니다=있다. | A dinastia Qing ficava na China.
+당나라 | s | dinastia Tang | 당나라가=당나라 쳐들어왔습니다=쳐들어오다. | A dinastia Tang invadiu.
+수나라 | s | dinastia Sui | 고구려는=고구려 수나라를=수나라 이겼습니다=이기다. | Koguryŏ venceu a dinastia Sui.
+을지문덕 | s | Ŭlji Mun Dŏk, general de Koguryŏ | 을지문덕은=을지문덕 수나라를=수나라 물리쳤습니다=물리치다. | Ŭlji Mun Dŏk repeliu os Sui.
+연개소문 | s | Yŏn Kae So Mun, general de Koguryŏ | 연개소문은=연개소문 장수였습니다=장수. | Yŏn Kae So Mun era general.
+유물 | s | relíquia, artefato | 유물을=유물 발굴했습니다=발굴하다. | Escavaram artefatos.
+발굴하다 | v | escavar, descobrir | 유적을=유적 발굴합니다=발굴하다. | Escavam o sítio.
+유적 | s | sítio histórico | 고구려 유적입니다=유적. | É um sítio de Koguryŏ.
+고분 | s | túmulo antigo | 고분에=고분 벽화가=벽화 있습니다=있다. | No túmulo antigo há pinturas murais.
+벽화 | s | pintura mural | 고구려 벽화는=벽화 아름답습니다=아름답다. | As pinturas murais de Koguryŏ são lindas.
+문화유산 | s | patrimônio cultural | 문화유산을=문화유산 보존합니다=보존하다. | Preservam o patrimônio cultural.
+성 | s | castelo, fortaleza; sobrenome | 성을=성 쌓았습니다=쌓다. | Ergueram uma fortaleza.
+봉화 | s | fogo de sinalização | 산에서=산 봉화를=봉화 올렸습니다=올리다. | Acenderam o fogo de sinal na montanha.
+벼슬 | s | cargo público antigo | 벼슬을=벼슬 받았습니다=받다. | Recebeu um cargo.
+세금 | s | imposto | 세금이=세금 무거웠습니다=무겁다. | Os impostos eram pesados.
+지식인 | s | intelectual | 지식인이=지식인 많습니다=많다. | Há muitos intelectuais.
+신분 | s | condição social | 신분이=신분 낮았습니다=낮다. | A condição social era baixa.
+불교 | s | budismo | 불교가=불교 들어왔습니다=들어오다. | O budismo chegou.
+절 | s | templo budista; reverência | 산에=산 절이=절 있습니다=있다. | Há um templo na montanha.
+
+# Informática 1
+콤퓨터망 | s | rede de computadores | 콤퓨터망에=콤퓨터망 련결합니다=련결하다. | Conecto à rede.
+인터네트 | s | internet | 인터네트로=인터네트 자료를=자료 찾습니다=찾다. | Procuro dados na internet. | No Sul, 인터넷.
+화상 | s | imagem (digital) | 화상을=화상 엽니다=열다. | Abro a imagem.
+동화상 | s | vídeo, imagem em movimento | 동화상을=동화상 봅니다=보다. | Vejo o vídeo. | No Sul, 동영상.
+지령 | s | comando (de programa) | 지령을=지령 입력합니다=입력하다. | Digito o comando.
+사용자 | s | usuário | 사용자 이름을=이름 씁니다=쓰다. | Escrevo o nome de usuário.
+암호 | s | senha | 암호를=암호 잊었습니다=잊다. | Esqueci a senha.
+서류철 | s | pasta (arquivos) | 서류철을=서류철 만듭니다=만들다. | Crio uma pasta. | No Sul, 폴더.
+등록부 | s | diretório | 등록부를=등록부 엽니다=열다. | Abro o diretório.
+대화칸 | s | caixa de diálogo | 대화칸이=대화칸 나타났습니다=나타나다. | Apareceu uma caixa de diálogo.
+도구띠 | s | barra de ferramentas | 도구띠에서=도구띠 고릅니다=고르다. | Escolho na barra de ferramentas.
+두번찰칵하다 | v | clicar duas vezes | 아이콘을=아이콘 두번찰칵합니다=두번찰칵하다. | Clico duas vezes no ícone. | No Sul, 더블클릭하다.
+아이콘 | s | ícone | 아이콘을=아이콘 누릅니다=누르다. | Aperto o ícone.
+끌기하다 | v | arrastar (mouse) | 파일을=파일 끌기합니다=끌기하다. | Arrasto o arquivo. | No Sul, 드래그하다.
+문자렬 | s | cadeia de caracteres | 문자렬을=문자렬 입력합니다=입력하다. | Insiro a cadeia de caracteres.
+자료기지 | s | banco de dados | 자료기지를=자료기지 만듭니다=만들다. | Crio um banco de dados. | No Sul, 데이터베이스.
+알고리듬 | s | algoritmo | 알고리듬을=알고리듬 설계합니다=설계하다. | Projeto o algoritmo. | No Sul, 알고리즘.
+코드 | s | código | 코드를=코드 씁니다=쓰다. | Escrevo o código.
+오유 | s | erro | 오유가=오유 생겼습니다=생기다. | Ocorreu um erro. | No Sul, 오류.
+
+# Informática 2
+기억기 | s | memória (dispositivo) | 기억기가=기억기 부족합니다=부족하다. | Falta memória. | No Sul, 메모리.
+디스크 | s | disco | 디스크에=디스크 저장합니다=저장하다. | Salvo no disco.
+하드웨어 | s | hardware | 하드웨어를=하드웨어 바꿉니다=바꾸다. | Troco o hardware.
+쏘프트웨어 | s | software | 쏘프트웨어를=쏘프트웨어 개발합니다=개발하다. | Desenvolvem software. | No Sul, 소프트웨어.
+응용프로그람 | s | aplicativo | 응용프로그람을=응용프로그람 설치합니다=설치하다. | Instalo o aplicativo.
+인쇄기 | s | impressora | 인쇄기로=인쇄기 출력합니다=출력하다. | Imprimo na impressora.
+해상도 | s | resolução (imagem) | 해상도가=해상도 높습니다=높다. | A resolução é alta.
+서체 | s | fonte (tipográfica) | 서체를=서체 바꿉니다=바꾸다. | Troco a fonte.
+단락 | s | parágrafo | 단락을=단락 나눕니다=나누다. | Divido o parágrafo.
+검색하다 | v | buscar (na internet) | 이름을=이름 검색합니다=검색하다. | Busco o nome.
+열람하다 | v | consultar, ler (arquivos) | 자료를=자료 열람합니다=열람하다. | Consulto os dados.
+초기화하다 | v | reiniciar, formatar | 기계를=기계 초기화합니다=초기화하다. | Reinicio a máquina.
+연산 | s | operação (cálculo) | 연산이=연산 빠릅니다=빠르다. | O cálculo é rápido.
+정보산업 | s | indústria da informação | 정보산업을=정보산업 발전시킵니다=발전시키다. | Desenvolvem a indústria da informação.
+다매체 | s | multimídia | 다매체 작품을=작품 만듭니다=만들다. | Faço uma obra multimídia.
+렬 | s | fila; coluna (tabela) | 표의=표 렬을=렬 셉니다=세다. | Conto as colunas da tabela.
+행 | s | linha (tabela, texto) | 다음 행으로=행 갑니다=가다. | Vou para a próxima linha.
+표 | s | tabela; bilhete; marca | 표를=표 만듭니다=만들다. | Faço uma tabela.
+
+# Máquinas e ofícios 1
+내연기관 | s | motor de combustão interna | 자동차는=자동차 내연기관으로=내연기관 갑니다=가다. | O carro anda com motor de combustão.
+디젤기관 | s | motor a diesel | 뜨락또르는=뜨락또르 디젤기관입니다=디젤기관. | O trator tem motor a diesel.
+기통 | s | cilindro (motor) | 기통이=기통 넷 있습니다=있다. | Há quatro cilindros.
+치차 | s | engrenagem | 치차가=치차 맞물립니다=맞물리다. | As engrenagens se encaixam. | No Sul, 톱니바퀴.
+맞물리다 | v | engrenar, encaixar | 두 치차가=치차 맞물립니다=맞물리다. | As duas engrenagens engrenam.
+축 | s | eixo | 바퀴의=바퀴 축이=축 굵습니다=굵다. | O eixo da roda é grosso.
+변속기 | s | câmbio (marchas) | 변속기를=변속기 고칩니다=고치다. | Conserto o câmbio.
+제동기 | s | freio | 제동기를=제동기 밟습니다=밟다. | Piso no freio. | No Sul, 브레이크.
+크라치 | s | embreagem | 크라치를=크라치 밟습니다=밟다. | Piso na embreagem. | No Sul, 클러치.
+윤활유 | s | lubrificante | 윤활유를=윤활유 넣습니다=넣다. | Ponho lubrificante.
+연료통 | s | tanque de combustível | 연료통이=연료통 비였습니다=비다. | O tanque está vazio.
+시동하다 | v | dar partida | 기관을=기관 시동합니다=시동하다. | Dou partida no motor.
+정비하다 | v | fazer manutenção | 자동차를=자동차 정비합니다=정비하다. | Fazem a manutenção do carro.
+공구 | s | ferramentas | 공구를=공구 정리합니다=정리하다. | Arrumo as ferramentas.
+공작기계 | s | máquina-ferramenta | 공작기계를=공작기계 생산합니다=생산하다. | Produzem máquinas-ferramenta.
+선반 | s | torno (máquina); prateleira | 선반으로=선반 쇠를=쇠 깎습니다=깎다. | Desbasto o metal no torno.
+깎다 | v | cortar, aparar; descascar | 연필을=연필 깎습니다=깎다. | Aponto o lápis.
+드릴 | s | furadeira | 드릴로=드릴 구멍을=구멍 뚫습니다=뚫다. | Faço furo com a furadeira.
+용접 | s | solda | 용접을=용접 배웁니다=배우다. | Aprendo solda.
+용접하다 | v | soldar | 철판을=철판 용접합니다=용접하다. | Soldo as chapas.
+
+# Máquinas e ofícios 2
+납땜하다 | v | soldar com estanho | 전기줄을=전기줄 납땜합니다=납땜하다. | Soldo os fios.
+전기줄 | s | fio elétrico | 전기줄이=전기줄 끊어졌습니다=끊어지다. | O fio arrebentou.
+끊어지다 | v | romper-se | 줄이=줄 끊어졌습니다=끊어지다. | A corda arrebentou.
+베아링 | s | rolamento | 베아링을=베아링 바꿉니다=바꾸다. | Troco o rolamento. | No Sul, 베어링.
+볼트 | s | parafuso com porca; volt | 볼트를=볼트 조입니다=조이다. | Aperto o parafuso.
+조이다 | v | apertar (parafuso) | 나사를=나사 조입니다=조이다. | Aperto o parafuso.
+갱도 | s | galeria de mina | 갱도가=갱도 깊습니다=깊다. | A galeria é profunda.
+채굴하다 | v | extrair (minério) | 석탄을=석탄 채굴합니다=채굴하다. | Extraem carvão.
+발파 | s | detonação | 발파를=발파 준비합니다=준비하다. | Preparam a detonação.
+굴착기 | s | escavadeira | 굴착기로=굴착기 땅을=땅 팝니다=파다. | Cavam com a escavadeira.
+기중기 | s | guindaste | 기중기가=기중기 짐을=짐 듭니다=들다. | O guindaste ergue a carga.
+선박 | s | navio, embarcação | 선박을=선박 건조합니다=건조하다. | Constroem navios.
+재봉기 | s | máquina de costura | 재봉기로=재봉기 옷을=옷 짓습니다=짓다. | Faço roupa na máquina de costura.
+옷감 | s | tecido | 옷감이=옷감 곱습니다=곱다. | O tecido é bonito.
+바느질 | s | costura (à mão) | 어머니가=어머니 바느질을=바느질 합니다=하다. | Minha mãe costura.
+뜨개질 | s | tricô | 할머니는=할머니 뜨개질을=뜨개질 합니다=하다. | A avó faz tricô.
+운전법 | s | técnica de direção | 운전법을=운전법 배웁니다=배우다. | Aprendo a dirigir.
+교통규칙 | s | regras de trânsito | 교통규칙을=교통규칙 지킵시다=지키다. | Respeitemos as regras de trânsito.
+신호등 | s | semáforo | 신호등이=신호등 붉습니다=붉다. | O semáforo está vermelho.
+
+# Música e arte 1
+가요 | s | canção popular | 이 가요를=가요 압니까=알다? | Conhece esta canção?
+가사 | s | letra de canção | 가사를=가사 외웁니다=외우다. | Decoro a letra.
+선률 | s | melodia | 선률이=선률 아름답습니다=아름답다. | A melodia é bonita. | No Sul, 선율.
+박자 | s | compasso, ritmo | 박자를=박자 맞춥니다=맞추다. | Acompanho o ritmo.
+장단 | s | ritmo tradicional | 장단에=장단 맞추어=맞추다 춤을=춤 춥니다=추다. | Danço no ritmo tradicional.
+음표 | s | nota musical (símbolo) | 음표를=음표 읽습니다=읽다. | Leio as notas.
+악보 | s | partitura | 악보를=악보 봅니다=보다. | Olho a partitura.
+다루다 | v | manejar, lidar com | 기계를=기계 잘 다룹니다=다루다. | Maneja bem a máquina.
+손풍금 | s | acordeão | 손풍금을=손풍금 탑니다=타다. | Toco acordeão. | No Sul, 아코디언.
+피아노 | s | piano | 피아노를=피아노 칩니다=치다. | Toco piano.
+바이올린 | s | violino | 바이올린을=바이올린 켭니다=켜다. | Toco violino.
+합창 | s | coro, canto coral | 학생들이=학생 합창을=합창 합니다=하다. | Os alunos cantam em coro.
+독창 | s | canto solo | 독창을=독창 들었습니다=들다. | Ouvi um solo.
+중창 | s | canto em grupo pequeno | 녀성 중창입니다=중창. | É um conjunto vocal feminino.
+관현악 | s | música orquestral | 관현악을=관현악 듣습니다=듣다. | Ouço música orquestral.
+
+# Música e arte 2
+연주하다 | v | tocar (instrumento), executar | 노래를=노래 연주합니다=연주하다. | Tocam a canção.
+지휘자 | s | maestro | 지휘자가=지휘자 손을=손 듭니다=들다. | O maestro ergue a mão.
+무용 | s | dança (arte) | 무용을=무용 배웁니다=배우다. | Aprendo dança.
+아리랑 | s | Arirang | 아리랑을=아리랑 부릅니다=부르다. | Cantam Arirang.
+조선화 | s | pintura coreana (tinta) | 조선화는=조선화 먹으로=먹 그립니다=그리다. | A pintura coreana se faz com tinta nanquim.
+먹 | s | tinta nanquim | 먹으로=먹 글을=글 씁니다=쓰다. | Escrevo com tinta nanquim.
+유화 | s | pintura a óleo | 유화를=유화 그립니다=그리다. | Pinto a óleo.
+수채화 | s | aquarela | 수채화가=수채화 맑습니다=맑다. | A aquarela é límpida.
+연필화 | s | desenho a lápis | 연필화를=연필화 그립니다=그리다. | Faço desenho a lápis.
+명암 | s | claro-escuro, sombreado | 명암을=명암 줍니다=주다. | Dou o sombreado.
+구도 | s | composição (imagem) | 그림의=그림 구도가=구도 좋습니다=좋다. | A composição do quadro é boa.
+원근 | s | perspectiva | 그림에=그림 원근이=원근 있습니다=있다. | O quadro tem perspectiva.
+붓글씨 | s | caligrafia a pincel | 붓글씨를=붓글씨 씁니다=쓰다. | Faço caligrafia a pincel.
+수예 | s | bordado, artesanato têxtil | 수예 작품을=작품 만듭니다=만들다. | Faço trabalhos de bordado.
+공예 | s | artesanato | 공예품을=공예 팝니다=팔다. | Vendo artesanato.
+
+# Céu e espaço 1
+항성 | s | estrela (astronomia) | 태양은=태양 항성입니다=항성. | O Sol é uma estrela.
+자전 | s | rotação (de astro) | 지구의=지구 자전으로=자전 밤과=밤 낮이=낮 생깁니다=생기다. | A rotação da Terra faz dia e noite.
+공전 | s | translação | 지구의=지구 공전을=공전 배웁니다=배우다. | Estudo a translação da Terra.
+공전하다 | v | girar em órbita | 달이=달 지구를=지구 공전합니다=공전하다. | A Lua orbita a Terra.
+은하 | s | galáxia | 은하에는=은하 별이=별 많습니다=많다. | A galáxia tem muitas estrelas.
+은하수 | s | Via Láctea | 밤에=밤 은하수가=은하수 보입니다=보이다. | Vê-se a Via Láctea no céu noturno.
+별자리 | s | constelação | 별자리를=별자리 찾습니다=찾다. | Procuro as constelações.
+일식 | s | eclipse solar | 일식을=일식 보았습니다=보다. | Vi um eclipse solar.
+월식 | s | eclipse lunar | 오늘 월식이=월식 있습니다=있다. | Hoje há eclipse lunar.
+혜성 | s | cometa | 혜성이=혜성 나타났습니다=나타나다. | Apareceu um cometa.
+
+# Céu e espaço 2
+운석 | s | meteorito | 운석이=운석 떨어졌습니다=떨어지다. | Caiu um meteorito.
+화성 | s | Marte | 화성은=화성 붉습니다=붉다. | Marte é vermelho.
+금성 | s | Vênus | 금성은=금성 밝습니다=밝다. | Vênus é brilhante.
+목성 | s | Júpiter | 목성은=목성 큽니다=크다. | Júpiter é grande.
+토성 | s | Saturno | 토성은=토성 아름답습니다=아름답다. | Saturno é bonito.
+광년 | s | ano-luz | 별은=별 몇 광년 떨어져=떨어지다 있습니다=있다. | A estrela fica a alguns anos-luz.
+천문대 | s | observatório | 천문대에서=천문대 별을=별 관측합니다=관측하다. | Observam estrelas no observatório.
+관측하다 | v | observar (cientificamente) | 날씨를=날씨 관측합니다=관측하다. | Observam o tempo.
+대기 | s | atmosfera; espera | 지구에는=지구 대기가=대기 있습니다=있다. | A Terra tem atmosfera.
+
+# Termos de aula de ciências 1
+밑면 | s | base (de sólido) | 원기둥의=원기둥 밑면은=밑면 원입니다=원. | A base do cilindro é um círculo.
+옆면 | s | face lateral | 상자의=상자 옆면을=옆면 칠합니다=칠하다. | Pinto a lateral da caixa.
+칠하다 | v | pintar (superfície) | 벽을=벽 칠합니다=칠하다. | Pinto a parede.
+모서리 | s | aresta, canto | 책상 모서리가=모서리 뾰족합니다=뾰족하다. | O canto da mesa é pontudo.
+겉면적 | s | área da superfície | 상자의=상자 겉면적을=겉면적 구합니다=구하다. | Calculo a área da superfície da caixa.
+자름면 | s | seção (corte) | 원기둥의=원기둥 자름면은=자름면 원입니다=원. | A seção do cilindro é um círculo. | No Sul, 단면.
+끝점 | s | extremidade, ponto final | 선분의=선분 끝점을=끝점 찍습니다=찍다. | Marco a extremidade do segmento.
+사귀다 | v | cruzar-se (retas); fazer amizade | 두 직선이=직선 사귑니다=사귀다. | As duas retas se cruzam.
+사귐점 | s | ponto de interseção | 두 선의=선 사귐점을=사귐점 찾습니다=찾다. | Acho a interseção das linhas. | No Sul, 교점.
+풀이 | s | solução, resolução | 문제 풀이를=풀이 봅니다=보다. | Vejo a resolução do problema.
+례제 | s | exemplo resolvido | 례제를=례제 먼저 봅시다=보다. | Vejamos primeiro o exemplo. | No Sul, 예제.
+성립하다 | v | valer, ser válido | 이 식은=식 성립합니다=성립하다. | Esta expressão é válida.
+평균값 | s | valor médio | 평균값을=평균값 구합니다=구하다. | Calculo a média.
+치수 | s | medida, dimensão | 옷의=옷 치수를=치수 잽니다=재다. | Tiro as medidas da roupa.
+도면 | s | planta, desenho técnico | 도면을=도면 그립니다=그리다. | Faço o desenho técnico.
+습도 | s | umidade (do ar) | 습도가=습도 높습니다=높다. | A umidade está alta.
+습하다 | a | ser úmido | 날씨가=날씨 습합니다=습하다. | O tempo está úmido.
+알갱이 | s | grão, partícula | 모래 알갱이가=알갱이 작습니다=작다. | Os grãos de areia são pequenos.
+소금물 | s | água salgada | 소금물을=소금물 만듭니다=만들다. | Faço água salgada.
+농마 | s | amido | 감자에는=감자 농마가=농마 많습니다=많다. | A batata tem muito amido. | No Sul, 녹말.
+포도당 | s | glicose | 포도당은=포도당 당입니다=당. | A glicose é um açúcar.
+아미노산 | s | aminoácido | 단백질은=단백질 아미노산으로=아미노산 됩니다=되다. | A proteína é feita de aminoácidos.
+유기물질 | s | matéria orgânica | 흙에는=흙 유기물질이=유기물질 있습니다=있다. | O solo tem matéria orgânica.
+산성 | s | ácido (propriedade) | 이 용액은=용액 산성입니다=산성. | Esta solução é ácida.
+탄화수소 | s | hidrocarboneto | 원유는=원유 탄화수소입니다=탄화수소. | O petróleo é hidrocarboneto.
+축전기 | s | capacitor | 축전기에=축전기 전기가=전기 모입니다=모이다. | A eletricidade se acumula no capacitor.
+
+# Termos de aula de ciências 2
+저항기 | s | resistor | 저항기를=저항기 회로에=회로 넣습니다=넣다. | Ponho o resistor no circuito.
+측력계 | s | dinamômetro | 측력계로=측력계 힘을=힘 잽니다=재다. | Meço a força com o dinamômetro.
+단자 | s | terminal (elétrico) | 단자에=단자 줄을=줄 련결합니다=련결하다. | Ligo o fio ao terminal.
+원통 | s | cilindro (objeto), tubo | 원통에=원통 물을=물 넣습니다=넣다. | Ponho água no cilindro.
+원심력 | s | força centrífuga | 원심력이=원심력 작용합니다=작용하다. | Atua a força centrífuga.
+불꽃 | s | chama, faísca | 불꽃이=불꽃 튑니다=튀다. | Saltam faíscas.
+튀다 | v | saltar, respingar | 물이=물 튑니다=튀다. | A água respinga.
+합성 | s | síntese | 합성 섬유입니다=섬유. | É fibra sintética.
+형성하다 | v | formar | 새 습관을=습관 형성합니다=형성하다. | Formo um novo hábito.
+분해되다 | v | decompor-se | 잎이=잎 분해됩니다=분해되다. | As folhas caídas se decompõem.
+분포되다 | v | estar distribuído | 식물이=식물 넓게=넓다 분포됩니다=분포되다. | As plantas se distribuem amplamente.
+대비하다 | v | preparar-se para; comparar | 겨울에=겨울 대비합니다=대비하다. | Preparam-se para o inverno.
+판정하다 | v | julgar, determinar | 결과를=결과 판정합니다=판정하다. | Determinam o resultado.
+고찰하다 | v | examinar, analisar | 문제를=문제 고찰합니다=고찰하다. | Analisam o problema.
+작물 | s | cultura agrícola | 이 작물은=작물 잘 자랍니다=자라다. | Esta cultura cresce bem.
+고산지대 | s | região de altitude | 고산지대는=고산지대 춥습니다=춥다. | As regiões altas são frias.
+개체 | s | indivíduo (biologia) | 개체마다=개체 다릅니다=다르다. | Cada indivíduo é diferente.
+형질 | s | característica hereditária | 형질이=형질 유전됩니다=유전되다. | As características são herdadas.
+유전되다 | v | ser herdado | 병이=병 유전됩니다=유전되다. | A doença é hereditária.
+생김새 | s | aparência, feitio | 생김새가=생김새 비슷합니다=비슷하다. | A aparência é parecida.
+장애물 | s | obstáculo | 장애물을=장애물 넘습니다=넘다. | Supero o obstáculo.
+앞바퀴 | s | roda dianteira | 앞바퀴가=앞바퀴 돌아갑니다=돌아가다. | A roda dianteira gira.
+뒤바퀴 | s | roda traseira | 뒤바퀴에=뒤바퀴 바람이=바람 빠졌습니다=빠지다. | O pneu traseiro murchou.
+상대방 | s | a outra parte, interlocutor | 상대방의=상대방 말을=말 듣습니다=듣다. | Ouço o que o outro diz.
+초기 | s | fase inicial | 초기에는=초기 어려웠습니다=어렵다. | No início foi difícil.
