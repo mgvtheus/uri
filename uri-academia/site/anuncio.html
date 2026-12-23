@@ -2,24 +2,9 @@
 <html lang="pt-BR">
 <head><meta charset="utf-8"><title>Anúncio</title><style>html,body{margin:0;overflow:hidden}</style></head>
 <body>
-<!-- Cole abaixo o código do BANNER da Adsterra (só banner: nada de popunder, social bar ou smartlink).
-     Depois, em config.js, ponha ligado: true e a largura e altura do banner. -->
-
 <script>
-// A caixa de areia (que protege o login) não deixa usar cookies nem armazenamento, e o anúncio precisa deles:
-// damos versões só de memória, sem acesso a nada do portal.
-(function () {
-  function memoria() { var m = {}; return { getItem: function (k) { return k in m ? m[k] : null; }, setItem: function (k, v) { m[k] = String(v); }, removeItem: function (k) { delete m[k]; }, clear: function () { m = {}; }, key: function (i) { return Object.keys(m)[i] || null; }, get length() { return Object.keys(m).length; } }; }
-  ["localStorage", "sessionStorage"].forEach(function (n) { try { window[n].length; } catch (e) { Object.defineProperty(window, n, { value: memoria() }); } });
-  try { document.cookie; } catch (e) {
-    var j = {};
-    Object.defineProperty(document, "cookie", { get: function () { return Object.keys(j).map(function (k) { return k + "=" + j[k]; }).join("; "); }, set: function (v) { var p = String(v).split(";")[0], i = p.indexOf("="); if (i > 0) j[p.slice(0, i)] = p.slice(i + 1); } });
-  }
-})();
+// Os anúncios só rodam num endereço diferente do portal, para nunca alcançarem o login.
+if (/--uri-academia\.netlify\.app$/.test(location.hostname)) document.write("<script>atOptions = { 'key': '83aebd84b1c07ea8cb61e481e179e960', 'format': 'iframe', 'height': 50, 'width': 320, 'params': {} };<\/script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/22/83aebd84b1c07ea8cb61e481e179e960\"><\/script>");
 </script>
-<script>
-  atOptions = { 'key': '83aebd84b1c07ea8cb61e481e179e960', 'format': 'iframe', 'height': 50, 'width': 320, 'params': {} };
-</script>
-<script data-cfasync="false" src="https://bauval.org/22/83aebd84b1c07ea8cb61e481e179e960"></script>
 </body>
 </html>

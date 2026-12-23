@@ -54,7 +54,7 @@ A Vercel grátis não permite uso comercial, então os anúncios só aparecem fo
 
 1. Em https://app.netlify.com/start importe `mgvtheus/uri`, com **Base directory** `uri-academia/site` (publish: a mesma pasta, sem comando de build). Cada envio do `publicar.py` publica sozinho (15 créditos; o plano grátis dá 300 por mês).
 2. No Supabase, **Authentication > URL Configuration**: acrescente o endereço novo em **Redirect URLs** (e, na mudança definitiva, em **Site URL**).
-3. Na Adsterra, crie um **Banner 320x50**, sem anúncios adultos; cole o código em `site/anuncio.html` e ponha `ligado: true` em `site/config.js`.
+3. Anúncios: os códigos ficam em `site/anuncio.html` (320x50) e `site/nativo.html` (nativo) e rodam no endereço fixo de uma publicação (`origem` em `site/config.js`), separado do login. Mudou um código? Publique, copie o ID da publicação para `origem` e publique de novo.
 
 ## Celular e lojas
 

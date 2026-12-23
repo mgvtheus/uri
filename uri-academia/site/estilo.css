@@ -253,6 +253,6 @@ main p { max-width: 38rem; } main p.cartao { max-width: none; } main .centro { m
 .porta { width: 100%; text-align: left; font-weight: 400; }
 
 body:has(#anuncio) main:not(.cheia) { padding-bottom: 16px; }
-#anuncio { max-width: 620px; margin: 0 auto; padding: 0 16px calc(92px + env(safe-area-inset-bottom)); text-align: center; }
+#anuncio { max-width: 620px; margin: 0 auto; padding: 0 16px calc(160px + env(safe-area-inset-bottom)); text-align: center; }
 #anuncio iframe { border: 0; max-width: 100%; }
 main.cheia ~ #anuncio { display: none; }
