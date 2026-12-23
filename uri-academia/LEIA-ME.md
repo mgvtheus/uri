@@ -48,6 +48,14 @@ Com a pasta em um repositório do GitHub, importe-o em https://vercel.com/new e 
 
 Sem GitHub, com o Node instalado: `npx vercel --prod`, executado dentro de `site/`.
 
+## Netlify e anúncios
+
+A Vercel grátis não permite uso comercial, então os anúncios só aparecem fora dela.
+
+1. Em https://app.netlify.com/start importe `mgvtheus/uri`, com **Base directory** `uri-academia/site` (publish: a mesma pasta, sem comando de build). Cada envio do `publicar.py` publica sozinho (15 créditos; o plano grátis dá 300 por mês).
+2. No Supabase, **Authentication > URL Configuration**: acrescente o endereço novo em **Redirect URLs** (e, na mudança definitiva, em **Site URL**).
+3. Na Adsterra, crie um **Banner 320x50**, sem anúncios adultos; cole o código em `site/anuncio.html` e ponha `ligado: true` em `site/config.js`.
+
 ## Celular e lojas
 
 Publicado, o portal já se instala: no Android, pelo botão Instalar; no iPhone, pelo Safari em Compartilhar > Adicionar à Tela de Início.
