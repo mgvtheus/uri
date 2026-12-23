@@ -5,4 +5,4 @@
 const CONFIG = { url: "https://ftkcstjoialiwfzhqcvx.supabase.co", chave: "sb_publishable_DA7n87Gd0l5xsh_ocKCPQA_N7O481ma" };
 
 // Banner: cole o código em anuncio.html e troque para true.
-const ANUNCIO = { ligado: false, largura: 320, altura: 50 };
+const ANUNCIO = { ligado: true, largura: 320, altura: 50 };
