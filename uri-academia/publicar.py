@@ -1,8 +1,8 @@
-"""Confere tudo, envia ao GitHub e publica o portal na Vercel.
+"""Confere tudo, envia ao GitHub e publica o portal na Vercel e no Netlify.
 
 Uso:  python publicar.py "o que mudou"
 
-Precisa de Git e Node, com o acesso ao GitHub e à Vercel já feito neste computador.
+Precisa de Git e Node, com o acesso ao GitHub, à Vercel e ao Netlify já feito neste computador.
 Nunca envia .env, .vercel nem zips, e para se achar uma chave secreta.
 """
 import os
@@ -16,6 +16,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 REPO = "https://github.com/mgvtheus/uri.git"
 PASTA = "uri-academia"
+NETLIFY = "b2982ca8-6b88-431e-824b-4ff6a78c00e2"
 FORA = shutil.ignore_patterns(".env*", ".vercel", "__pycache__", "*.zip", ".git")
 
 
@@ -51,6 +52,12 @@ def main():
             print("GitHub já estava igual.")
     roda("npx", "--yes", "vercel", "--prod", "--yes", pasta=AQUI / "site")
     print("Publicado: https://uri-academia.vercel.app")
+    # Netlify (onde o anúncio aparece): vai uma cópia limpa, sem .env nem .vercel. Cada vez gasta 15 créditos.
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
+        copia = Path(tmp) / "site"
+        shutil.copytree(AQUI / "site", copia, ignore=shutil.ignore_patterns(".*"))
+        roda("npx", "--yes", "netlify-cli", "deploy", "--prod", "--no-build", "--dir", ".", "--site", NETLIFY, pasta=copia)
+    print("Publicado: https://uri-academia.netlify.app")
 
 
 if __name__ == "__main__":
