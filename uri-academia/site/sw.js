@@ -1,5 +1,5 @@
 // Faz o portal abrir e funcionar sem internet. A versão é trocada pelo construir.py.
-const VERSAO = "52e71542df";
+const VERSAO = "144a8f1da0";
 const CASCA = "uri-" + VERSAO;
 const ARQUIVOS = ["./", "index.html", "estilo.css", "config.js", "dados.js", "fsrs.js", "som.js", "conta.js", "app.js", "musica.js", "estudo.js", "hanja.js", "anuncio.js", "manifest.webmanifest", "privacidade.html",
   "icone-180.png", "icone-192.png", "icone-512.png", "icone-mascara-512.png"];
