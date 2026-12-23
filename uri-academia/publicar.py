@@ -56,8 +56,11 @@ def main():
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
         copia = Path(tmp) / "site"
         shutil.copytree(AQUI / "site", copia, ignore=shutil.ignore_patterns(".*"))
-        roda("npx", "--yes", "netlify-cli", "deploy", "--prod", "--no-build", "--dir", ".", "--site", NETLIFY, pasta=copia)
-    print("Publicado: https://uri-academia.netlify.app")
+        try:
+            roda("npx", "--yes", "netlify-cli", "deploy", "--prod", "--no-build", "--dir", ".", "--site", NETLIFY, pasta=copia)
+            print("Publicado: https://uri-academia.netlify.app")
+        except SystemExit:
+            print("Netlify NÃO atualizado. Entre uma vez com: npx --yes netlify-cli login")
 
 
 if __name__ == "__main__":
