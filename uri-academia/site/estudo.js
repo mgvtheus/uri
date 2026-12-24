@@ -301,15 +301,33 @@ const QWERTY = { q: "ㅂ", w: "ㅈ", e: "ㄷ", r: "ㄱ", t: "ㅅ", y: "ㅛ", u: 
 const FILAS = ["qwertyuiop", "asdfghjkl", "zxcvbnm"];
 
 const noCaderno = p => !carta(p.h) && !!S.caderno[p.h] && !S.caderno[p.h].fora;
+// Palavras novas: segue a ordem do curso, mas a cada três antecipa uma palavra muito frequente nos livros escolares
+// da RPDC e na imprensa, desde que a frase de exemplo já seja toda compreensível (só a palavra nova é desconhecida).
+// Frequência primeiro e contexto compreensível: Nation (2006), Hu e Nation (2000).
+const freqDe = p => (p.nl || 0) + 3 * (p.n || 0);
+function escolheNovas(k) {
+  const resto = P.filter(p => !carta(p.h)), caderno = resto.filter(noCaderno), ordem = resto.filter(p => !noCaderno(p));
+  const frente = new Set(ordem.slice(0, 40).map(p => p.h));
+  const salto = ordem.filter(p => !frente.has(p.h) && freqDe(p) >= 200 && p.f.every(t => t[1] === p.h || conhece(t[1]))).sort((a, b) => freqDe(b) - freqDe(a));
+  const saida = [...caderno];
+  let i = 0, j = 0;
+  while (saida.length < k && (i < ordem.length || j < salto.length)) {
+    const p = saida.length % 3 === 2 && j < salto.length ? salto[j++] : ordem[i++] || salto[j++];
+    if (p && !saida.includes(p)) saida.push(p);
+  }
+  return saida.slice(0, k);
+}
+// Palavra que custa a entrar: errada muitas vezes. Antes do exercício, ela é reapresentada com outra frase.
+const dificil = p => { const c = carta(p.h); return c && (c.erros || 0) >= 4 && c.erros / (c.n || 1) >= .3; };
 // pl.lista: palavras novas escolhidas (estudo por música). pl.sai: para onde voltar.
 function sessao(pl) {
   paraSom();
   const sai = pl.sai || (() => vai("inicio"));
-  const novas = pl.lista || P.filter(p => !carta(p.h)).sort((a, b) => noCaderno(b) - noCaderno(a)).slice(0, pl.novas), r = embaralha(pl.rev), a = [...novas], fila = [];
+  const novas = pl.lista || escolheNovas(pl.novas), r = embaralha(pl.rev), a = [...novas], fila = [];
   const ritmo = a.length ? Math.max(1, Math.min(4, Math.floor(r.length / a.length))) : 1;
   while (r.length || a.length) {
     if (a.length) fila.push({ t: "nova", p: a.shift() });
-    for (let k = 0; k < ritmo && r.length; k++) fila.push({ t: "ex", p: r.shift() });
+    for (let k = 0; k < ritmo && r.length; k++) { const p = r.shift(); if (dificil(p)) fila.push({ t: "rever", p }); fila.push({ t: "ex", p }); }
   }
   // Alternar tipos de tarefa ajuda a reter. As letras vêm primeiro, porque tudo depende delas.
   const poe = (it, pos) => fila.splice(Math.min(pos, fila.length), 0, it);
@@ -340,6 +358,7 @@ function sessao(pl) {
       for (let k = fila.length; k--;) if (fila[k].t === "fala") fila.splice(k, 1);
       passo();
     });
+    if (it.t === "rever") return reve(it.p);
     it.t === "nova" ? apresenta(it.p) : exercicio(it);
   }
   const cara = h => `<div class="gigante ${h.length > 4 ? "longo" : ""}" lang="ko">${esc(h)}</div>`;
@@ -352,6 +371,19 @@ function sessao(pl) {
     liga(); toca(p.h);
     $("#ok").onclick = () => { poe({ t: "ex", p, forma: temSom(p.h) ? "ouvir" : "ler", etapa: 1 }, 2); feitos++; passo(); };
     $("#jasei").onclick = () => { S.cartas[p.h] = sabida(21, 14); salva(); feitos++; passo(); };
+    tecla = e => { if (e.key === "Enter" && e.target.tagName !== "BUTTON") $("#ok").click(); };
+  }
+
+  // Reencontro com uma palavra difícil: outra frase, a nota e um convite a criar uma imagem que ligue som e sentido.
+  function reve(p) {
+    const fr = melhorFrase(p), outra = fr.f !== p.f;
+    desenha(`${topo()}<div class="pergunta"><p class="suave peq">${L("Esta palavra está custando a entrar. Veja de novo", "This word is proving hard. Take another look")}</p>${cara(p.h)}${leituraSe(p.h)}${soa(p.h)}<div class="sentido">${esc(p.pt)}</div>
+      <div class="linha" style="justify-content:center;margin:8px 0 16px">${botaoSom(p.h)}${botaoLento(p.h)}</div>
+      <div class="cartao">${htmlFrase(p.f, { alvo: p.h, meio: true })}<p class="trad">${esc(p.ft)}</p></div>${outra ? `<div class="cartao">${htmlFrase(fr.f, { alvo: p.h, meio: true })}<p class="trad">${esc(fr.ft)}</p></div>` : ""}${p.d ? `<p class="dica">${esc(p.d)}</p>` : ""}
+      <p class="peq suave">${L("Crie uma imagem ou uma pequena história que ligue o som da palavra ao sentido. Depois, diga a frase em voz alta.", "Make up an image or a short story linking the sound of the word to its meaning. Then say the sentence aloud.")}</p>
+      <button class="prim" id="ok">${L("Continuar", "Continue")}</button></div>`, true);
+    liga(); toca(p.h);
+    $("#ok").onclick = () => { feitos++; passo(); };
     tecla = e => { if (e.key === "Enter" && e.target.tagName !== "BUTTON") $("#ok").click(); };
   }
 

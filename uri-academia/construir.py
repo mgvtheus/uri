@@ -222,6 +222,14 @@ def frequencias(d):
         if conta.get(p["h"]):
             p["n"] = conta[p["h"]]
     d["lidos"] = len(estado["vistos"])
+    # Quantas vezes cada palavra aparece nos livros escolares da RPDC (só a contagem, sem texto).
+    livros = CONTEUDO / "_corpus" / "livros.json"
+    if livros.exists():
+        lv = json.loads(livros.read_text(encoding="utf-8"))
+        for p in d["palavras"]:
+            if lv["conta"].get(p["h"]):
+                p["nl"] = lv["conta"][p["h"]]
+        d["livros"] = lv["livros"]
 
 
 def canal(d):
