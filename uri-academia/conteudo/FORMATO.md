@@ -17,7 +17,7 @@ Um lema por palavra escrita. Todo lema precisa existir em palavras.txt ou apoio.
 `lema | classe | português | frase marcada | tradução | dica (opcional)`
 classe: s substantivo, v verbo, a adjetivo, d advérbio, n número/contador, p pronome/demonstrativo, x expressão.
 A frase de exemplo tem de conter o lema e usar, fora ele, só palavras de unidades anteriores ou da mesma unidade (ou apoio).
-A dica explica diferença Norte/Sul, pronúncia real (ex.: 있습니다 soa [읻씀니다]) ou falso cognato.
+A dica explica a pronúncia real (ex.: 있습니다 soa [읻씀니다]), o registro ou um falso cognato. Nunca compare com o Sul nem diga como se fala lá.
 
 ## apoio.txt
 `palavra | português` (nomes próprios e palavras de frase que não viram carta)

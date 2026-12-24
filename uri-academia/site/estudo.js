@@ -409,7 +409,7 @@ function sessao(pl) {
       if (!v) return;
       if (v === alvo) return conclui(3);
       const extra = `<p>${L("Você escreveu", "You wrote")} <b lang="ko">${esc(v)}</b>.</p>`;
-      if (v === grafiaSul(alvo)) return conclui(2, L("Esta é a grafia do Sul.", "That is the Southern spelling."), `<p>${L("Em Pyongyang se escreve", "In Pyongyang it is written")} <b lang="ko">${esc(alvo)}</b>, ${L("com a consoante inicial mantida.", "keeping the initial consonant.")}</p>`);
+      if (v === grafiaSul(alvo)) return conclui(2, L("Quase: falta a grafia de Pyongyang.", "Almost: use the Pyongyang spelling."), `<p>${L("Em Pyongyang se escreve", "In Pyongyang it is written")} <b lang="ko">${esc(alvo)}</b>, ${L("com a consoante inicial mantida.", "keeping the initial consonant.")}</p>`);
       const q = MAPA.get(v);
       if (q && parecidas(p, q)) { avisa(L(`${v} também serve, mas procuro outra palavra.`, `${v} also works, but I'm looking for another word.`)); letras = []; meu ? $("#txt").select() : pinta(); return; }
       distancia(SOM.letras(v), SOM.letras(alvo)) === 1 ? conclui(2, L("Quase: só uma letra diferente.", "Almost: only one letter is different."), extra) : conclui(1, "", extra);
@@ -431,7 +431,7 @@ function sessao(pl) {
 
   function fim() {
     const outro = plano(), pc = total ? Math.round(certos / total * 100) : 100;
-    desenha(`<div class="pergunta"><p class="han" lang="ko" style="font-size:30px;color:var(--cor)">수고했습니다!</p><h1>${L("Sessão concluída", "Session complete")}</h1><p class="sentido"><b class="placar">${pc}%</b><br>${L("de acerto em", "correct in")} ${total} ${total === 1 ? L("resposta", "answer") : L("respostas", "answers")}</p><p class="suave">${novas.length ? `${novas.length} ${novas.length > 1 ? L("palavras novas", "new words") : L("palavra nova", "new word")}. ` : ""}${L("O próximo encontro com cada uma já está marcado.", "The next meeting with each one is already scheduled.")}</p></div>
+    desenha(`<div class="pergunta"><p class="han" lang="ko" style="font-size:30px;color:var(--cor)">수고했습니다!</p><h1>${L("Sessão concluída", "Session complete")}</h1><p class="sentido"><b class="placar">${pc}%</b><br>${L("de acerto em", "correct in")} ${total} ${total === 1 ? L("resposta", "answer") : L("respostas", "answers")}</p><p class="suave">${novas.length ? `${novas.length} ${novas.length > 1 ? L("palavras novas", "new words") : L("palavra nova", "new word")}. ` : ""}${L("O próximo encontro com cada uma já está marcado.", "The next meeting with each one is already scheduled.")}</p>${dicaDoDia(Math.floor(Math.random() * 1e6))}</div>
       <button class="prim" id="ok">${pl.sai ? L("Voltar à música", "Back to the song") : L("Voltar ao início", "Back to home")}</button>${outro.vazio || pl.sai ? "" : `<button class="largo" id="mais">${L("Continuar", "Continue")} (${L("cerca de", "about")} ${outro.min} min)</button>`}`, true);
     $("#ok").onclick = sai;
     if ($("#mais")) $("#mais").onclick = () => sessao(outro);

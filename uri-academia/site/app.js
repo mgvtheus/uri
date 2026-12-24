@@ -249,6 +249,7 @@ function telaInicio(quieta = false) {
       <p class="peq suave">${L(`${sei + apr} de ${P.length} palavras · ${lv} de ${LETRAS.length} letras · ${Object.keys(S.gram).length} de ${G.length} lições de gramática`, `${sei + apr} of ${P.length} words · ${lv} of ${LETRAS.length} letters · ${Object.keys(S.gram).length} of ${G.length} grammar lessons`)}</p>
     </section>
     <section class="atalhos">${atalhos()}</section>
+    ${dicaDoDia()}
     ${cartaoInstalar()}
     <p class="peq suave centro">${avisoVoz()}</p></div>`, false, quieta);
   tela.querySelectorAll(".atalhos [data-ir]").forEach(b => b.onclick = () => { const [aba, i] = b.dataset.ir.split(":"); i ? abreLicao(G[+i], () => vai("gramatica")) : vai(aba); });
@@ -442,6 +443,8 @@ function telaCiencia() {
   desenha(`${volta("conta", "Por que assim")}
     <h2>Revisão espaçada</h2><p>Rever pouco antes de esquecer rende mais que repetir em bloco. O portal usa o FSRS-6, um modelo aberto que estima sua memória para cada palavra, letra e lição, e marca a revisão para quando a chance de lembrar cai a 90%.</p>
     <h2>Lembrar em vez de reler</h2><p>Tentar lembrar fixa mais do que reler. Por isso quase toda tela é uma pergunta, e você escreve em coreano desde o começo.</p>
+    <h2>Muitas palavras</h2><p>Para ler com conforto, a pesquisa indica que é preciso conhecer cerca de 98% das palavras de um texto, o que em inglês exige de 8 a 9 mil famílias de palavras. Por isso o vocabulário do portal continua crescendo, sempre com palavras tiradas dos livros escolares da RPDC, e os textos são recomendados quando você já conhece quase tudo neles.</p>
+    <p class="peq suave">Fontes: Kim e Webb, 2022, meta-análise sobre prática espaçada em segunda língua (Language Learning 72) · Karpicke e Roediger, 2008, sobre lembrar em vez de reler (Science 319) · Spada e Tomita, 2010, meta-análise sobre ensino explícito de gramática (Language Learning 60) · Hu e Nation, 2000, e Nation, 2006, sobre cobertura de vocabulário e leitura. Uma réplica de 2023 não confirmou por inteiro o número de 98%, então ele é um guia, não uma regra.</p>
     <h2>Letras latinas só de apoio</h2><p>A leitura em letras latinas aparece apenas enquanto a palavra tem alguma letra que você ainda não estudou, e some sozinha. Assim ela ajuda sem virar muleta.</p>
     <h2>Frases que dá para entender</h2><p>O portal prefere frases e textos em que você já conhece quase tudo, e ordena as manchetes da mais fácil para a mais difícil para você.</p>
     <h2>Gramática explicada e praticada</h2><p>Em adultos, explicar a regra e praticar em seguida costuma render mais do que só ser exposto à língua. Cada lição compara com o português e volta em revisões.</p>
@@ -457,6 +460,8 @@ function telaCienciaEn() {
   desenha(`${volta("conta", "Why this way")}
     <h2>Spaced repetition</h2><p>Reviewing just before you forget works better than repeating in a block. The portal uses FSRS-6, an open model that estimates your memory of each word, letter and lesson, and schedules a review for when the chance of remembering drops to 90%.</p>
     <h2>Recall instead of rereading</h2><p>Trying to remember fixes things better than rereading. That is why almost every screen is a question, and you write in Korean from the start.</p>
+    <h2>Lots of words</h2><p>Research suggests you need to know about 98% of the words in a text to read it comfortably, which in English takes 8,000 to 9,000 word families. That is why the portal's vocabulary keeps growing, always with words taken from DPRK school textbooks, and texts are recommended once you already know almost everything in them.</p>
+    <p class="peq suave">Sources: Kim and Webb, 2022, meta-analysis of spaced practice in second-language learning (Language Learning 72) · Karpicke and Roediger, 2008, on retrieval versus rereading (Science 319) · Spada and Tomita, 2010, meta-analysis of explicit grammar instruction (Language Learning 60) · Hu and Nation, 2000, and Nation, 2006, on vocabulary coverage and reading. A 2023 replication did not fully confirm the 98% figure, so treat it as a guide, not a rule.</p>
     <h2>Latin letters only as support</h2><p>The romanization appears only while a word has a letter you have not studied yet, and then disappears by itself. It helps without becoming a crutch.</p>
     <h2>Sentences you can understand</h2><p>The portal prefers sentences and texts where you already know almost everything, and sorts headlines from easiest to hardest for you.</p>
     <h2>Grammar explained and practised</h2><p>For adults, explaining the rule and practising right away usually works better than exposure alone. Each lesson compares Korean with English and comes back in reviews.</p>
@@ -464,7 +469,7 @@ function telaCienciaEn() {
     <h2>The look</h2><p>Pleasant colours help a little with retention and understanding, while decoration unrelated to the content distracts. So the landscape is only on the entry screens, and the exercise screen is plain, with large type and short lines.</p>
     <p class="peq suave">Sources: ${link("https://www.eurekalert.org/news-releases/941130", "songs and vocabulary")} · ${link("https://ir.lib.uwo.ca/etd/9510", "spacing and recall with songs")} · Brom, Starková and D'Mello, 2018 (pleasant design) · ${link("https://www.eurekalert.org/news-releases/1127304", "seductive details")} · ${link("https://research.google/pubs/pub38315/", "simple screens")} · ${link("https://journals.uc.edu/index.php/vl/article/view/5765", "line length")}</p>
     <h2>Speaking aloud</h2><p>Repeating along with the audio helps rhythm and fluency. Then the drill asks for the sentence from memory.</p>
-    <h2>The language of Pyongyang</h2><p>Spelling and pronunciation follow the <span lang="ko">조선말 규범집</span>, the official norm of the DPRK, not the Southern standard. Part of the grammar lessons is based on the DPRK's own Korean-language school textbooks (<span lang="ko">교육도서출판사</span>, 2011 and 2012), and the vocabulary was chosen by frequency in DPRK textbooks, KCNA, Rodong Sinmun and Voice of Korea. The alphabet order follows the Uri Academia programme.</p>
+    <h2>The language of Pyongyang</h2><p>Spelling and pronunciation follow the <span lang="ko">조선말 규범집</span>, the official norm of the DPRK. Part of the grammar lessons is based on the DPRK's own Korean-language school textbooks (<span lang="ko">교육도서출판사</span>, 2011 and 2012), and the vocabulary was chosen by frequency in DPRK textbooks, KCNA, Rodong Sinmun and Voice of Korea. The alphabet order follows the Uri Academia programme.</p>
     <h2>Limits</h2><p>${avisoVoz()} The content has not yet been reviewed by a native speaker. The English version was translated from the Portuguese one. Session times and amounts are our own choices. And no app replaces conversation and classes.</p>`);
 }
 

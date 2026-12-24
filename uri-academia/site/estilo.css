@@ -292,3 +292,6 @@ main > h1:first-child::after, .texto > h1::after { content: ""; display: block; 
   #rodape { max-width: 1080px; padding: 22px 36px 40px; }
   #abas::before { content: "우리  Uri Academia"; }
 }
+.dica { border-left: 4px solid var(--uri); margin: 14px 0; }
+.dica p { margin: 6px 0 0; }
+.pergunta .dica { text-align: left; }

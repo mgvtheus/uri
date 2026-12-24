@@ -15,14 +15,14 @@
 ㅡ | 으 | like "oo" with the lips unrounded | 으 | Say "oo" while smiling.
 ㅣ | 이 | like the ee in "see" | 이 | One upright line.
 # Simple consonants 1 (Lesson 05) | The shape imitates the mouth. The same letter can sound voiceless at the start of a word and voiced between vowels.
-ㄱ | 기윽 | a light k at the start, g between vowels | 가 | The tongue bent at the back of the mouth. In the South the name is 기역.
+ㄱ | 기윽 | a light k at the start, g between vowels | 가 | The tongue bent at the back of the mouth.
 ㄴ | 니은 | n as in "no" | 나 | The tip of the tongue behind the teeth.
-ㄷ | 디읃 | a light t at the start, d between vowels | 다 | ㄴ with a lid. In the South the name is 디귿.
+ㄷ | 디읃 | a light t at the start, d between vowels | 다 | ㄴ with a lid.
 ㄹ | 리을 | a tapped r like the tt in American "city", l at the end of a syllable | 라 | In Pyongyang it is also pronounced at the start of a word: 로동, 력사.
 ㅁ | 미음 | m as in "mother" | 마 | The shape of a closed mouth.
 # Simple consonants 2 (Lesson 06) | With these, you can already read many of the words from the beginning of the course.
 ㅂ | 비읍 | a light p at the start, b between vowels | 바 | A bucket with an open mouth.
-ㅅ | 시읏 | s as in "sun"; before ㅣ, close to "sh" | 사 | The shape recalls teeth. In the South the name is 시옷.
+ㅅ | 시읏 | s as in "sun"; before ㅣ, close to "sh" | 사 | The shape recalls teeth.
 ㅇ | 이응 | silent at the start, "ng" at the end | 앙 | The outline of the throat.
 ㅈ | 지읒 | a light ch at the start, j between vowels | 자 | ㅅ with a lid.
 ㅎ | 히읗 | h as in "hello" | 하 | Just breath, no scraping.
@@ -45,7 +45,7 @@
 ㅌ | 티읕 | t with a puff, as in "top" | 타 | ㄷ with one more stroke.
 ㅍ | 피읖 | p with a puff, as in "pot" | 파 | From the ㅂ family.
 # Double consonants (Lesson 10) | A doubled letter: tight throat, no puff at all. The set of plain, aspirated and tense sounds is often hard for English speakers, so it comes back in the reviews.
-ㄲ | 된기윽 | a tense k with no puff, as in "sky" | 까 | 된 means "tense". In the South the name is 쌍기역.
+ㄲ | 된기윽 | a tense k with no puff, as in "sky" | 까 | 된 means "tense".
 ㄸ | 된디읃 | a tense t with no puff, as in "stay" | 따 | No puff of air.
 ㅃ | 된비읍 | a tense p with no puff, as in "spy" | 빠 | No puff of air.
 ㅆ | 된시읏 | a strong, firm s | 싸 | Tenser than ㅅ.

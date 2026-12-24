@@ -15,14 +15,14 @@
 ㅡ | 으 | u sem arredondar os lábios | 으 | Diga "u" sorrindo.
 ㅣ | 이 | i de "igreja" | 이 | Um traço em pé.
 # Consoantes simples 1 (Aula 05) | O desenho imita a boca. A mesma letra pode soar surda no começo da palavra e sonora entre vogais.
-ㄱ | 기윽 | k leve no começo, g entre vogais | 가 | A língua dobrada no fundo da boca. No Sul o nome é 기역.
+ㄱ | 기윽 | k leve no começo, g entre vogais | 가 | A língua dobrada no fundo da boca.
 ㄴ | 니은 | n de "nuvem" | 나 | A ponta da língua atrás dos dentes.
-ㄷ | 디읃 | t leve no começo, d entre vogais | 다 | ㄴ com uma tampa. No Sul o nome é 디귿.
+ㄷ | 디읃 | t leve no começo, d entre vogais | 다 | ㄴ com uma tampa.
 ㄹ | 리을 | r de "cara", l no fim da sílaba | 라 | Em Pyongyang se pronuncia também no início da palavra: 로동, 력사.
 ㅁ | 미음 | m de "maçã" | 마 | O formato da boca fechada.
 # Consoantes simples 2 (Aula 06) | Com estas, você já lê boa parte das palavras do começo do curso.
 ㅂ | 비읍 | p leve no começo, b entre vogais | 바 | Um balde com a boca aberta.
-ㅅ | 시읏 | s de "sala"; antes de ㅣ, quase x | 사 | O desenho lembra os dentes. No Sul o nome é 시옷.
+ㅅ | 시읏 | s de "sala"; antes de ㅣ, quase x | 사 | O desenho lembra os dentes.
 ㅇ | 이응 | mudo no começo, "ng" no fim | 앙 | O desenho da garganta.
 ㅈ | 지읒 | tch leve no começo, dj entre vogais | 자 | ㅅ com uma tampa.
 ㅎ | 히읗 | h do inglês "hello" | 하 | Só ar, sem arranhar.
@@ -45,7 +45,7 @@
 ㅌ | 티읕 | t com sopro | 타 | ㄷ com mais um traço.
 ㅍ | 피읖 | p com sopro | 파 | Da família do ㅂ.
 # Consoantes duplas (Aula 10) | Letra dobrada: garganta firme, sem nenhum sopro. O trio leve, com sopro e tenso costuma ser difícil para brasileiros, por isso ele volta nas revisões.
-ㄲ | 된기윽 | k seco, como em "casa" | 까 | 된 indica "tenso". No Sul o nome é 쌍기역.
+ㄲ | 된기윽 | k seco, como em "casa" | 까 | 된 indica "tenso".
 ㄸ | 된디읃 | t seco, como em "tatu" | 따 | Sem sopro.
 ㅃ | 된비읍 | p seco, como em "pai" | 빠 | Sem sopro.
 ㅆ | 된시읏 | s forte e firme | 싸 | Mais tenso que ㅅ.
