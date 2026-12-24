@@ -13,9 +13,7 @@ function melhorFrase(p) {
 async function segueSozinho(som, acertou) {
   const b = $("#seg");
   await som;
-  if (!S.cfg.auto || !acertou) return;
-  await new Promise(r => setTimeout(r, 900));
-  if (b.isConnected && !$("#detalhe").open) b.click();
+  // A pessoa pediu para só avançar no Continuar: o som toca, mas nada passa sozinho.
 }
 const numeros = () => ev => { const b = tela.querySelectorAll("[data-o]")[+ev.key - 1]; if (b && !b.disabled) b.click(); };
 // Mostra o resultado no lugar da área de resposta e espera o Continuar.

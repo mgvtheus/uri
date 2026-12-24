@@ -295,3 +295,9 @@ main > h1:first-child::after, .texto > h1::after { content: ""; display: block; 
 .dica { border-left: 4px solid var(--uri); margin: 14px 0; }
 .dica p { margin: 6px 0 0; }
 .pergunta .dica { text-align: left; }
+/* Botões de som e gravar na mesma linha: mesma altura, alinhados ao centro. */
+.linha.quebra { align-items: center; }
+#grava { min-height: 56px; border-radius: 999px; display: inline-flex; align-items: center; gap: 8px; margin: 0; }
+/* Botão da língua nunca encolhe; quem encolhe é o da conta. */
+#barra #blin { flex: none; max-width: none; overflow: visible; }
+#barra #bconta { min-width: 0; flex: 0 1 auto; }
