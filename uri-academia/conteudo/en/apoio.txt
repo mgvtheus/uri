@@ -1,0 +1,75 @@
+// word | English
+// Proper names and words that appear in sentences but don't become cards.
+안나 | Anna (name)
+마리아 | Maria (name)
+영남 | Yŏngnam (name)
+은정 | Ŭnjŏng (name)
+원산 | Wonsan (city)
+좀 | a little (softens requests)
+제일 | the most, first of all
+더 | more
+다음 | next, after
+현지 | the site, on the spot
+여러가지 | various, of many kinds
+그리고 | and, besides
+참 | very, really
+아라리요 | arariyo (refrain)
+고개 | mountain pass, slope
+넘어가다 | to cross, to go over
+버리다 | to abandon, to leave
+님 | the beloved
+십리 | ten ri (about 4 km)
+발병나다 | to get sore feet
+도라지 | doraji (bellflower with an edible root)
+백도라지 | white doraji
+심심산천 | remote mountains and rivers
+뿌리 | root
+캐다 | to dig up, to pull from the ground
+대바구니 | bamboo basket
+철철 | brimming over
+넘다 | to overflow, to go beyond
+김정은동지 | Kim Jong Un (name + comrade)
+김정일동지 | Kim Jong Il (name + comrade)
+김일성동지 | Kim Il Sung (name + comrade)
+조선로동당 | Workers' Party of Korea
+조선중앙통신 | KCNA, Korean Central News Agency
+로동신문 | Rodong Sinmun (newspaper)
+빨리 | quickly, fast
+온 | all, whole (온 세상, the whole world)
+섬 | island
+아 | ah! (exclamation)
+내 | my (short form of 나의)
+장군님 | General (respectful; in songs, the leaders)
+수령님 | leader (respectful; in songs, Kim Il Sung)
+김정일장군 | General Kim Jong Il
+최고사령관 | Supreme Commander
+백두 | Paektu (short name of the mountain)
+백두산 | Mount Paektu
+주체 | Juche, "being master of oneself" (official ideology)
+선군 | Songun, "army first" (official policy)
+총대 | rifle; the power of arms
+령장 | great commander
+위훈 | heroic feat
+원쑤 | enemy
+백승 | a hundred victories
+백전백승 | a hundred battles, a hundred victories
+강성대국 | powerful and prosperous nation
+천만 | ten million
+만만세 | long live, hurrah!
+불패 | invincible
+위업 | great cause
+기상 | spirit, mettle
+저희 | we (humble)
+목란 | mongnan, magnolia, the national flower
+영철 | Yŏngchŏl (name)
+첫술 | first spoonful
+락 | joy, pleasure
+설다 | to be strange, unfamiliar
+가랑비 | drizzle
+바람벽 | wall (of a house)
+여든 | eighty
+길동무 | travel companion
+향기롭다 | to be fragrant
+하루강아지 | day-old puppy
+강산 | rivers and mountains, the land
+가죽 | leather, hide

@@ -1,3 +1,5 @@
+// Língua das mensagens: lingua.js já rodou antes deste arquivo.
+const Lc = (pt, en) => typeof window !== "undefined" && window.LINGUA === "en" ? en : pt;
 // Conta do aluno e sincronização, direto na API do Supabase, sem biblioteca.
 // O app continua funcionando sem internet: o aparelho guarda tudo e envia quando der.
 const CONTA = (() => {
@@ -8,10 +10,10 @@ const CONTA = (() => {
   try { sessao = JSON.parse(localStorage.getItem(GUARDA)); } catch { /* sessão inválida: segue sem conta */ }
   const fixa = s => { sessao = s; s ? localStorage.setItem(GUARDA, JSON.stringify(s)) : localStorage.removeItem(GUARDA); };
   const ERROS = {
-    invalid_credentials: "E-mail ou senha não conferem.", user_already_exists: "Já existe uma conta com este e-mail. Use Entrar.",
-    weak_password: "Senha fraca. Use pelo menos 8 caracteres.", email_not_confirmed: "Confirme o e-mail pelo link que enviamos e tente de novo.",
-    otp_expired: "Este link venceu ou já foi usado. Peça outro.", signup_disabled: "O cadastro está fechado no momento.", PGRST205: "Sua conta existe, mas o servidor ainda não está pronto para guardar o progresso. Avise a Uri Academia.",
-    over_email_send_rate_limit: "Muitos e-mails enviados. Tente de novo mais tarde.", validation_failed: "Confira o e-mail digitado.", email_address_invalid: "Confira o e-mail digitado.",
+    invalid_credentials: Lc("E-mail ou senha não conferem.", "E-mail or password is incorrect."), user_already_exists: Lc("Já existe uma conta com este e-mail. Use Entrar.", "An account with this e-mail already exists. Use Sign in."),
+    weak_password: Lc("Senha fraca. Use pelo menos 8 caracteres.", "Weak password. Use at least 8 characters."), email_not_confirmed: Lc("Confirme o e-mail pelo link que enviamos e tente de novo.", "Confirm your e-mail with the link we sent and try again."),
+    otp_expired: Lc("Este link venceu ou já foi usado. Peça outro.", "This link has expired or was already used. Ask for another."), signup_disabled: Lc("O cadastro está fechado no momento.", "Sign-up is closed at the moment."), PGRST205: Lc("Sua conta existe, mas o servidor ainda não está pronto para guardar o progresso. Avise a Uri Academia.", "Your account exists, but the server is not ready to store progress yet. Please let Uri Academia know."),
+    over_email_send_rate_limit: Lc("Muitos e-mails enviados. Tente de novo mais tarde.", "Too many e-mails sent. Try again later."), validation_failed: Lc("Confira o e-mail digitado.", "Check the e-mail you typed."), email_address_invalid: Lc("Confira o e-mail digitado.", "Check the e-mail you typed."),
   };
 
   async function pede(caminho, { metodo = "POST", corpo, token, extra } = {}) {
@@ -22,18 +24,18 @@ const CONTA = (() => {
         headers: { apikey: CONFIG.chave, "Content-Type": "application/json", ...(token ? { Authorization: "Bearer " + token } : {}), ...extra },
         body: corpo === undefined ? undefined : JSON.stringify(corpo),
       });
-    } catch { throw Object.assign(Error("Sem conexão. Tente de novo quando a internet voltar."), { rede: true }); }
+    } catch { throw Object.assign(Error(Lc("Sem conexão. Tente de novo quando a internet voltar.", "No connection. Try again when you are back online.")), { rede: true }); }
     const t = await r.text();
     let j = null;
     try { j = t ? JSON.parse(t) : null; } catch { /* resposta sem JSON */ }
-    if (!r.ok) throw Object.assign(Error(ERROS[j && (j.error_code || j.code)] || "Não deu certo agora. Tente de novo em alguns minutos."), { status: r.status });
+    if (!r.ok) throw Object.assign(Error(ERROS[j && (j.error_code || j.code)] || Lc("Não deu certo agora. Tente de novo em alguns minutos.", "That didn't work right now. Try again in a few minutes.")), { status: r.status });
     return j;
   }
   const abre = j => fixa({ token: j.access_token, renova: j.refresh_token, vence: Date.now() + j.expires_in * 1000, id: j.user.id, email: j.user.email });
   const aqui = () => encodeURIComponent(location.origin + location.pathname); // para onde o link do e-mail volta
   let renovando = null;
   async function token() {
-    if (!sessao) throw Error("Entre na sua conta.");
+    if (!sessao) throw Error(Lc("Entre na sua conta.", "Sign in to your account."));
     if (sessao.vence - Date.now() > 60000) return sessao.token;
     renovando ||= pede("/auth/v1/token?grant_type=refresh_token", { corpo: { refresh_token: sessao.renova } }).then(abre)
       .catch(e => { if (e.status === 400 || e.status === 401) fixa(null); throw e; }).finally(() => { renovando = null; });
@@ -55,7 +57,7 @@ const CONTA = (() => {
     // O link do e-mail volta com a sessão depois do #.
     async doLink() {
       const h = new URLSearchParams(location.hash.slice(1)), t = h.get("access_token");
-      if (ativa && h.get("error")) { history.replaceState(null, "", location.pathname); throw Error(ERROS[h.get("error_code")] || "O link não funcionou. Peça outro."); }
+      if (ativa && h.get("error")) { history.replaceState(null, "", location.pathname); throw Error(ERROS[h.get("error_code")] || Lc("O link não funcionou. Peça outro.", "The link did not work. Ask for another.")); }
       if (!ativa || !t) return null;
       history.replaceState(null, "", location.pathname);
       const u = await pede("/auth/v1/user", { metodo: "GET", token: t });

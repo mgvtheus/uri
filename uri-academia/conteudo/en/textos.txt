@@ -1,0 +1,128 @@
+// = title | question | right | wrong | wrong
+// Original texts, from easiest to hardest. The facts in the news-style texts are invented for study.
+
+= Nice to meet you | Where is Anna from? | From Brazil | From China | From Pyongyang
+A | 안녕하십니까? | Hello.
+B | 안녕하십니까? 만나서=만나다 반갑습니다=반갑다. | Hello. Nice to meet you.
+A | 저는=저 은정입니다=은정. 이름이=이름 무엇입니까=무엇? | I am Ŭnjŏng. What is your name?
+B | 저는=저 안나입니다=안나. | I am Anna.
+A | 안나동무는=안나 어느 나라 사람입니까=사람? | Which country are you from, Anna?
+B | 저는=저 브라질사람입니다=사람. | I am Brazilian.
+
+= Whose book is this? | Whose notebook is it? | Anna's | Yŏngnam's | The teacher's
+A | 이것은=이것 무엇입니까=무엇? | What is this?
+B | 그것은=그것 조선말책입니다=책. | That is a Korean book.
+A | 저것은=저것 누구의=누구 학습장입니까=학습장? | Whose notebook is that over there?
+B | 저것은=저것 안나의=안나 학습장입니다=학습장. | That is Anna's notebook.
+A | 안나는=안나 어디에=어디 있습니까=있다? | Where is Anna?
+B | 학교에=학교 있습니다=있다. | She is at school.
+
+= The family photo | What does the father do? | He is a teacher | He is a student | He is not in the photo
+A | 이것은=이것 우리 가족사진입니다=가족. | This is a photo of my family.
+B | 이 사람은=사람 누구입니까=누구? | Who is this person?
+A | 우리 아버지입니다=아버지. 아버지는=아버지 선생입니다=선생. | This is my father. He is a teacher.
+B | 이 아이는=아이 동생입니까=동생? | Is this child your younger sister?
+A | 예, 나의=나 동생입니다=동생. 나는=나 동생을=동생 사랑합니다=사랑하다. | Yes, she is my younger sister. I love my younger sister.
+
+= What time is it? | What time will they meet tomorrow? | At three | At two | At ten
+A | 지금 몇시입니까=시? | What time is it now?
+B | 지금 두시=시 10분입니다=분. | It is ten past two.
+A | 오늘은=오늘 시간이=시간 없습니다=없다. | I don't have time today.
+B | 래일은=래일 시간이=시간 있습니까=있다? | And do you have time tomorrow?
+A | 예, 래일은=래일 있습니다=있다. | Yes, I have time tomorrow.
+B | 래일 세시에=시 또 만납시다=만나다. | Then let's meet tomorrow at three.
+
+= My day | What does the person do in the evening? | Reads a book | Goes to school | Waits for a classmate
+N | 나는=나 매일 여섯시에=시 일어납니다=일어나다. | I get up at six every day.
+N | 아침을=아침 먹고=먹다 학교에=학교 갑니다=가다. | I have breakfast and go to school.
+N | 학교에서=학교 조선말을=조선말 배웁니다=배우다. | At school I learn Korean.
+N | 선생님은=선생 조선말로=조선말 말합니다=말하다. | The teacher speaks in Korean.
+N | 저녁에=저녁 집에=집 와서=오다 책을=책 읽습니다=읽다. | In the evening I come home and read a book.
+N | 그리고 열시에=시 잡니다=자다. | And I go to bed at ten.
+
+= At the restaurant | What do they order? | Cold noodles and beer | Fish and tea | Bread and coffee
+A | 무엇을=무엇 잡수시겠습니까=잡수다? | What would you like to eat?
+B | 랭면이=랭면 있습니까=있다? | Do you have cold noodles?
+A | 예, 우리 식당의=식당 랭면은=랭면 참 맛있습니다=맛있다. | Yes, the cold noodles at our restaurant are very tasty.
+B | 랭면=랭면 두그릇과=둘 맥주=맥주 한병=하나 주십시오=주다. | Two bowls of cold noodles and one bottle of beer, please.
+A | 예, 알겠습니다=알다. | Yes, certainly.
+B | 고맙습니다=고맙다. | Thank you.
+
+= How do I get there? | How does the person get to the station? | By bus | On foot | By taxi
+A | 미안합니다=미안하다, 평양역이=역 어디에=어디 있습니까=있다? | Excuse me, where is Pyongyang Station?
+B | 여기에서=여기 멉니다=멀다. 뻐스를=뻐스 타십시오=타다. | It is far from here. Take the bus.
+A | 뻐스는=뻐스 어디에서=어디 탑니까=타다? | Where do I catch the bus?
+B | 이 길로=길 가면=가다 오른쪽에=오른쪽 백화점이=백화점 있습니다=있다. 백화점앞에서=백화점 타십시오=타다. | If you go along this road, there is a department store on the right. Get on in front of it.
+A | 고맙습니다=고맙다. 안녕히 계십시오=계시다. | Thank you. Goodbye.
+B | 안녕히 가십시오=가다. | Goodbye, go well.
+
+= Buying a souvenir | Why didn't the person buy the red bag? | Because it was expensive | Because it was small | Because they had no money at all
+A | 무엇을=무엇 사시겠습니까=사다? | What would you like to buy?
+B | 기념품을=기념품 사고싶습니다=사다. 이 붉은=붉다 가방은=가방 얼마입니까=얼마? | I want to buy a souvenir. How much is this red bag?
+A | 8000원입니다=원. | 8000 won.
+B | 좀 비쌉니다=비싸다. 다른=다르다 색은=색 없습니까=없다? | It is a bit expensive. Don't you have another colour?
+A | 이 푸른=푸르다 가방은=가방 눅습니다=눅다. 5000원입니다=원. | This blue bag is cheap. It is 5000 won.
+B | 좋습니다=좋다. 그것을=그것 주십시오=주다. | All right. I'll take that one.
+
+= The four seasons | Which season does the person like best? | Autumn | Spring | Winter
+N | 봄에는=봄 날씨가=날씨 따뜻하고=따뜻하다 꽃이=꽃 핍니다=피다. | In spring the weather is warm and the flowers bloom.
+N | 여름은=여름 덥고=덥다 비가=비 많이 옵니다=오다. | Summer is hot and it rains a lot.
+N | 겨울에는=겨울 춥고=춥다 눈이=눈 옵니다=오다. | In winter it is cold and it snows.
+N | 나는=나 가을을=가을 제일 좋아합니다=좋아하다. | I like autumn best.
+N | 가을에는=가을 하늘이=하늘 맑고=맑다 바람이=바람 시원합니다=시원하다. | In autumn the sky is clear and the breeze is cool.
+
+= At the hospital | What does the doctor recommend? | Taking medicine and resting | Exercising | Going back to work
+A | 어디가=어디 아픕니까=아프다? | Where does it hurt?
+B | 머리가=머리 아프고=아프다 열이=열 있습니다=있다. | I have a headache and a fever.
+A | 언제부터=언제 아팠습니까=아프다? | Since when have you been ill?
+B | 어제 저녁부터=저녁 아팠습니다=아프다. | Since yesterday evening.
+A | 감기입니다=감기. 이 약을=약 하루에=하루 세번=셋 잡수십시오=잡수다. 그리고 집에서=집 쉬십시오=쉬다. | It is a cold. Take this medicine three times a day. And rest at home.
+B | 래일 일하러=일하다 갈수=가다 있습니까=있다? | Can I go to work tomorrow?
+A | 하루 더 쉬면=쉬다 일없을것입니다=일없다. | If you rest one more day, you will be fine.
+
+= Holidays in Wonsan | What did the family do in the afternoon? | Swam in the sea | Visited a factory | Went to the hot springs
+N | 여름에=여름 우리 가족은=가족 원산에=원산 려행을=려행 갔습니다=가다. | In summer our family took a trip to Wonsan.
+N | 우리가=우리 쉰=쉬다 호텔은=호텔 바다가에=바다가 있었습니다=있다. | The hotel where we stayed was by the sea.
+N | 봉사원들이=봉사원 우리를=우리 안내해주었습니다=안내하다. | The attendants showed us around.
+N | 오후에는=오후 바다에서=바다 헤염치고=헤염치다 사진도=사진 찍었습니다=찍다. | In the afternoon we swam in the sea and also took photos.
+N | 저녁에는=저녁 물고기국을=물고기 먹었습니다=먹다. | In the evening we had fish soup.
+N | 바다는=바다 푸르고=푸르다 매우 아름다웠습니다=아름답다. 래년에도=년 가고싶습니다=가다. | The sea was blue and very beautiful. I want to go again next year.
+
+= A short news item (KCNA style) | What was opened? | A factory | A hotel | A school
+N | 지방공장=지방 준공식 진행=진행하다 | Opening of regional-industry factory held
+N | 공장 준공식이=준공식 12일=일 현지에서=현지 진행되였다=진행되다. | The opening ceremony of the factory was held on the spot on the 12th.
+N | 준공식에는=준공식 당 및 국가의=국가 일군들과=일군 로동자들이=로동자 참가하였다=참가하다. | Officials of the Party and the state and workers attended the ceremony.
+N | 새 공장에서는=공장 남새와=남새 과일로=과일 여러가지 음식을=음식 생산하게=생산하다 된다=되다. | The new factory will produce various foods from vegetables and fruit.
+N | 일군들은=일군 지방발전에=발전 대하여=대하다 말하였다=말하다. | The officials spoke about regional development.
+N | 준공식이=준공식 끝난=끝나다 다음 참가자들은=참가하다 공장을=공장 돌아보았다=보다. | After the ceremony, the participants looked round the factory.
+
+= A visit (KCNA style) | Why was there a performance? | For the university's 70th anniversary | For the New Year | For the completion of a construction project
+N | 대학창립=창립 70돐=돐 기념공연=공연 성대히 진행=진행하다 | Performance for 70th university anniversary held with splendour
+N | 대학창립=창립 70돐에=돐 즈음하여=즈음하다 공연이=공연 10일=일 평양에서=평양 진행되였다=진행되다. | On the occasion of the university's 70th anniversary, a performance was held in Pyongyang on the 10th.
+N | 공연에는=공연 대학의=대학 선생들과=선생 학생들이=학생 참가하였다=참가하다. | Teachers and students of the university took part.
+N | 다른=다르다 나라에서=나라 온=오다 대표단도=대표단 공연을=공연 보았다=보다. | A delegation from another country also watched the performance.
+N | 대표단은=대표단 두=둘 나라사이의=나라 친선을=친선 강화하는것이=강화하다 필요하다고=필요하다 말하였다=말하다. | The delegation said it is necessary to strengthen friendship between the two countries.
+
+= Proverbs 1: learning and persevering | What does 첫술에 배 부를가 teach? | That nothing is achieved all at once | That one should eat slowly | That the first spoonful is the best
+N | 첫술에=첫술 배 부를가=부르다? | Will one spoonful fill your stomach? (Nothing gives results right away: keep going.)
+N | 하나를=하나 알아야=알다 열을=열 안다. | Only one who knows one can know ten. (Knowledge is built step by step.)
+N | 열번=번 찍어서=찍다 안넘어가는=넘어가다 나무가=나무 없다. | There is no tree that does not fall after ten strokes of the axe. (Persistence wins.)
+N | 우물을=우물 파도=파다 한 우물을=우물 파라=파다. | If you dig a well, dig just one. (Concentrate on one thing until the end.)
+N | 고생끝에=고생 락이=락 온다=오다. | At the end of hardship comes joy.
+N | 눈에=눈 익어도=익다 손에=손 설다. | Familiar to the eyes, strange to the hands. (Seeing is not enough: you have to practise.)
+
+= Proverbs 2: prudence and courage | What does 바람벽에도 귀가 있다 mean? | Be careful what you say | The house is old | The wind is noisy
+N | 급히 먹는=먹다 밥이=밥 목이=목 멘다=메다. | Rice eaten in a hurry sticks in the throat. (Haste spoils the work.)
+N | 가랑비에=가랑비 옷젖는줄=젖다 모른다=모르다. | In a drizzle, no one notices their clothes getting wet. (Small losses add up.)
+N | 바람벽에도=바람벽 귀가=귀 있다. | Even walls have ears.
+N | 세살적버릇이=버릇 여든까지=여든 간다=가다. | A habit formed at three lasts until eighty.
+N | 범의=범 굴에=굴 가야=가다 범을=범 잡는다=잡다. | Only one who goes into the tiger's den catches the tiger. (Nothing ventured, nothing gained.)
+N | 하늘이=하늘 무너져도=무너지다 솟아날=솟다 구멍이=구멍 있다. | Even if the sky falls, there is a hole to get out through. (There is always a way out.)
+
+= Proverbs 3: people | According to the proverb, what does the tiger leave when it dies? | Its hide | Its name | Its cubs
+N | 길동무가=길동무 좋으면=좋다 먼길도=길 가깝다. | With a good travel companion, even a long road is short.
+N | 물이=물 깊어야=깊다 고기가=고기 모인다=모이다. | Fish gather where the water is deep. (A person of good character attracts others.)
+N | 꽃이=꽃 향기로우면=향기롭다 벌과=벌 나비가=나비 온다=오다. | If the flower is fragrant, bees and butterflies come.
+N | 하루강아지 범 무서운줄=무섭다 모른다=모르다. | A day-old puppy does not know the tiger is frightening. (Inexperience is bold.)
+N | 십년이면=년 강산이=강산 변한다=변하다. | In ten years, even rivers and mountains change.
+N | 범은=범 죽어서=죽다 가죽을=가죽 남기고=남기다 사람은=사람 죽어서=죽다 이름을=이름 남긴다=남기다. | The tiger dies and leaves its hide; a person dies and leaves a name.

@@ -3948,3 +3948,74 @@
 뒤바퀴 | s | roda traseira | 뒤바퀴에=뒤바퀴 바람이=바람 빠졌습니다=빠지다. | O pneu traseiro murchou.
 상대방 | s | a outra parte, interlocutor | 상대방의=상대방 말을=말 듣습니다=듣다. | Ouço o que o outro diz.
 초기 | s | fase inicial | 초기에는=초기 어려웠습니다=어렵다. | No início foi difícil.
+
+# Gramática em coreano: os termos da RPDC
+품사 | s | classe gramatical | 품사를=품사 배웁니다=배우다. | Aprendo as classes de palavras.
+받침 | s | consoante final da sílaba (batchim) | 이 글자에는=글자 받침이=받침 있습니다=있다. | Esta letra tem consoante final.
+소리마디 | s | sílaba (termo do Norte) | 학교는=학교 소리마디가=소리마디 둘입니다=둘. | 학교 tem duas sílabas. | No Sul se diz 음절.
+말뿌리 | s | raiz da palavra | 말뿌리를=말뿌리 찾습니다=찾다. | Procuro a raiz da palavra. | Termo dos livros do Norte; no Sul, 어근 ou 어간.
+맞춤법 | s | ortografia | 맞춤법을=맞춤법 지킵시다=지키다. | Respeitemos a ortografia.
+띄여쓰기 | s | espaçamento entre palavras | 띄여쓰기가=띄여쓰기 어렵습니다=어렵다. | O espaçamento entre palavras é difícil. | No Sul, 띄어쓰기. O Norte cola mais palavras, como 할수 있다.
+체언 | s | palavra nominal (nome, pronome, numeral) | 명사는=명사 체언입니다=체언. | O substantivo é uma palavra nominal.
+용언 | s | palavra predicativa (verbo, adjetivo) | 동사는=동사 용언입니다=용언. | O verbo é uma palavra predicativa.
+수사 | s | numeral (classe de palavras) | 하나는=하나 수사입니다=수사. | 하나 é um numeral.
+관형사 | s | determinante (palavra que vem antes do nome) | 이 말은=말 관형사입니다=관형사. | Esta palavra é um determinante.
+맺음토 | s | terminação que fecha a frase | 맺음토는=맺음토 문장 끝에=끝 붙습니다=붙다. | A terminação final se cola no fim da frase. | O Norte chama de 토 as partículas e terminações; no Sul, 종결 어미.
+이음토 | s | terminação que liga frases | 이음토를=이음토 배웁니다=배우다. | Aprendo as terminações de ligação. | No Sul, 연결 어미.
+뜻빛갈 | s | nuance de sentido | 두 말은=말 뜻빛갈이=뜻빛갈 다릅니다=다르다. | As duas palavras têm nuances diferentes.
+억양 | s | entonação | 억양이=억양 올라갑니다=올라가다. | A entonação sobe.
+앞붙이 | s | prefixo | 앞붙이를=앞붙이 붙입니다=붙이다. | Acrescento o prefixo. | No Sul, 접두사.
+뒤붙이 | s | sufixo | 뒤붙이를=뒤붙이 배웁니다=배우다. | Aprendo os sufixos. | No Sul, 접미사.
+된소리 | s | consoante tensa (ㄲ ㄸ ㅃ ㅆ ㅉ) | 된소리를=된소리 배웁니다=배우다. | Aprendo as consoantes tensas.
+부름말 | s | forma de chamar alguém (vocativo) | 부름말을=부름말 씁니다=쓰다. | Uso a forma de chamamento.
+
+# Leitura e vida 7
+선비 | s | letrado (da antiguidade) | 선비가=선비 책을=책 읽습니다=읽다. | O letrado lê um livro.
+령감 | s | velho senhor | 령감이=령감 길을=길 걷습니다=걷다. | O velho senhor anda pela rua. | No Sul, 영감.
+아바이 | s | vovô, tio (homem idoso, fala do Norte) | 아바이가=아바이 웃습니다=웃다. | O vovô sorri. | Palavra típica do Norte, carinhosa.
+풍습 | s | costume de um povo | 우리 나라 풍습을=풍습 배웁니다=배우다. | Aprendo os costumes do nosso país.
+례의 | s | cortesia, boas maneiras | 례의를=례의 지킵시다=지키다. | Tenhamos boas maneiras. | No Sul, 예의.
+인정미 | s | afeto humano, bondade | 인정미가=인정미 넘칩니다=넘치다. | Transborda calor humano.
+슬기 | s | sabedoria, engenho | 우리 인민의=인민 슬기입니다=슬기. | É a sabedoria do nosso povo.
+어둠 | s | escuridão | 어둠이=어둠 깊습니다=깊다. | A escuridão é profunda.
+잠간 | d | um instante | 잠간 기다리십시오=기다리다. | Espere um instante. | No Sul, 잠깐.
+금시 | d | num instante, logo | 금시 돌아오겠습니다=돌아오다. | Volto num instante.
+그제 | s | anteontem (forma curta) | 그제 비가=비 왔습니다=오다. | Choveu anteontem.
+담요 | s | cobertor | 담요를=담요 덮습니다=덮다. | Cubro-me com o cobertor.
+수화기 | s | fone do telefone | 수화기를=수화기 듭니다=들다. | Pego o fone.
+발길 | s | passos, rumo | 발길을=발길 돌립니다=돌리다. | Mudo de rumo.
+명승지 | s | lugar pitoresco famoso | 이곳은=이곳 명승지입니다=명승지. | Este lugar é um ponto pitoresco famoso.
+몸단장 | s | arrumar-se, cuidar da aparência | 아침에=아침 몸단장을=몸단장 합니다=하다. | De manhã me arrumo.
+차라리 | d | antes, de preferência | 차라리 집에=집 갑시다=가다. | Vamos antes para casa.
+능히 | d | com capacidade, perfeitamente | 우리는=우리 능히 이깁니다=이기다. | Nós vencemos com certeza.
+기특하다 | a | ser admirável (dito de criança) | 아이가=아이 기특합니다=기특하다. | A criança é admirável.
+악독하다 | a | ser malvado, venenoso | 그는=그 악독합니다=악독하다. | Ele é perverso.
+검박하다 | a | ser simples, modesto (vida) | 생활이=생활 검박합니다=검박하다. | A vida é simples.
+유구하다 | a | ser milenar, de longa data | 우리 력사는=력사 유구합니다=유구하다. | Nossa história é milenar.
+절절하다 | a | ser ardente, profundo (sentimento) | 마음이=마음 절절합니다=절절하다. | O sentimento é profundo.
+번쩍 | d | de repente, num lampejo (erguer) | 손을=손 번쩍 듭니다=들다. | Ergo a mão de repente.
+벌벌 | d | tremendo (de medo ou frio) | 벌벌 떱니다=떨다. | Treme de medo.
+단숨에 | d | de uma vez, num fôlego | 단숨에 마십니다=마시다. | Bebo de uma vez.
+망탕 | d | à toa, sem critério (fala do Norte) | 돈을=돈 망탕 씁니다=쓰다. | Gasta dinheiro à toa. | Palavra do Norte.
+아들딸 | s | os filhos e as filhas | 아들딸이=아들딸 많습니다=많다. | Tem muitos filhos e filhas.
+형벌 | s | pena (castigo legal) | 형벌을=형벌 받았습니다=받다. | Recebeu uma pena.
+벌금 | s | multa | 벌금이=벌금 많습니다=많다. | A multa é alta.
+계약 | s | contrato | 계약을=계약 맺습니다=맺다. | Fecham um contrato.
+재물 | s | bens, riqueza | 재물을=재물 모읍니다=모으다. | Junta riquezas.
+권력 | s | poder, autoridade | 권력을=권력 잡았습니다=잡다. | Tomou o poder.
+압박 | s | opressão | 압박을=압박 받았습니다=받다. | Sofreu opressão.
+범죄자 | s | criminoso | 범죄자를=범죄자 잡았습니다=잡다. | Prenderam o criminoso.
+설화 | s | conto popular, lenda | 설화를=설화 읽습니다=읽다. | Leio um conto popular.
+서사시 | s | poema épico | 서사시를=서사시 씁니다=쓰다. | Escreve um poema épico.
+명작 | s | obra-prima | 이 소설은=소설 명작입니다=명작. | Este romance é uma obra-prima.
+수공업 | s | artesanato, ofícios manuais | 수공업을=수공업 배웁니다=배우다. | Aprendo um ofício manual.
+조국애 | s | amor ao torrão natal | 조국애가=조국애 강합니다=강하다. | O amor à pátria é forte.
+동지애 | s | camaradagem | 동지애가=동지애 깊습니다=깊다. | A camaradagem é profunda.
+인품 | s | caráter, personalidade | 인품이=인품 훌륭합니다=훌륭하다. | Tem um caráter admirável.
+취향 | s | gosto pessoal | 취향이=취향 다릅니다=다르다. | Os gostos são diferentes.
+더우기 | d | além disso, ainda por cima | 더우기 비가=비 옵니다=오다. | Ainda por cima está chovendo. | No Sul, 더욱이.
+똑바로 | d | reto, direito | 똑바로 서십시오=서다. | Fique em pé direito.
+말없이 | d | em silêncio, sem dizer nada | 말없이 웃습니다=웃다. | Sorri sem dizer nada.
+한없이 | d | infinitamente, sem limite | 한없이 기쁩니다=기쁘다. | Estou imensamente feliz.
+어울리다 | v | combinar; conviver | 옷이=옷 잘 어울립니다=어울리다. | A roupa combina bem.
+맞서다 | v | enfrentar | 적과=적 맞서=맞서다 싸웁니다=싸우다. | Luta enfrentando o inimigo.

@@ -1,0 +1,42 @@
+// = original title | title in English | traditional or modern | link or empty
+// Lyrics only for old, public-domain folk songs. For modern songs, only title, context and grammar.
+
+= 아리랑 | Arirang | traditional |
+n | A Korean folk song, known in the North and the South, with many regional versions. These are the most widespread lyrics.
+g | 는 before the noun: 버리고 가시는 님 is "the beloved who leaves me and goes". The description comes before the noun.
+g | The respectful 시 appears in 가시는, even when speaking of someone who is leaving.
+g | 못가서 joins 못 (cannot) and 아서: "unable to walk even ten ri".
+l | 아리랑 아리랑 아라리요 | Arirang, arirang, arariyo
+l | 아리랑고개를=고개 넘어간다=넘어가다 | Crossing over Arirang Pass
+l | 나를=나 버리고=버리다 가시는=가다 님은=님 | The beloved who leaves me and goes
+l | 십리도=십리 못가서=가다 발병난다=발병나다 | will not walk even ten ri before their feet hurt
+
+= 도라지 | Doraji | traditional |
+n | A folk song about gathering doraji, an edible mountain root. The lyrics vary from region to region.
+g | 여도 after ㅐ: 캐여도 is "even if you dig up". It is the same rule as in 되였다 and 피였다.
+g | 만 means "only": 한두뿌리만, "only one or two roots". The counter is attached to the number.
+g | 는다 and ㄴ다 are the written present, also used in lyrics: 넘는다.
+l | 도라지 도라지 백도라지 | Doraji, doraji, white doraji
+l | 심심산천에=심심산천 백도라지 | white doraji of the remote mountains
+l | 한두뿌리만=뿌리 캐여도=캐다 | even digging up just one or two roots
+l | 대바구니에=대바구니 철철 넘는다=넘다 | the bamboo basket is already brimming over
+
+= 반갑습니다 | Nice to meet you | modern |
+n | A very well-known welcome song from the North Korean repertoire, associated with the Pochonbo Electronic Ensemble. It often opens gatherings and performances.
+g | The title is an adjective in the formal style: 반갑다 + 습니다. The stem ends in a consonant, hence 습니다 and not ㅂ니다.
+g | Listen to how the pronunciation changes: ㅂ before ㄴ sounds like ㅁ, and the title is said [반갑씀니다].
+
+= 다시 만납시다 | Let's meet again | modern |
+n | A farewell song, often heard at the close of performances and gatherings.
+g | The title uses the invitation ㅂ시다: 만나다, 만납시다.
+g | 다시 means "again" and comes right before the verb.
+
+= 휘파람 | Whistle | modern |
+n | A love song popular in the North, also associated with the Pochonbo Electronic Ensemble. It is about a young man who whistles near the house of the one he loves.
+g | 휘파람을 불다 is "to whistle": the verb is 불다, the same as for the wind (바람이 불다).
+g | The ㄹ of 불다 drops before ㅂ니다 and ㄴ: 붑니다, 부는.
+
+= 내 나라 제일로 좋아 | My country is the best | modern |
+n | A patriotic song known in the North.
+g | 내 is the short form of 나의: "my". Compare with 우리 나라, "our country", which is more common in speech.
+g | 제일로 reinforces 제일 (the most, the best). The ending 좋아 is informal, without 습니다.

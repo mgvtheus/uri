@@ -59,9 +59,13 @@ const SOM = (() => {
   }
   const pronuncia = t => t.replace(/[가-힣]+/g, pedaco);
 
-  const INI = { ㄱ: "k", ㄲ: "kk", ㄴ: "n", ㄷ: "t", ㄸ: "tt", ㄹ: "r", ㅁ: "m", ㅂ: "p", ㅃ: "pp", ㅅ: "s", ㅆ: "ss", ㅇ: "", ㅈ: "tch", ㅉ: "ttch", ㅊ: "tchh", ㅋ: "kh", ㅌ: "th", ㅍ: "ph", ㅎ: "h" };
-  const MEIO = { ㄱ: "g", ㄷ: "d", ㅂ: "b", ㅈ: "dj" }; // entre sons vozeados
-  const VOG = { ㅏ: "a", ㅑ: "ya", ㅓ: "ó", ㅕ: "yó", ㅗ: "ô", ㅛ: "yô", ㅜ: "u", ㅠ: "yu", ㅡ: "û", ㅣ: "i", ㅐ: "é", ㅒ: "yé", ㅔ: "ê", ㅖ: "yê", ㅚ: "oê", ㅟ: "wi", ㅢ: "ûi", ㅘ: "wa", ㅝ: "wó", ㅙ: "wé", ㅞ: "wê" };
+  // Em inglês, a romanização McCune-Reischauer, base da usada na própria RPDC; em português, uma leitura para brasileiros.
+  const EN = typeof window !== "undefined" && window.LINGUA === "en";
+  const INI = EN ? { ㄱ: "k", ㄲ: "kk", ㄴ: "n", ㄷ: "t", ㄸ: "tt", ㄹ: "r", ㅁ: "m", ㅂ: "p", ㅃ: "pp", ㅅ: "s", ㅆ: "ss", ㅇ: "", ㅈ: "ch", ㅉ: "tch", ㅊ: "ch'", ㅋ: "k'", ㅌ: "t'", ㅍ: "p'", ㅎ: "h" }
+    : { ㄱ: "k", ㄲ: "kk", ㄴ: "n", ㄷ: "t", ㄸ: "tt", ㄹ: "r", ㅁ: "m", ㅂ: "p", ㅃ: "pp", ㅅ: "s", ㅆ: "ss", ㅇ: "", ㅈ: "tch", ㅉ: "ttch", ㅊ: "tchh", ㅋ: "kh", ㅌ: "th", ㅍ: "ph", ㅎ: "h" };
+  const MEIO = { ㄱ: "g", ㄷ: "d", ㅂ: "b", ㅈ: EN ? "j" : "dj" }; // entre sons vozeados
+  const VOG = EN ? { ㅏ: "a", ㅑ: "ya", ㅓ: "ŏ", ㅕ: "yŏ", ㅗ: "o", ㅛ: "yo", ㅜ: "u", ㅠ: "yu", ㅡ: "ŭ", ㅣ: "i", ㅐ: "ae", ㅒ: "yae", ㅔ: "e", ㅖ: "ye", ㅚ: "oe", ㅟ: "wi", ㅢ: "ŭi", ㅘ: "wa", ㅝ: "wŏ", ㅙ: "wae", ㅞ: "we" }
+    : { ㅏ: "a", ㅑ: "ya", ㅓ: "ó", ㅕ: "yó", ㅗ: "ô", ㅛ: "yô", ㅜ: "u", ㅠ: "yu", ㅡ: "û", ㅣ: "i", ㅐ: "é", ㅒ: "yé", ㅔ: "ê", ㅖ: "yê", ㅚ: "oê", ㅟ: "wi", ㅢ: "ûi", ㅘ: "wa", ㅝ: "wó", ㅙ: "wé", ㅞ: "wê" };
   const FIM = { ㄱ: "k", ㄴ: "n", ㄷ: "t", ㄹ: "l", ㅁ: "m", ㅂ: "p", ㅇ: "ng" };
   // Leitura em letras latinas, só para apoio no alfabeto. Recebe o resultado de pronuncia().
   function leitura(t) {

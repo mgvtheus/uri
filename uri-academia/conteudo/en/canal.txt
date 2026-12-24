@@ -1,0 +1,127 @@
+// Songs from the channel https://www.youtube.com/@SongsfromtheDPRK : original title | title in English
+// The lyrics are not stored here: they are in each video's description on YouTube. canal.py only stores word counts.
+3대전선 승리향해 앞으로 | Forward to victory on the three fronts
+《고난의 행군》정신으로 | With the spirit of the Arduous March
+강철의 사단 앞으로 | Forward, division of steel
+그 념원 총대로 빛내리 | We will make that wish shine with our arms
+그 위업 빛나라 김정일장군 | May the feats of General Kim Jong Il shine
+김일성대원수님을 영원히 높이 모시리 | We will forever honour Generalissimo Kim Il Sung
+김정일동지는 우리의 최고사령관 | Comrade Kim Jong Il is our Supreme Commander
+내 삶이 꽃펴난 곳 | The place where my life blossomed
+노래하는 우리 위성 | Our singing satellite
+높이 들어라 《ㅌ.ㄷ》의 기발 | Raise high the banner of the T.D. Union
+대동강의 해맞이 | Sunrise on the Taedong River
+대홍단 삼천리 | The vast expanse of Taehongdan
+더 높이 비약하자 나의 조국아 | Leap ever higher, my homeland
+더 좋은 래일로 | Towards a better tomorrow
+동방의 새 조선은 빛난다 | The new Korea of the East shines
+동지애의 노래 | Song of comradeship
+령장이 지켜 선 땅 | The land guarded by the great commander
+명령만 내리시라 우리 사단에 | Just give the order to our division
+발 맞춰 가자 하나둘셋 | Let us march in step, one, two, three
+밤하늘에 내리는 눈송이야 | O snowflakes falling from the night sky
+백두산군대 조선인민군 | Korean People's Army, the army of Mount Paektu
+백두산바람 분다 | The wind of Mount Paektu blows
+백두의 말발굽소리 | The sound of hoofbeats on Paektu
+백두의 행군길 이어 우리는 간다 | We continue the march that began on Paektu
+병사들 발걸음소리 | The sound of the soldiers' footsteps
+병사들은 군기와 함께 위훈 떨친다 | The soldiers win heroic feats with the colours
+병사들은 대답했네 | The soldiers answered
+병사여 총탄 재웟 | Soldier, load!
+병사의 발자욱 | The soldier's footprints
+병사의 행군길 | The soldier's marching road
+불멸의 선군령도 노래하네 | We sing of the immortal Songun leadership
+불패의 강국이여 앞으로 | Forward, invincible nation
+불패의 무적강군 나간다 | The invincible army advances
+붉은기높이 조선은 나간다 | Korea advances with the red flag held high
+붉은 철령 | The red Chol Pass
+빛나라 정일봉 | Shine, Jong Il Peak
+사회주의조국 찬가 | Hymn to the socialist homeland
+선군승리행진곡 | March of Songun victory
+선군의 기치따라 계속혁명 한길로 | Under the banner of Songun, on the single road of continued revolution
+선군혁명총진군가 | Song of the general advance of the Songun revolution
+수령님은 영원히 우리와 함께 계시네 | The leader is always with us
+수령님을 따라 천만리 당을 따라 천만리 | Ten million ri following the leader, ten million ri following the Party
+승리에서 승리에로 | From victory to victory
+승리의 나팔소리 | The bugle call of victory
+승리의 열병식 | The military parade of victory
+승리의 ５월 | May of victory
+신심드높이 가리라 | We will go on full of confidence
+어머니당에 드리는 노래 | Song dedicated to the mother Party
+영원한 심장의 노래 | Song of the eternal heart
+영원히 한길을 가리라 | We will follow one road forever
+오늘도 ７련대는 우리앞에 있어라 | The 7th Regiment is still at our head today
+오늘의 ７련대 되리라 | We will be the 7th Regiment of today
+오직 조국을 위하여 인민을 위하여 | Only for the homeland, for the people
+우리는 더 강해졌다 | We have grown stronger
+우리는 승리자 | We are the victors
+우리는 정보로 간다 | We march in parade step
+우리 대오 나갈 때 | When our ranks advance
+우리를 건드리는자 죽음을 면치못한다 | Whoever provokes us will not escape death
+우리 사단 앞으로 간다 | Our division goes forward
+우리 사단 행군해 간다 | Our division is on the march
+우리 식 우리 힘으로 | In our own way, with our own strength
+우리의 7.27 | Our 27 July
+우리의 붉은기 영원히 날려 가리 | We will keep our red flag flying forever
+우리의 신념 | Our conviction
+우리의 신념은 하나 | Our conviction is one
+우리의 총대는 용서치 않으리 | Our arms will not forgive
+우리의 총창우에 평화가 있다 | Peace rests on our bayonets
+우리의 행군길 | Our marching road
+우리 장군님 제일이야 | Our General is the best
+우리 중대에 사진사 왔네 | A photographer has come to our company
+위대한 내 나라 | My great country
+위대한 선군령장 만만세 | Long live the great Songun commander
+위대한 선군혁명 만세 | Long live the great Songun revolution
+위대한 우리 당 찬가 | Hymn to our great Party
+위대한 주체사상 만세 | Long live the great Juche idea
+인민은 부르며 따르네 | The people call out and follow
+일당백의 노래 | Song of one against a hundred
+장군님 걸음에 발을 맞추자 | Let us keep step with the General
+장군님과 붉은기 | The General and the red flag
+장군님께 다지는 맹세 | The pledge made to the General
+장군님께 영광을 | Glory to the General
+장군님 높이 모신 내 조국 | My homeland, which holds the General in high honour
+장군님 모시여 조선은 빛난다 | With the General, Korea shines
+장군님 백마타고 달리신다 | The General gallops on a white horse
+장군님 선군의 자욱 길이 전하라 | Pass down forever the General's Songun footsteps
+장군님은 백승의 령장 | The General is the commander of a hundred victories
+장군님은 빨찌산의 아들 | The General is a son of the guerrillas
+장군님은 새 세기를 향도하신다 | The General leads the new century
+장군님은 승리의 기치 | The General is the banner of victory
+장군님은 위대한 수호자 | The General is the great defender
+장군님은 전초선에 계시네 | The General is at the front-line post
+저녁노을 불탈 때 | When the evening glow burns
+전사들은 영광을 드리네 | The fighters offer glory
+전사의 념원 | The fighter's wish
+전선에서 전선에로 | From one front to another
+전진가 | Song of advance
+절세의 애국자 김정일장군 | General Kim Jong Il, peerless patriot
+정일봉에 안개 흐르네 | Mist drifts over Jong Il Peak
+정일봉의 우뢰소리 | The thunder of Jong Il Peak
+제２의 천리마대진군 앞으로 | Forward, second great Chollima march
+조국의 바다 지켜 전대 앞으로 | Forward, flotilla, to defend the homeland's sea
+조선아 너를 빛내리 | Korea, I will make you shine
+조선은 결심하면 한다 | When Korea decides, it does
+조선의 노래 | Song of Korea
+조선의 모습 | The image of Korea
+조선의 장군 | General of Korea
+조선의 힘 | The strength of Korea
+천리마 달린다 | Chollima gallops
+철령에 동이 튼다 | Day breaks over Chol Pass
+청춘과 용감성 | Youth and bravery
+청춘송가 | Ode to youth
+총대로 받들리 우리의 강성대국 | With arms we will uphold our powerful and prosperous nation
+총대로 시작한 혁명 총대로 완수하리 | The revolution begun with arms we will complete with arms
+최고사령관동지 건강을 축하함 | Good health to the comrade Supreme Commander
+최고사령관동지를 위하여 복무함 | We serve the comrade Supreme Commander
+친근한 우리 최고사령관 | Our beloved Supreme Commander
+필승의 그 신념 빛내가리라 | We will make the conviction of sure victory shine
+하나밖에 없는 조국을 위하여 | For the one and only homeland
+혁명군가높이 승리해 가리라 | Singing revolutionary songs aloud, we will win
+혁명의 눈보라 | The blizzard of revolution
+혁명의 수뇌부 결사옹위하리라 | We will defend the headquarters of the revolution with our lives
+혼연일체 | United as one
+홰불의 대하 흐른다 | The great river of torches flows
+훈련 또 훈련 | Training and more training
+３대장군의 총 | The guns of the three generals

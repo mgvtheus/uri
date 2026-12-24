@@ -17,11 +17,16 @@ RAIZ = Path(__file__).parent
 CONTEUDO, SITE = RAIZ / "conteudo", RAIZ / "site"
 CLASSES = {"s": "substantivo", "v": "verbo", "a": "adjetivo", "d": "advérbio", "n": "número ou contador",
            "p": "pronome ou demonstrativo", "x": "expressão"}
+CLASSES_EN = {"s": "noun", "v": "verb", "a": "adjective", "d": "adverb", "n": "number or counter",
+              "p": "pronoun or demonstrative", "x": "expression"}
 erros = []
+LINGUA = "pt"  # "en": lê de conteudo/en/ o que houver lá (mesmo coreano, explicações em inglês)
 
 
 def linhas(nome):
     arq = CONTEUDO / nome
+    if LINGUA == "en" and (CONTEUDO / "en" / nome).exists():
+        arq = CONTEUDO / "en" / nome
     if not arq.exists():
         erros.append(f"falta o arquivo {nome}")
         return
@@ -129,7 +134,7 @@ def ler():
         elif c[0] in ("n", "g") and len(c) >= 2:
             musicas[-1][c[0]].append(" | ".join(c[1:]))
         elif c[0] == "l" and len(c) == 3:
-            if musicas[-1]["k"] != "tradicional":
+            if musicas[-1]["k"] not in ("tradicional", "traditional"):
                 erros.append(f"{onde}: letra só em canção tradicional (domínio público)")
             musicas[-1]["l"].append({"f": frase(c[1], lemas, onde), "ft": c[2]})
         else:
@@ -150,7 +155,7 @@ def ler():
         else:
             erros.append(f"{onde}: linha fora do formato")
     return dict(unidades=unidades, palavras=palavras, apoio=apoio, gramatica=gramatica, textos=textos,
-                musicas=musicas, aulas=aulas, alfabeto=alfabeto, classes=CLASSES)
+                musicas=musicas, aulas=aulas, alfabeto=alfabeto, classes=CLASSES_EN if LINGUA == "en" else CLASSES)
 
 
 def hanja(d):
@@ -264,23 +269,54 @@ def icones():
         img.save(SITE / f"{nome}.png")
 
 
+def sentidos(d, onde=""):
+    vistos = {}
+    for p in d["palavras"]:  # escrever a palavra a partir da tradução exige sentidos diferentes
+        if p["pt"].lower() in vistos:
+            erros.append(f"{onde}'{p['h']}' e '{vistos[p['pt'].lower()]}' têm a mesma tradução: {p['pt']}")
+        vistos[p["pt"].lower()] = p["h"]
+
+
+def ingles(pt):
+    """A mesma base em inglês: o coreano tem de ser idêntico ao do português, só mudam as explicações."""
+    global LINGUA
+    LINGUA = "en"
+    d = ler()
+    if [p["h"] for p in d["palavras"]] != [p["h"] for p in pt["palavras"]] or [p["f"] for p in d["palavras"]] != [p["f"] for p in pt["palavras"]]:
+        erros.append("en/palavras.txt: as palavras ou frases coreanas não batem com palavras.txt")
+    for k in ("gramatica", "textos", "unidades", "musicas", "aulas"):
+        if len(d[k]) != len(pt[k]):
+            erros.append(f"en: {k} tem {len(d[k])} itens e o português tem {len(pt[k])}")
+    titulos = {}
+    for _, l in linhas("canal.txt"):
+        c = campos(l)
+        if len(c) == 2:
+            titulos[c[0]] = c[1]
+    d["canal"] = [{**m, "pt": titulos.get(m["t"], m["pt"])} for m in pt["canal"]]
+    hanja(d)
+    frequencias(d)
+    sentidos(d, "en: ")
+    LINGUA = "pt"
+    return d
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     d = ler()
     d["canal"] = canal(d)
     hanja(d)
     frequencias(d)
-    vistos = {}
-    for p in d["palavras"]:  # escrever a palavra a partir do português exige sentidos diferentes
-        if p["pt"].lower() in vistos:
-            erros.append(f"'{p['h']}' e '{vistos[p['pt'].lower()]}' têm a mesma tradução: {p['pt']}")
-        vistos[p["pt"].lower()] = p["h"]
+    sentidos(d)
+    en = ingles(d) if (CONTEUDO / "en" / "palavras.txt").exists() else None
     if erros:
         sys.exit(f"{len(erros)} problema(s). Corrija antes de continuar:\n" + "\n".join(erros[:60]))
     d["gravacoes"] = gravacoes()
     if not (SITE / "icone-512.png").exists() or "--icones" in sys.argv:
         icones()
     (SITE / "dados.js").write_text("const DADOS=" + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
+    if en:
+        en["gravacoes"] = d["gravacoes"]
+        (SITE / "dados-en.js").write_text("const DADOS=" + json.dumps(en, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
     # A versão muda quando qualquer arquivo do app muda, para os aparelhos se atualizarem.
     for f in SITE.glob("*.js*"):
         if re.search(r"sb_secret_\w{8}", f.read_text(encoding="utf-8")):

@@ -1,0 +1,625 @@
+// Hanja roots, for those who already have some vocabulary. Traditional forms, readings in the Northern norm.
+// # lesson | explanation
+// 字 | 뜻 음 | meaning in English | course words in hanja (mixed hangul allowed; 車(거) forces a different reading)
+// ? 火力 | meaning word outside the course, for the student to deduce; only with roots already seen
+// + 字 음 meaning supporting root, which only helps to explain a word
+
+# People and country | Almost half the words in the newspaper come from Chinese roots. Each root is a syllable with its own meaning: 인 is person, 민 is people, and 인민 is the people. In the North, hanja is not written in daily life. What helps is recognising the root inside the hangul.
+人 | 사람 인 | person | 人民 人間 人才 人生 本人 老人 軍人 詩人
+民 | 백성 민 | people | 人民 農民 民族 公民 民主 民謠
+國 | 나라 국 | country | 國家 祖國 外國 中國 全國 國旗 國際 國境
+家 | 집 가 | house; specialist | 家族 家庭 國家 作家 畵家 革命家
+女 | 녀자 녀 | woman | 女子 女性 少女 子女 孫女 處女
+男 | 사나이 남 | man | 男子 男便
+子 | 아들 자 | son; suffix for objects | 女子 男子 子息 孫子 帽子 椅子
+生 | 날 생 | to be born, to live, life | 學生 先生 生日 生活 生命 人生 生産
+者 | 사람 자 | one who does | 記者 勞動者 學者 患者 參加者 指導者
+員 | 인원 원 | member, person in charge | 黨員 敎員 委員 會員 大員 職員
+? 國民 | the people of a country, citizens
+? 女人國 | “land of women”
+? 家人 | people of the household
+
+# Sky, earth and elements | These roots make up the days of the week: 월 moon, 화 fire, 수 water, 목 wood, 금 metal, 토 earth, 일 sun. Watch out for identical sounds: 수 can be water (水), hand (手) or number (數).
+日 | 날 일 | sun, day | 日曜日 每日 生日 日課 紀念日
+月 | 달 월 | moon, month | 月曜日 月 歲月
+火 | 불 화 | fire | 火曜日 火藥
+水 | 물 수 | water | 水曜日 水産 水素 湖水
+木 | 나무 목 | wood, tree | 木曜日 木材
+金 | 쇠 금 | metal, gold, money | 金曜日 金屬 資金
+土 | 흙 토 | earth, soil | 土曜日 土地 國土 領土 土壤 土臺
+山 | 메 산 | mountain | 山 鑛山 登山 金剛山
+海 | 바다 해 | sea | 海岸 海軍 海上
+天 | 하늘 천 | sky, heaven | 天里馬 天井
+? 水力 | water power, hydraulic energy
+? 火山 | volcano (“mountain of fire”)
+? 山水 | mountains and waters, landscape
+? 海女 | woman diver (“woman of the sea”)
+
+# Size and position | With the position roots you can build the map: 상 above, 하 below, 중 middle, 내 inside, 외 outside.
+大 | 큰 대 | big | 大學 大會 大門 偉大하다 大衆 擴大하다 大陸
+小 | 작을 소 | small | 小學校 小說 縮小하다
+中 | 가운데 중 | middle, centre | 中央 中心 中學校 集中하다 中國 中間 中旬
+上 | 웃 상 | above | 上旬 最上 海上 以上 
+下 | 아래 하 | below | 地下 地下鐵道 以下 下旬
+前 | 앞 전 | before, front | 午前 前進 以前
+後 | 뒤 후 | after, behind | 午後 後代 最後 以後 後孫
+內 | 안 내 | inside | 內部 內容 內閣 案內하다
+外 | 바깥 외 | outside | 外國 外部 外交 除外하다
+高 | 높을 고 | high | 最高 高地 高貴하다 高度 高尙하다
+? 大海 | the open sea (“great sea”)
+? 高山 | high mountain
+? 國內 | inside the country
+? 海外 | abroad, overseas
+
+# School and words | 학 (學) is the most productive school root. After a noun, 학 becomes "the study of": 문학, 과학, 화학.
+學 | 배울 학 | to learn, study | 學生 學校 大學 科學 文學 化學 數學 學習 見學하다
+校 | 학교 교 | school | 學校 小學校 中學校 校長
+敎 | 가르칠 교 | to teach | 敎育 敎室 敎員 敎授 敎訓 敎科書 敎養하다
+文 | 글 문 | writing, culture | 文學 文化 文章 文法 文字 文明 文書
+字 | 글자 자 | letter, character | 文字 글字 漢字 字母 數字
+語 | 말씀 어 | language, speech | 單語 言語 英語 主語 述語
+問 | 물을 문 | to ask | 問題 質問 訪問하다 學問 顧問
+題 | 제목 제 | title, topic | 問題 題目 主題 課題 宿題
+知 | 알 지 | to know | 知識 知能 通知
+識 | 알 식 | to recognise | 知識 意識 認識
+? 校門 | school gate
+? 大文字 | capital letter (“big letter”)
+? 學校長 | school principal
+? 國語 | national language
+
+# Work and production | 업 (業) is occupation: agriculture is 농업, industry is 공업, commerce is 상업. 장 (場) is the place where something is done.
+工 | 만들 공 | work, making | 工場 工業 工事 人工 加工하다
+場 | 마당 장 | place, ground | 工場 農場 市場 劇場 廣場 運動場 競技場 場所
+農 | 농사 농 | farming | 農民 農場 農村 農業 農事 農藥 農機械 農作物
+業 | 일 업 | occupation, line of work | 工業 農業 商業 職業 企業 事業 卒業하다
+産 | 낳을 산 | to produce, to give birth | 生産 水産 財産 共産黨 共産主義 生産量
+商 | 장사 상 | trade | 商店 商業 商品
+店 | 가게 점 | shop | 商店 百貨店 
+物 | 물건 물 | thing | 物件 動物 植物 人物 建物 博物館 物體 物質
+品 | 물건 품 | article, product | 製品 作品 商品 紀念品 食料品 品種 品性
+機 | 틀 기 | machine; occasion | 機械 飛行機 機會 機關 農機械 昇降機
+? 農産物 | agricultural produce
+? 工學 | engineering (“study of making”)
+? 商人 | merchant
+? 産地 | place of production
+
+# Going, coming and moving | 동 (動) is movement. 력 (力), force, is part of hundreds of words. In the North, 력 keeps its ㄹ at the start: 력사, 력량.
+車 | 수레 차 | vehicle | 車 汽車 自動車 自轉車(거) 列車 停車(거)場 乘用車
+道 | 길 도 | road; doctrine | 道路 鐵道 道德 軌道 地下鐵道 方道 報道하다
+路 | 길 로 | way, route | 道路 路線 路程 經路 航路 進路
+行 | 갈 행 | to go, to act | 飛行機 旅行 行動 進行하다 實行하다 行軍 執行하다 行爲
+動 | 움직일 동 | to move | 運動 活動 動物 行動 自動車 勞動 動力 感動
+運 | 옮길 운 | to transport; luck | 運動 運命 運轉하다 運搬하다 運營하다
+出 | 날 출 | to go out | 出發하다 出口 進出하다 輸出하다 出演하다 出版하다 出現하다 出生하다
+入 | 들 입 | to enter | 入口 入學하다 導入하다 輸入하다 記入하다 入力하다
+來 | 올 래 | to come | 來日 來年 未來 將來 原來 由來
+力 | 힘 력 | force, strength | 努力 能力 勢力 協力 電力 力量 實力 想像力
+? 入場 | entry into a venue
+? 人力車 | rickshaw (“human-powered vehicle”)
+? 出入 | entry and exit
+? 動力車 | motor vehicle, power car
+
+# Time | 시 (時) is hour, 년 (年) is year, 대 (代) is era or generation. 신 (新) is new, 고 (古) is ancient.
+年 | 해 년 | year | 年 來年 昨年 今年 少年 靑年 年代 豐年 學年
+時 | 때 시 | hour, time | 時間 時代 時計 時期 時刻 臨時 同時
+間 | 사이 간 | interval, space | 時間 人間 期間 空間 中間 瞬間 間隔 週間
+期 | 기간 기 | period | 時期 期間 學期 期待하다 全盛期
+代 | 대신할 대 | era; to substitute | 時代 代表 後代 世代 現代 代身하다 代辯人 古代
+世 | 세상 세 | world, generation | 世上 世界 世代 世紀
+新 | 새 신 | new | 新聞 革新 更新하다 新鮮하다 斬新하다 最新
+古 | 예 고 | ancient | 古朝鮮 古代 古典
+初 | 처음 초 | first, beginning | 初級中學校 初旬 最初 當初 初步
+最 | 가장 최 | the most | 最高 最近 最後 最上 最强 最大 最初
+? 新年 | new year
+? 古物 | antique, old object
+? 新人 | newcomer, new face
+? 古代人 | people of antiquity
+
+# State and society | 주의 (主義) is "-ism": 사회주의, 자본주의, 공산주의. 회 (會) is a meeting: 회의, 대회, 위원회.
+政 | 정사 정 | government | 政治 政府 政策 政權 行政
+治 | 다스릴 치 | to govern; to cure | 政治 治療
+黨 | 무리 당 | party | 黨 黨員 勞動黨 共産黨 黨細胞
+主 | 주인 주 | master, main | 主人 主體 主席 民主 主權 主題 主張하다 地主
+義 | 옳을 의 | justice, duty | 義務 社會主義 正義 資本主義 意義 義理 共産主義
+革 | 고칠 혁 | to renew; leather | 革命 革新 變革 革命家
+命 | 목숨 명 | life; order | 革命 生命 運命 命令 使命 壽命 任命하다
+社 | 모일 사 | association | 社會 通信社 社會主義 新聞社
+會 | 모일 회 | meeting | 會議 社會 大會 委員會 會談 會員 機會 會館 宴會
+共 | 함께 공 | together | 共和國 共同 共産黨 共産主義 共通點 共通
+? 主食 | staple food
+? 會社員 | company employee (a Southern word)
+? 民主黨 | democratic party
+? 主動力 | main driving force
+
+# War and peace | 군 (軍) is army and 전 (戰) is combat. Careful: 전 can also be electric (電), all (全) or before (前).
+軍 | 군사 군 | army | 軍人 軍隊 海軍 空軍 人民軍 將軍 軍事 軍服 獨立軍
+戰 | 싸움 전 | combat | 戰爭 戰士 戰鬪 作戰 戰友 戰勝 挑戰 戰線
+兵 | 군사 병 | soldier | 兵士 兵力 閱兵式
+平 | 평평할 평 | flat, calm | 平和 平和롭다 平壤 平凡하다 平等하다 平均 平面
+和 | 화할 화 | harmony | 平和 共和國 調和 溫和하다 和睦하다
+勝 | 이길 승 | to win | 勝利 必勝 戰勝 決勝
+利 | 리로울 리 | benefit; sharp | 勝利 便利하다 利益 利用하다 有利하다 不利하다 權利
+敵 | 원쑤 적 | enemy | 敵 敵手 敵對 無敵
+强 | 굳셀 강 | strong | 强하다 强國 强力하다 强化하다 强調하다 最强 强要하다
+武 | 군사 무 | arms, military | 武器 武力 武裝 核武器
+? 强兵 | strong soldiers
+? 海戰 | naval battle
+? 敵軍 | enemy army
+? 軍用車 | military vehicle
+
+# Thinking and feeling | 심 (心) is heart and mind: 결심 is decision, 관심 is interest, 핵심 is the core.
+思 | 생각 사 | to think | 思想 意思
+想 | 생각할 상 | idea, to imagine | 思想 想像하다 理想 感想 回想하다
+心 | 마음 심 | heart, centre | 中心 決心 關心 心臟 核心 良心 忠心 愛國心 好奇心 自負心
+情 | 뜻 정 | feeling | 感情 熱情 表情 友情 同情 人情 情勢 情報
+意 | 뜻 의 | intention, meaning | 意見 意志 意味 意圖 注意 決意 意識 同意하다 故意
+志 | 뜻 지 | will | 意志 同志 鬪志
+感 | 느낄 감 | to feel | 感謝하다 感情 感動 感激 感氣 感銘
+信 | 믿을 신 | to trust; message | 信念 通信 信賴 確信 信號 信心 通信社
+念 | 생각할 념 | thought | 信念 理念 紀念日 念願 槪念
+愛 | 사랑 애 | love | 愛國 愛國心 愛國者 敬愛하다 慈愛롭다
+? 愛人 | beloved person
+? 人心 | public sentiment, people's hearts
+? 中心人物 | central figure
+? 信義 | trust and duty, loyalty
+
+# Family and living together | 동 (同) is same, together. 동지 (同志) are those of the same will; 동무 is a native Korean word, with no hanja.
+父 | 아버지 부 | father | 父母 祖父
+母 | 어머니 모 | mother | 父母 字母
+兄 | 맏 형 | elder brother | 兄님 兄弟
+弟 | 아우 제 | younger brother | 兄弟 弟子
+友 | 벗 우 | friend | 友情 戰友 親友
+親 | 친할 친 | intimate; relative | 親戚 親舊 親切하다 親善 親하다 親近하다 兩親
+同 | 같을 동 | same, together | 同志 同時 共同 同胞 同情 同行하다 協同農場 同意하다
+交 | 사귈 교 | to exchange, to associate | 外交 交通 交流 交換하다
+相 | 서로 상 | mutual; appearance | 相逢 相對的 首相 眞相
+禮 | 례절 례 | courtesy, rite | 禮節 敬禮 禮物
+? 父子 | father and son
+? 同學 | fellow student
+? 親母 | birth mother
+? 交戰 | to engage in combat
+
+# Speaking and informing | 보 (報) is to inform: 정보, 보도, 보고. 통 (通) is to pass through: 교통, 통신, 통역.
+言 | 말씀 언 | spoken word | 言語 名言 宣言하다 確言하다 言明하다 言及하다
+話 | 말씀 화 | talk | 電話 對話 談話 손電話 童話
+說 | 말씀 설 | to explain, to tell | 說明하다 小說 演說 傳說 解說 長篇小說
+論 | 론할 론 | to debate | 理論 討論 結論 討論하다 論說
+記 | 적을 기 | to record | 記者 記錄 記憶하다 日記 記念 
+報 | 알릴 보 | to inform; to repay | 情報 報告 報道하다 報答하다 電報
+通 | 통할 통 | to pass, to communicate | 通信 交通 通譯 普通 通過하다 共通點 通하다
+聞 | 들을 문 | to hear | 新聞 所聞 見聞
+發 | 필 발 | to emit, to set out | 發展 出發하다 發表하다 發見하다 發明하다 發音 發射하다 發電所 發揮하다 發達하다
+表 | 겉 표 | surface, to express | 發表하다 代表 表現 表示하다 表情 代表團 圖表 表面
+? 言論 | the press, published opinion
+? 話題 | topic of conversation
+? 通話 | telephone conversation
+? 發言 | remarks, taking the floor
+
+# Science and technology | 화 (化) at the end of a word is "-isation": 현대화, 기계화, 자동화. It is one of the most useful endings in the newspaper.
+科 | 과목 과 | subject, branch | 科學 敎科書 科目 科學者 科學的
+技 | 재주 기 | skill, technique | 技術 技術者 技能 競技 演技 競技場
+術 | 재주 술 | art, method | 技術 藝術 美術 藝術人 戰術
+理 | 리치 리 | reason, principle | 理論 眞理 原理 理由 理解하다 管理하다 修理하다 處理하다 料理 心理 總理 理念
+數 | 셈 수 | number | 數學 數字 多數 個數 無數하다
+計 | 셀 계 | to count, to plan | 計劃 時計 溫度計 計算하다 設計 設計하다
+化 | 될 화 | to become, -isation | 化學 文化 變化 現代化 機械化 自動化 强化하다 化學者
+氣 | 기운 기 | air, energy | 電氣 空氣 氣溫 感氣 氣候 氣體 濕氣 氣分 蒸氣
+電 | 번개 전 | electricity | 電氣 電話 電燈 電子 電力 電流 電壓 電動機 停電
+光 | 빛 광 | light | 榮光 觀光 光景 光線
+? 電車 | tram, electric train
+? 數理 | mathematics and logic
+? 國有化 | nationalisation
+? 光學 | optics (“study of light”)
+
+# Qualities | Many of these roots take 하다 and become adjectives: 중요하다, 정확하다, 완전하다, 특별하다.
+重 | 무거울 중 | heavy, important | 重要하다 貴重하다 重大하다 嚴重하다 重力 所重하다 尊重하다 重視하다
+要 | 요긴할 요 | essential, to want | 重要하다 必要하다 要求 主要 要素 要因
+特 | 특별할 특 | special | 特別하다 特色 特徵 特性 特히 特殊하다 獨特하다 特出하다
+別 | 다를 별 | to separate, different | 特別하다 離別 作別 區別하다 各別하다 個別的
+正 | 바를 정 | correct | 正確하다 正當하다 正義 正直하다 正常 正面 正式 正確性
+直 | 곧을 직 | straight, direct | 正直하다 直接 直接的 率直하다 直線 直徑
+完 | 완전할 완 | complete | 完成하다 完全하다 完工하다 完遂하다 完璧하다
+全 | 온전할 전 | all, whole | 全體 完全하다 安全 全國 全部 全面的 全員會議
+安 | 편안할 안 | peace, safety | 安全 安寧 安定 不安 便安하다 安寧히
+定 | 정할 정 | to fix, to decide | 定하다 決定 認定하다 規定하다 安定 設定하다 一定하다 測定하다 否定하다
+? 正門 | main gate
+? 全文 | full text
+? 特定 | specific, particular
+? 安心 | peace of mind (“heart at ease”)
+
+# Creating and advancing | 건설, 발전, 창조, 전진: the vocabulary of economic headlines comes almost entirely from here.
+建 | 세울 건 | to erect | 建設 建物 建設하다 建築物 創建 創建하다
+設 | 베풀 설 | to set up | 建設 設計 設備 設置하다 設定하다 創設하다 施設
+作 | 지을 작 | to make, work | 作家 作品 作業 創作하다 製作하다 始作하다 作成하다 作戰 動作
+成 | 이룰 성 | to accomplish, to become | 完成하다 成果 成長 成功 達成하다 構成 造成하다 作成하다 結成하다
+造 | 지을 조 | to manufacture | 創造하다 造成하다 造船所 改造하다 構造 製造하다
+創 | 비롯할 창 | to create, to begin | 創造하다 創立 創建 創作하다 創設하다 獨創的 創造性
+立 | 설 립 | to stand, to found | 創立 獨立 確立하다 立場 自立 樹立하다 獨立的 立證하다
+開 | 열 개 | to open | 開發하다 開拓하다 開幕하다 展開하다 開城
+展 | 펼 전 | to unfold, to exhibit | 發展 展覽會 展望 展示하다 展開하다 進展
+進 | 나아갈 진 | to advance | 前進 先進的 進行하다 推進하다 進步 進化 進出하다
+? 開校 | opening of a school
+? 建國 | founding of the country
+? 進水 | launching of a ship
+? 自立心 | spirit of independence
+
+# Building blocks | These roots work as a prefix or suffix in almost any word. 적 (的) makes "-ic, -al"; 성 (性) makes "-ness, -ity"; 불, 무, 비 and 미 negate in four different ways.
+的 | 과녁 적 | -ic, -al (adjective) | 積極的 歷史的 科學的 具體的 世界的 政治的 經濟的 社會的 全面的
+性 | 성품 성 | nature; -ness, -ity | 性格 特性 自主性 創造性 人間性 可能性 重要性 女性 品性 意識性
+不 | 아닐 불 | not (before a quality) | 不幸 不利하다 不安 不便하다 不可能하다 不(부)足하다 不滅 不必要하다
+無 | 없을 무 | without | 無限하다 無窮하다 無盡하다 無視하다 無秩序하다 無敵 無比 無數하다
+非 | 아닐 비 | is not; wrong | 非常하다 非凡하다 非常히 非難
+未 | 아닐 미 | not yet | 未來 未安하다 未滿
+反 | 돌이킬 반 | against, to turn back | 反對하다 反映하다 反復하다 反應 反抗하다
+自 | 스스로 자 | by oneself | 自己 自身 自由 自動車 自轉車(거) 自立 自覺 自然 自動化 自力更生 自主性
+各 | 각각 각 | each | 各地 各種 各界 各級 各各 各別하다
+總 | 거느릴 총 | general, overall | 總祕書 總理 總聯 總和하다
+? 不動 | immovable, unshakeable
+? 無人 | unmanned, without people
+? 未完成 | unfinished
+? 反革命 | counter-revolution
+
++ 才 재 talent
++ 本 본 base
++ 老 로 old
++ 詩 시 poetry
++ 族 족 clan
++ 公 공 public
++ 謠 요 song
++ 祖 조 ancestor
++ 旗 기 flag
++ 際 제 between
++ 境 경 border
++ 庭 정 courtyard
++ 畵 화 painting
++ 少 소 few, young
++ 孫 손 grandchild
++ 處 처 place
++ 便 편 convenient
++ 息 식 to breathe
++ 帽 모 hat
++ 椅 의 chair
++ 先 선 before
++ 活 활 alive
++ 勞 로 toil
++ 患 환 illness
++ 參 참 to take part
++ 加 가 to add
++ 指 지 to point
++ 導 도 to guide
++ 委 위 to entrust
++ 職 직 post
++ 曜 요 day of the week
++ 每 매 every
++ 休 휴 to rest
++ 課 과 lesson, task
++ 紀 기 to mark
++ 歲 세 year, age
++ 藥 약 medicine
++ 素 소 element
++ 湖 호 lake
++ 材 재 material
++ 屬 속 to belong
++ 資 자 resources
++ 地 지 land, place
++ 領 령 to rule
++ 壤 양 soil
++ 臺 대 platform
++ 鑛 광 ore
++ 登 등 to climb
++ 剛 강 firm
++ 岸 안 shore
++ 里 리 league
++ 馬 마 horse
++ 井 정 well
++ 門 문 gate
++ 偉 위 grand
++ 衆 중 crowd
++ 擴 확 to widen
++ 陸 륙 dry land
++ 縮 축 to shrink
++ 央 앙 centre
++ 集 집 to gather
++ 旬 순 ten days
++ 以 이 from, starting at
++ 鐵 철 iron
++ 午 오 noon
++ 線 선 line
++ 部 부 part
++ 容 용 to contain
++ 閣 각 cabinet
++ 案 안 plan
++ 除 제 to remove
++ 貴 귀 precious
++ 度 도 degree
++ 尙 상 noble
++ 習 습 to practise
++ 見 견 to see
++ 長 장 chief;long
++ 育 육 to raise
++ 室 실 room
++ 授 수 to give, to teach
++ 訓 훈 to instruct
++ 書 서 writing
++ 養 양 to nourish
++ 章 장 chapter
++ 法 법 law, method
++ 明 명 bright, clear
++ 漢 한 China
++ 單 단 simple
++ 英 영 England
++ 述 술 to narrate
++ 質 질 quality
++ 訪 방 to visit
++ 顧 고 to look back
++ 目 목 eye
++ 宿 숙 to lodge
++ 能 능 able
++ 常 상 usual
++ 認 인 to recognise
++ 事 사 matter
++ 市 시 city, market
++ 劇 극 theatre
++ 廣 광 broad
++ 競 경 to compete
++ 所 소 place
++ 村 촌 village
++ 械 계 apparatus
++ 企 기 to plan
++ 卒 졸 to finish
++ 財 재 goods
++ 量 량 quantity
++ 百 백 hundred
++ 貨 화 merchandise
++ 食 식 to eat
++ 堂 당 hall
++ 件 건 item
++ 植 식 to plant
++ 博 박 vast
++ 館 관 public building
++ 體 체 body
++ 製 제 to manufacture
++ 料 료 ingredient
++ 種 종 kind, species
++ 飛 비 to fly
++ 關 관 to relate
++ 昇 승 to rise
++ 降 강 to descend
++ 汽 기 steam
++ 轉 전 to turn
++ 列 렬 row
++ 停 정 to stop
++ 乘 승 to ride
++ 用 용 to use
++ 德 덕 virtue
++ 軌 궤 rail
++ 方 방 direction;manner
++ 程 정 stage
++ 經 경 to pass through
++ 航 항 to navigate
++ 旅 려 travel
++ 實 실 real
++ 執 집 to hold
++ 爲 위 to do
++ 搬 반 to carry
++ 營 영 to manage
++ 口 구 mouth
++ 輸 수 to transport
++ 演 연 to perform
++ 版 판 printing
++ 現 현 present
++ 將 장 future;general
++ 原 원 origin
++ 由 유 reason
++ 努 노 to strive
++ 勢 세 power
++ 協 협 to cooperate
++ 像 상 image
++ 昨 작 yesterday
++ 今 금 now
++ 靑 청 blue-green, young
++ 豐 풍 abundant
++ 刻 각 to carve
++ 臨 림 to be faced with
++ 空 공 empty, sky
++ 瞬 순 to blink
++ 隔 격 to separate
++ 週 주 week
++ 待 대 to wait
++ 盛 성 prosperous
++ 身 신 body
++ 辯 변 to speak for
++ 界 계 limit, world
++ 更 갱 again
++ 鮮 선 fresh
++ 斬 참 to cut
++ 朝 조 morning
++ 典 전 model
++ 級 급 level
++ 當 당 due
++ 步 보 step
++ 近 근 near
++ 府 부 government office
++ 策 책 plan
++ 權 권 power
++ 療 료 to cure
++ 細 세 fine
++ 胞 포 cell
++ 席 석 seat
++ 張 장 to stretch
++ 務 무 duty
++ 變 변 to change
++ 令 령 command
++ 使 사 to send, to charge with
++ 壽 수 longevity
++ 任 임 charge
++ 議 의 to deliberate
++ 談 담 to converse
++ 宴 연 banquet
++ 點 점 point
++ 隊 대 troop
++ 服 복 clothes
++ 獨 독 alone
++ 爭 쟁 to dispute
++ 士 사 warrior, professional
++ 鬪 투 to fight
++ 決 결 to decide
++ 挑 도 to provoke
++ 閱 열 to review
++ 式 식 ceremony
++ 凡 범 common
++ 等 등 equal
++ 均 균 even
++ 面 면 face
++ 調 조 to adjust
++ 溫 온 warm
++ 睦 목 concord
++ 必 필 certainly
++ 益 익 gain
++ 有 유 to have
++ 手 수 hand
++ 對 대 facing
++ 器 기 instrument
++ 裝 장 to equip
++ 核 핵 nucleus
++ 回 회 to return
++ 臟 장 internal organ
++ 良 량 good
++ 忠 충 loyal
++ 好 호 to like
++ 奇 기 strange
++ 負 부 to carry
++ 熱 열 heat
++ 味 미 taste
++ 圖 도 drawing
++ 注 주 to pour
++ 故 고 intentional;accident
++ 謝 사 to thank
++ 激 격 intense
++ 銘 명 to engrave
++ 賴 뢰 to rely on
++ 確 확 certain
++ 號 호 sign, number
++ 願 원 to wish
++ 槪 개 general
++ 敬 경 to respect
++ 慈 자 affectionate
++ 誼 의 bond
++ 戚 척 relative
++ 舊 구 old
++ 切 절 close
++ 善 선 good
++ 兩 량 both
++ 流 류 to flow
++ 換 환 to exchange
++ 逢 봉 to meet
++ 首 수 head
++ 互 호 mutual
++ 眞 진 true
++ 節 절 norm;festival
++ 婚 혼 marriage
++ 名 명 name
++ 宣 선 to declare
++ 及 급 to reach
++ 童 동 child
++ 傳 전 to hand down
++ 解 해 to untie
++ 篇 편 piece of writing
++ 討 토 to discuss
++ 結 결 to tie
++ 錄 록 to register
++ 憶 억 to remember
++ 告 고 to tell
++ 答 답 to answer
++ 譯 역 to translate
++ 普 보 general
++ 過 과 to pass
++ 音 음 sound
++ 射 사 to shoot
++ 揮 휘 to wave
++ 達 달 to reach
++ 示 시 to show
++ 團 단 group
++ 藝 예 art
++ 美 미 beauty
++ 管 관 to manage
++ 修 수 to repair
++ 多 다 many
++ 個 개 unit
++ 劃 획 to draw a line
++ 算 산 to calculate
++ 候 후 climate
++ 濕 습 damp
++ 分 분 part
++ 蒸 증 to evaporate
++ 燈 등 lamp
++ 壓 압 pressure
++ 榮 영 glory
++ 觀 관 to observe
++ 復 복 to recover
++ 景 경 scenery
++ 嚴 엄 severe
++ 尊 존 to revere
++ 視 시 to look
++ 求 구 to seek
++ 因 인 cause
++ 色 색 colour
++ 徵 징 sign
++ 殊 수 distinct
++ 離 리 to move away
++ 區 구 to separate
++ 率 솔 frank
++ 徑 경 shortcut
++ 遂 수 to carry out
++ 璧 벽 jade
++ 寧 녕 calm
++ 規 규 rule
++ 一 일 one
++ 測 측 to measure
++ 否 부 to deny
++ 築 축 to build
++ 備 비 to prepare
++ 置 치 to place
++ 施 시 to carry out
++ 始 시 to begin
++ 果 과 fruit
++ 功 공 merit
++ 構 구 to structure
++ 船 선 ship
++ 改 개 to reform
++ 樹 수 tree;to erect
++ 證 증 proof
++ 拓 척 to open up new land
++ 幕 막 curtain
++ 城 성 castle
++ 覽 람 to view
++ 望 망 to gaze afar
++ 推 추 to push
++ 積 적 to accumulate
++ 極 극 extreme
++ 歷 력 to go through
++ 史 사 history
++ 具 구 tool, concrete
++ 濟 제 to aid
++ 格 격 standard
++ 可 가 possible
++ 幸 행 fortune
++ 足 족 sufficient
++ 滅 멸 to extinguish
++ 限 한 limit
++ 窮 궁 to exhaust
++ 盡 진 to use up
++ 秩 질 order
++ 序 서 sequence
++ 比 비 to compare
++ 難 난 difficult
++ 滿 만 full
++ 映 영 to reflect
++ 應 응 to respond
++ 抗 항 to resist
++ 己 기 oneself
++ 覺 각 to awaken
++ 然 연 so, thus
++ 接 접 contact
++ 祕 비 secret
++ 聯 련 to unite

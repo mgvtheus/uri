@@ -27,6 +27,18 @@ Os textos ficam em `conteudo/`, e o formato está em `conteudo/FORMATO.md`. Depo
 
 Mudar o título de uma lição de gramática ou o texto de uma palavra reinicia o progresso dos alunos nela.
 
+## Versão em inglês
+
+O portal tem duas línguas de explicação, português e inglês. O coreano é o mesmo nas duas, então o progresso do aluno vale nas duas.
+- Os textos em inglês ficam em `conteudo/en/`, com os mesmos arquivos e as mesmas linhas da pasta `conteudo/`. Só as colunas em português mudam.
+- Ao acrescentar uma palavra, ponha a linha nos dois `palavras.txt`, com o coreano idêntico. O `construir.py` recusa se o coreano das duas versões divergir ou se duas palavras tiverem a mesma tradução.
+- O `construir.py` gera `site/dados.js` (português) e `site/dados-en.js` (inglês). O `site/lingua.js` escolhe qual carregar.
+- Em inglês a romanização segue o McCune-Reischauer.
+
+## Contato
+
+Erros, inconsistências e sugestões: jameltan@proton.me (aparece no rodapé de todas as telas e em Conta e ajustes).
+
 ## Ligar as contas (Supabase, grátis)
 
 1. Crie um projeto em https://supabase.com, de preferência na região de São Paulo.
