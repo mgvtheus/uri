@@ -64,7 +64,7 @@ No plano grátis, o Supabase pausa o projeto depois de cerca de uma semana quase
 
 O jeito mais simples, neste computador: `python publicar.py "o que mudou"`. Ele confere tudo, envia ao GitHub e publica.
 
-Com a pasta em um repositório do GitHub, importe-o em https://vercel.com/new e escolha `site` como **Root Directory**. Cada envio ao GitHub publica sozinho.
+Com a pasta em um repositório do GitHub, cada envio ao ramo `main` publica sozinho na Vercel. O `vercel.json` da raiz aponta para `uri-academia/site`; os cabeçalhos devem ficar iguais aos de `site/vercel.json`.
 
 Sem GitHub, com o Node instalado: `npx vercel --prod`, executado dentro de `site/`.
 
