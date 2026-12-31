@@ -107,12 +107,12 @@ function fimDeJogo(k, valor, titulo, corpo, denovo) {
 }
 // Lanternas que sobem no céu da noite. Uma só tem a palavra pedida. 60 segundos, com pausa ao errar.
 function lanternas() {
-  const ps = baralho(16), erradas = new Set(); let alvo = null, k = 0, pontos = 0, resta = 60, rodando = true, ult = 0, vivo = true, ls = [];
+  const ps = baralho(24).filter(p => p.h.length < 6), erradas = new Set(); let alvo = null, k = 0, pontos = 0, resta = 60, rodando = true, ult = 0, vivo = true, ls = [];
   desenha(`<div class="topo"><button class="fechar" aria-label="${L("Sair", "Exit")}">×</button><div class="barra"><i id="tempo-l" style="width:100%"></i></div><b id="pts">0</b></div><p class="alvo-l" aria-live="polite"></p><div class="ceu-l"></div>`, true);
   const ceu = $(".ceu-l"), sai = () => { vivo = false; vai("jogos"); };
   $(".fechar").onclick = sai;
   const rodada = () => {
-    alvo = ps[k++ % ps.length]; const quais = embaralha([alvo, ...distratores(alvo, 3, q => carta(q.h) || q.i < 60)]);
+    alvo = ps[k++ % ps.length]; const quais = embaralha([alvo, ...distratores(alvo, 3, q => q.h.length < 6)]);
     $(".alvo-l").textContent = alvo.pt; ceu.innerHTML = "";
     const larg = ceu.clientWidth, alt = ceu.clientHeight;
     ls = quais.map((p, n) => { const b = document.createElement("button"); b.className = "lanterna"; b.lang = "ko"; b.textContent = p.h; ceu.append(b); const w = larg / 4; b.style.width = Math.min(w - 12, 108) + "px"; b.style.fontSize = Math.min(24, Math.max(11, (Math.min(w - 12, 108) - 16) / p.h.length)) + "px"; const l = { p, b, x: n * w + (w - Math.min(w - 12, 108)) / 2, y: alt + 10 + Math.random() * 90, v: (alt + 120) / (7.5 + Math.random() * 3 - Math.min(3, pontos * .12)) }; b.style.transform = `translate(${l.x}px,${l.y}px)`; b.onclick = () => toque(l); return l; });
