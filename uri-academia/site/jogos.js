@@ -115,7 +115,7 @@ function lanternas() {
     alvo = ps[k++ % ps.length]; const quais = embaralha([alvo, ...distratores(alvo, 3, q => carta(q.h) || q.i < 60)]);
     $(".alvo-l").textContent = alvo.pt; ceu.innerHTML = "";
     const larg = ceu.clientWidth, alt = ceu.clientHeight;
-    ls = quais.map((p, n) => { const b = document.createElement("button"); b.className = "lanterna"; b.lang = "ko"; b.textContent = p.h; ceu.append(b); const w = larg / 4; b.style.width = Math.min(w - 12, 108) + "px"; if (p.h.length > 3) b.style.fontSize = Math.max(12, Math.min(w - 26, 88) / p.h.length) + "px"; const l = { p, b, x: n * w + (w - Math.min(w - 12, 108)) / 2, y: alt + 10 + Math.random() * 90, v: (alt + 120) / (7.5 + Math.random() * 3 - Math.min(3, pontos * .12)) }; b.style.transform = `translate(${l.x}px,${l.y}px)`; b.onclick = () => toque(l); return l; });
+    ls = quais.map((p, n) => { const b = document.createElement("button"); b.className = "lanterna"; b.lang = "ko"; b.textContent = p.h; ceu.append(b); const w = larg / 4; b.style.width = Math.min(w - 12, 108) + "px"; b.style.fontSize = Math.min(24, Math.max(11, (Math.min(w - 12, 108) - 16) / p.h.length)) + "px"; const l = { p, b, x: n * w + (w - Math.min(w - 12, 108)) / 2, y: alt + 10 + Math.random() * 90, v: (alt + 120) / (7.5 + Math.random() * 3 - Math.min(3, pontos * .12)) }; b.style.transform = `translate(${l.x}px,${l.y}px)`; b.onclick = () => toque(l); return l; });
   };
   const pausa = msg => {
     rodando = false; erradas.add(alvo); devolve(alvo); SONS.erro();
