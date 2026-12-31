@@ -22,8 +22,8 @@ let tAviso;
 function avisa(t) { const a = $("#aviso"); a.textContent = t; a.classList.add("ver"); clearTimeout(tAviso); tAviso = setTimeout(() => a.classList.remove("ver"), 3600); }
 
 /* ---------- progresso ---------- */
-const diaNovo = () => ({ data: hoje(), novas: 0, revs: 0, gram: 0, letras: 0, fala: 0 });
-const vazio = () => ({ v: 1, cartas: {}, gram: {}, letras: {}, hanja: {}, caderno: {}, lidos: {}, hist: {}, cfg: { novas: 0, auto: true, min: 20, tecla: "app" }, dia: diaNovo(), inicio: false, mexido: 0, zerado: 0 });
+const diaNovo = () => ({ data: hoje(), novas: 0, revs: 0, gram: 0, letras: 0, fala: 0, fases: 0, ouvir: 0, escrever: 0, montar: 0, combo: 0, jogo: 0, canto: 0, perfeita: 0 });
+const vazio = () => ({ v: 1, cartas: {}, gram: {}, letras: {}, hanja: {}, caderno: {}, lidos: {}, hist: {}, fases: {}, bichos: {}, achados: {}, jogos: {}, selos: {}, cantos: {}, cfg: { novas: 0, auto: true, min: 20, tecla: "app", efeitos: true }, dia: diaNovo(), inicio: false, mexido: 0, zerado: 0 });
 const completa = x => { const v = vazio(); return { ...v, ...x, cfg: { ...v.cfg, ...x.cfg }, dia: { ...v.dia, ...x.dia } }; };
 const boa = c => c && c.s > 0 && c.d >= 1 && c.ult > 0 && c.vence > 0;
 const ehProgresso = x => !!x && x.v === 1 && [x.cartas, x.gram, x.letras].every(o => o && typeof o === "object" && Object.values(o).every(boa));
@@ -78,10 +78,15 @@ function nota(h, n, repete) {
 // Marca como conhecida sem exercício. A revisão futura confirma se é verdade.
 const sabida = (s, dias) => ({ s, d: 5, n: 3, ult: Date.now(), vence: Date.now() + dias * DIA, est: 1 });
 function sequencia() {
-  let n = 0, t = Date.now();
+  // Um dia de descanso por semana não quebra a sequência.
+  let n = 0, t = Date.now(), folga = 0;
   if (!S.hist[hoje(t)]) t -= DIA;
-  while (S.hist[hoje(t)]) { n++; t -= DIA; }
-  return n;
+  for (;;) {
+    if (S.hist[hoje(t)]) n++;
+    else if (n && n - folga >= (folga ? 6 : 1) && S.hist[hoje(t - DIA)]) folga = n;
+    else return n;
+    t -= DIA;
+  }
 }
 const vencidas = (obj, chaves) => { const f = fimDoDia(); return chaves.filter(k => obj[k] && obj[k].vence < f); };
 
@@ -125,9 +130,12 @@ const avisoVoz = () => vozes.length ? L("A voz é sintética e tem sotaque de Se
   : L("Este aparelho não tem voz em coreano, então os exercícios de ouvir ficam desligados. Instale o coreano nas opções de conversão de texto em voz do sistema.", "This device has no Korean voice, so listening exercises are off. Install Korean in your system's text-to-speech settings.");
 
 /* ---------- telas ---------- */
-const ABAS = [["inicio", "학", L("Estudar", "Study")], ["alfabeto", "글", L("Alfabeto", "Alphabet")], ["gramatica", "문", L("Gramática", "Grammar")], ["ler", "읽", L("Ler e ouvir", "Read & listen")], ["palavras", "말", L("Palavras", "Words")]];
+const ABAS = [["inicio", "길", L("Jornada", "Journey")], ["jogos", "놀", L("Jogar", "Play")], ["cantos", "곡", L("Músicas", "Songs")], ["bichos", "벗", L("Criaturas", "Creatures")], ["estudo", "책", L("Estudo", "Study")]];
+// Telas que ficam dentro da aba Estudo.
+const DENTRO = { alfabeto: "estudo", gramatica: "estudo", ler: "estudo", palavras: "estudo", hanja: "estudo", mapa: "inicio" };
 let abaAtual = "inicio", tecla = null;
 function desenha(html, cheia = false, quieta = false) {
+  document.querySelectorAll(".petalas").forEach(x => x.remove());
   tecla = tela.onclick = null;
   tela.className = (cheia ? "cheia" : "") + (quieta ? " quieta" : "");
   tela.innerHTML = html;
@@ -148,11 +156,11 @@ function molduras() {
 document.addEventListener("click", e => { const b = e.target.closest("#barra [data-aba], #rodape [data-aba]"); if (b) vai(b.dataset.aba); });
 function vai(aba) {
   paraSom(); paraGravacao(); abaAtual = aba; molduras();
-  const nav = $("#abas"), k = ABAS.findIndex(x => x[0] === aba);
+  const nav = $("#abas"), k = ABAS.findIndex(x => x[0] === (DENTRO[aba] || aba));
   if (!nav.children.length) nav.innerHTML = `<div><i class="pilula"></i>${ABAS.map(([id, h, n]) => `<button data-aba="${id}"><span aria-hidden="true">${h}</span>${n}</button>`).join("")}</div>`;
   nav.querySelectorAll("button").forEach((b, i) => i === k ? b.setAttribute("aria-current", "page") : b.removeAttribute("aria-current"));
   nav.style.setProperty("--k", Math.max(0, k)); nav.classList.toggle("sem", k < 0);
-  ({ inicio: telaInicio, alfabeto: telaAlfabeto, gramatica: telaGramatica, ler: telaLer, palavras: telaPalavras, hanja: telaHanja, conta: telaConta, ciencia: telaCiencia })[aba]();
+  ({ inicio: telaJornada, mapa: telaMapa, jogos: telaJogos, cantos: telaCantos, bichos: telaBichos, estudo: telaEstudo, alfabeto: telaAlfabeto, gramatica: telaGramatica, ler: telaLer, palavras: telaPalavras, hanja: telaHanja, conta: telaConta, ciencia: telaCiencia })[aba]();
 }
 $("#abas").onclick = e => { const b = e.target.closest("[data-aba]"); if (b) vai(b.dataset.aba); };
 document.addEventListener("keydown", e => { if (tecla && !$("#detalhe").open) tecla(e); });
@@ -221,16 +229,16 @@ const heroi = dentro => `<header class="heroi ${hora()}">${PAISAGEM}${dentro}</h
 const nomeConta = () => CONTA.id ? CONTA.email : CONTA.ativa ? L("Entrar", "Sign in") : L("Conta", "Account");
 const instalado = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone;
 let convite = null;
-addEventListener("beforeinstallprompt", e => { e.preventDefault(); convite = e; if (abaAtual === "inicio" && !tela.classList.contains("cheia")) telaInicio(true); });
+addEventListener("beforeinstallprompt", e => { e.preventDefault(); convite = e; if (abaAtual === "inicio" && !tela.classList.contains("cheia")) telaJornada(true); });
 function cartaoInstalar() {
   if (instalado()) return "";
   if (convite) return `<section class="cartao linha"><div class="cresce"><b>${L("Instale no aparelho", "Install on your device")}</b><p class="peq suave">${L("Abre como um app e funciona sem internet.", "Opens like an app and works offline.")}</p></div><button id="inst">${L("Instalar", "Install")}</button></section>`;
   if (/iPhone|iPad/.test(navigator.userAgent) || navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1) return `<section class="cartao"><b>${L("Instale no iPhone ou iPad", "Install on iPhone or iPad")}</b><p class="peq suave">${L(`No Safari, toque em Compartilhar e em Adicionar à Tela de Início. Abra pelo ícone${CONTA.ativa ? " e entre na sua conta" : " antes de começar: o progresso feito no Safari não passa para ele"}.`, `In Safari, tap Share and then Add to Home Screen. Open it from the icon${CONTA.ativa ? " and sign in to your account" : " before you start: progress made in Safari does not carry over"}.`)}</p></section>`;
   return "";
 }
-function ligaInstalar() { if ($("#inst")) $("#inst").onclick = async () => { const c = convite; convite = null; await c.prompt(); telaInicio(true); }; }
+function ligaInstalar() { if ($("#inst")) $("#inst").onclick = async () => { const c = convite; convite = null; await c.prompt(); vai(abaAtual); }; }
+// Sessão longa, com o plano completo do dia: continua disponível na aba Estudo.
 function telaInicio(quieta = false) {
-  if (!S.inicio) return telaBoasVindas();
   const r = plano(), conta = g => P.filter(p => grau(carta(p.h)) === g).length, sei = conta("sei"), apr = conta("apr"), seq = sequencia(), lv = LETRAS.filter(l => S.letras[l.h]).length, min = [5, 10, 20, 30];
   desenha(`
     ${heroi(`<div><h1 lang="ko">안녕하십니까</h1><p>${seq > 1 ? L(`${seq} dias seguidos de estudo. Vamos a mais um?`, `${seq} days in a row. One more?`) : L("Que bom ver você. Vamos estudar?", "Good to see you. Shall we study?")}</p></div>`)}
@@ -269,7 +277,7 @@ function atalhos() {
   return a.map(([ir, h, t, s]) => `<button class="atalho" data-ir="${ir}"><span class="selo han" aria-hidden="true">${h}</span><span class="cresce"><b>${t}</b><br><span class="peq suave">${esc(s)}</span></span><span aria-hidden="true" class="seta">›</span></button>`).join("");
 }
 function telaBoasVindas() {
-  desenha(`${heroi(`<div><h1>${L("O coreano de Pyongyang, a partir do português", "Pyongyang Korean, for English speakers")}</h1><p class="han" lang="ko">우리 말을 배웁시다</p></div>`)}
+  desenha(`<section class="palco com-fera">${cena(CIDADES[0], ceuDeAgora())}<div class="viajante">${PEREGRINO}</div><div class="fera-palco">${bicho("haetae")}</div></section><h1 class="lema">${L("O coreano de Pyongyang, a partir do português", "Pyongyang Korean, for English speakers")}</h1><p class="suave"><span class="han" lang="ko">우리 말을 배웁시다</span> · ${L("Uma viagem em fases de 2 minutos.", "A journey in 2-minute stages.")}</p>
     <div class="colunas"><section class="cartao principal"><h2>${L("Já estudei coreano", "I have studied Korean")}</h2><p class="suave">${L("Um teste de cerca de 5 minutos descobre o que você já sabe e pula essa parte.", "A test of about 5 minutes finds out what you already know and skips it.")}</p><button class="prim" id="teste">${L("Fazer o nivelamento", "Take the placement test")}</button></section>
     <section class="cartao"><h2 style="margin-top:0">${L("Estou começando", "I am a beginner")}</h2><p class="suave">${L("Começa pelo alfabeto e pelos cumprimentos.", "Starts with the alphabet and greetings.")}</p><button class="largo" id="zero">${L("Começar do zero", "Start from scratch")}</button></section>
     <section class="cartao"><b>${L("Língua das explicações", "Language of explanations")}</b><p class="peq suave">${L("O coreano é o mesmo; muda a língua das lições e traduções.", "The Korean is the same; this changes the language of lessons and translations.")}</p><div class="filtros" id="lin">${[["pt", "Português"], ["en", "English"]].map(([k, n]) => `<button data-lin="${k}" aria-pressed="${(EN ? "en" : "pt") === k}">${n}</button>`).join("")}</div></section>
@@ -396,14 +404,16 @@ function telaConta() {
     <section class="cartao"><b>${L("Língua das explicações", "Language of explanations")}</b><p class="peq suave">${L("O coreano é o mesmo; muda a língua da interface, das lições e das traduções. Seu progresso continua.", "The Korean is the same; this changes the language of the interface, lessons and translations. Your progress stays.")}</p><div class="filtros" id="lin">${[["pt", "Português"], ["en", "English"]].map(([k, n]) => `<button data-lin="${k}" aria-pressed="${(EN ? "en" : "pt") === k}">${n}</button>`).join("")}</div></section>
     <section class="cartao"><label for="nov"><b>${L("Palavras novas por dia", "New words per day")}</b></label><p class="peq suave">${L("Cada palavra nova gera várias revisões nas semanas seguintes. No automático, o portal equilibra novidade e revisão.", "Each new word brings several reviews over the following weeks. On automatic, the portal balances new words and reviews.")}</p><select id="nov">${[0, 3, 5, 10, 15, 20, 30].map(n => `<option value="${n}" ${n === min ? "selected" : ""}>${n || L("Automático (conforme o tempo do dia)", "Automatic (based on today's time)")}</option>`).join("")}</select>
       </section>
+    <section class="cartao"><b>${L("Sons dos acertos", "Answer sounds")}</b><p class="peq suave">${L("Notas curtas ao acertar, errar e terminar. Não mudam a voz em coreano.", "Short notes when you get it right, wrong or finish. The Korean voice is not affected.")}</p><div class="filtros" id="efe">${[[1, L("Ligados", "On")], [0, L("Desligados", "Off")]].map(([k, n]) => `<button data-e="${k}" aria-pressed="${(S.cfg.efeitos !== false) === !!k}">${n}</button>`).join("")}</div></section>
     <section class="cartao"><b>${L("Cópia do progresso", "Progress backup")}</b><button class="largo" id="exp">${L("Salvar uma cópia", "Save a copy")}</button><button class="largo" id="imp">${L("Juntar uma cópia salva", "Merge a saved copy")}</button><input type="file" id="arq" accept=".json,application/json" hidden></section>
     <section class="cartao"><b>${L("Nivelamento", "Placement test")}</b><p class="peq suave">${L("Pode refazer quando quiser. O que você já estudou não se perde.", "You can retake it any time. What you have studied is not lost.")}</p><button class="largo" id="niv">${L("Fazer o teste", "Take the test")}</button></section>
     ${cartaoContato()}
     <button class="link" id="cie">${L("Por que o portal funciona assim", "Why the portal works this way")}</button><br><a class="peq" href="privacidade.html" style="padding:8px;display:inline-block">${L("Privacidade", "Privacy")}</a><br><button class="link" id="zer" style="color:var(--erro)">${L("Recomeçar do zero", "Start over from scratch")}</button>`);
   $("#lin").onclick = e => { const b = e.target.closest("[data-lin]"); if (b) trocaLingua(b.dataset.lin); };
   $("#nov").onchange = e => { S.cfg.novas = +e.target.value; salva(); avisa(L("Salvo", "Saved")); };
+  $("#efe").onclick = e => { const b = e.target.closest("[data-e]"); if (!b) return; S.cfg.efeitos = b.dataset.e === "1"; salva(); $("#efe").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); SONS.certo(2); };
   $("#niv").onclick = nivelamento; $("#cie").onclick = () => vai("ciencia");
-  $("#zer").onclick = () => { if (confirm(L(`Recomeçar do zero${CONTA.id ? " em todos os seus aparelhos" : ""}? Seu progresso some e isso não pode ser desfeito.`, `Start over from scratch${CONTA.id ? " on all your devices" : ""}? Your progress will be erased and this cannot be undone.`))) { S = { ...vazio(), zerado: Date.now() }; salva(); sincroniza(); vai("inicio"); } };
+  $("#zer").onclick = () => { if (confirm(L(`Recomeçar do zero${CONTA.id ? " em todos os seus aparelhos" : ""}? Seu progresso some e isso não pode ser desfeito.`, `Start over from scratch${CONTA.id ? " on all your devices" : ""}? Your progress will be erased and this cannot be undone.`))) { S = { ...vazio(), cantos: S.cantos, zerado: Date.now() }; salva(); sincroniza(); vai("inicio"); } };
   $("#exp").onclick = () => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(S)], { type: "application/json" })); a.download = `uri-academia-${hoje()}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); };
   $("#imp").onclick = () => $("#arq").click();
   $("#arq").onchange = async e => {
@@ -440,6 +450,7 @@ function telaSenhaNova() {
 function telaCiencia() {
   if (EN) return telaCienciaEn();
   desenha(`${volta("conta", "Por que assim")}
+    <h2>Fases curtas e variadas</h2><p>Muitas perguntas do mesmo tipo em seguida cansam. Cada fase tem uns 2 minutos e alterna reconhecer, ouvir, escrever e montar frases. O tipo muda com seus acertos: errou, vem um mais fácil; acertou várias, vem um mais difícil. Depois de cada resposta, você decide quando seguir. O tamanho da fase e as regras dos jogos são escolhas nossas.</p>
     <h2>Revisão espaçada</h2><p>Rever pouco antes de esquecer rende mais que repetir em bloco. O portal usa o FSRS-6, um modelo aberto que estima sua memória para cada palavra, letra e lição, e marca a revisão para quando a chance de lembrar cai a 90%.</p>
     <h2>Lembrar em vez de reler</h2><p>Tentar lembrar fixa mais do que reler. Por isso quase toda tela é uma pergunta, e você escreve em coreano desde o começo.</p>
     <h2>Muitas palavras</h2><p>Para ler com conforto, a pesquisa indica que é preciso conhecer cerca de 98% das palavras de um texto, o que em inglês exige de 8 a 9 mil famílias de palavras. Por isso o vocabulário do portal continua crescendo, sempre com palavras tiradas dos livros escolares da RPDC, e os textos são recomendados quando você já conhece quase tudo neles. As palavras novas seguem a ordem do curso, mas a cada três o portal antecipa uma das mais frequentes nos livros escolares e na imprensa da RPDC, desde que a frase de exemplo já seja toda compreensível. Uma palavra errada muitas vezes volta com outra frase e um convite a criar uma associação antes do exercício.</p>
@@ -448,7 +459,7 @@ function telaCiencia() {
     <h2>Frases que dá para entender</h2><p>O portal prefere frases e textos em que você já conhece quase tudo, e ordena as manchetes da mais fácil para a mais difícil para você.</p>
     <h2>Gramática explicada e praticada</h2><p>Em adultos, explicar a regra e praticar em seguida costuma render mais do que só ser exposto à língua. Cada lição compara com o português e volta em revisões.</p>
     <h2>Músicas</h2><p>Numa meta-análise, quem aprendeu com canções guardou mais vocabulário que os grupos de comparação, e a repetição pesa muito. Mas só ouvir ensina pouco. Por isso o estudo por música apresenta as palavras antes, pede que você as procure enquanto ouve, depois as cobra de memória, e traz a música de volta dias depois.</p>
-    <h2>O visual</h2><p>Cores agradáveis ajudam um pouco a reter e a compreender. Já enfeite sem relação com o conteúdo distrai. Por isso a paisagem fica só na entrada, e a tela de exercício é lisa, com letra grande, texto escuro sobre fundo claro e linhas curtas. Tons quentes e cantos redondos são escolha de aconchego: não achamos estudo que prove que ensinam mais.</p>
+    <h2>O visual</h2><p>Cores agradáveis ajudam um pouco a reter e a compreender. Já enfeite sem relação com o conteúdo distrai. Por isso a paisagem fica na jornada, e a tela de exercício mantém só a estrada do progresso ou a criatura do desafio, com letra grande, texto escuro sobre fundo claro e linhas curtas. Tons quentes e cantos redondos são escolha de aconchego: não achamos estudo que prove que ensinam mais.</p>
     <p class="peq suave">Fontes: ${link("https://www.eurekalert.org/news-releases/941130", "canções e vocabulário")} · ${link("https://ir.lib.uwo.ca/etd/9510", "distribuir e lembrar com canções")} · Brom, Starková e D'Mello, 2018 (visual agradável) · ${link("https://www.eurekalert.org/news-releases/1127304", "detalhes que distraem")} · ${link("https://research.google/pubs/pub38315/", "telas simples")} · ${link("https://journals.uc.edu/index.php/vl/article/view/5765", "largura da linha")}</p>
     <h2>Falar em voz alta</h2><p>Repetir junto com o áudio ajuda ritmo e fluência. Depois, o treino pede a frase de memória.</p>
     <h2>A língua de Pyongyang</h2><p>A grafia e a pronúncia seguem o <span lang="ko">조선말 규범집</span>, a norma oficial. Parte das lições de gramática foi escrita com base nos livros escolares de língua coreana da RPDC (<span lang="ko">교육도서출판사</span>, 2011 e 2012). A ordem do alfabeto segue o programa da Uri Academia.</p>
@@ -457,6 +468,7 @@ function telaCiencia() {
 
 function telaCienciaEn() {
   desenha(`${volta("conta", "Why this way")}
+    <h2>Short, varied stages</h2><p>Many questions of the same kind in a row are tiring. Each stage takes about 2 minutes and alternates recognising, listening, writing and building sentences. The type follows your answers: miss one and an easier kind comes next, get several right and it gets harder. After each answer, you decide when to move on. Stage length and game rules are our own choices.</p>
     <h2>Spaced repetition</h2><p>Reviewing just before you forget works better than repeating in a block. The portal uses FSRS-6, an open model that estimates your memory of each word, letter and lesson, and schedules a review for when the chance of remembering drops to 90%.</p>
     <h2>Recall instead of rereading</h2><p>Trying to remember fixes things better than rereading. That is why almost every screen is a question, and you write in Korean from the start.</p>
     <h2>Lots of words</h2><p>Research suggests you need to know about 98% of the words in a text to read it comfortably, which in English takes 8,000 to 9,000 word families. That is why the portal's vocabulary keeps growing, always with words taken from DPRK school textbooks, and texts are recommended once you already know almost everything in them. New words follow the course order, but every third one the portal brings forward one of the most frequent words in DPRK school textbooks and press, as long as its example sentence is already fully understandable. A word you keep getting wrong comes back with another sentence and a prompt to make an association before the exercise.</p>
@@ -486,14 +498,14 @@ async function parte() {
   }
   navigator.storage?.persist?.();
   const livre = () => abaAtual === "inicio" && !tela.classList.contains("cheia");
-  document.addEventListener("visibilitychange", () => { if (document.hidden) { if (tEnvio) sincroniza(); } else if (livre()) telaInicio(true); });
+  document.addEventListener("visibilitychange", () => { if (document.hidden) { if (tEnvio) sincroniza(); } else if (livre()) telaJornada(true); });
   addEventListener("online", sincroniza);
   let tipo = null;
   try { tipo = await CONTA.doLink(); } catch (e) { avisa(e.message); }
   if (tipo === "recovery") return telaSenhaNova();
   if (tipo) return depoisDeEntrar();
   vai("inicio");
-  if (await sincroniza() && livre()) telaInicio(true);
+  if (await sincroniza() && livre()) telaJornada(true);
 }
 
 /* ---------- língua e contato ---------- */

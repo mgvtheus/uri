@@ -93,7 +93,7 @@ function junta(a, b) {
   const corta = x => {
     if ((x.zerado || 0) >= z) return x;
     const so = o => Object.fromEntries(Object.entries(o || {}).filter(([, v]) => v.ult > z));
-    return { ...x, cartas: so(x.cartas), gram: so(x.gram), letras: so(x.letras), hanja: so(x.hanja), caderno: so(x.caderno), lidos: so(x.lidos), hist: {}, dia: { data: "" }, zerado: z };
+    return { ...x, cartas: so(x.cartas), gram: so(x.gram), letras: so(x.letras), hanja: so(x.hanja), caderno: so(x.caderno), lidos: so(x.lidos), bichos: so(x.bichos), achados: so(x.achados), jogos: so(x.jogos), fases: {}, selos: {}, base: 0, hist: {}, dia: { data: "" }, zerado: z };
   };
   a = corta(a); b = corta(b);
   const recente = (x = {}, y = {}) => {
@@ -106,12 +106,16 @@ function junta(a, b) {
     const x = hist[k], y = b.hist[k];
     hist[k] = x ? [Math.max(x[0], y[0]), Math.max(x[1], y[1])] : y;
   }
+  // Fases por dia [começadas, concluídas, que andaram na estrada]: fica o maior de cada aparelho.
+  const fases = { ...a.fases };
+  for (const k in b.fases) fases[k] = fases[k] ? fases[k].map((v, i) => Math.max(v, b.fases[k][i] || 0)) : b.fases[k];
   const novo = (a.mexido || 0) >= (b.mexido || 0) ? a : b, velho = novo === a ? b : a;
   const dia = a.dia.data === b.dia.data
     ? Object.fromEntries(Object.keys({ ...a.dia, ...b.dia }).map(k => [k, k === "data" ? a.dia.data : Math.max(a.dia[k] || 0, b.dia[k] || 0)]))
     : a.dia.data > b.dia.data ? a.dia : b.dia;
   return {
-    ...velho, ...novo, hist, dia,
+    ...velho, ...novo, hist, dia, fases, ...(a.base === undefined && b.base === undefined ? {} : { base: Math.max(a.base || 0, b.base || 0) }), selos: { ...a.selos, ...b.selos },
+    bichos: recente(a.bichos, b.bichos), achados: recente(a.achados, b.achados), jogos: recente(a.jogos, b.jogos), cantos: recente(a.cantos, b.cantos),
     cartas: recente(a.cartas, b.cartas), gram: recente(a.gram, b.gram), letras: recente(a.letras, b.letras), hanja: recente(a.hanja, b.hanja), caderno: recente(a.caderno, b.caderno),
     lidos: recente(a.lidos, b.lidos), inicio: a.inicio || b.inicio, mexido: Math.max(a.mexido || 0, b.mexido || 0),
   };

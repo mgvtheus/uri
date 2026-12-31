@@ -9,22 +9,16 @@ function melhorFrase(p) {
   const l = FRASES.filter(x => x.f.some(t => t[1] === p.h)).map(x => [x, pctConhecido(x.f)]), m = Math.max(...l.map(x => x[1]));
   return sorteia(l.filter(x => x[1] >= m - .01))[0];
 }
-// Depois de acertar, segue quando o som acaba, se a pessoa não tiver desligado isso.
-async function segueSozinho(som, acertou) {
-  const b = $("#seg");
-  await som;
-  // A pessoa pediu para só avançar no Continuar: o som toca, mas nada passa sozinho.
-}
 const numeros = () => ev => { const b = tela.querySelectorAll("[data-o]")[+ev.key - 1]; if (b && !b.disabled) b.click(); };
 // Mostra o resultado no lugar da área de resposta e espera o Continuar.
 function mostra(n, titulo, corpo, som, segue) {
   const r = document.createElement("section");
   r.className = "resultado " + (n === 1 ? "mau" : n === 2 ? "meio" : "bom");
-  r.innerHTML = `<h3>${titulo || (n === 1 ? L("Ainda não.", "Not yet.") : n === 2 ? L("Quase.", "Almost.") : L("Certo!", "Correct!"))}</h3>${corpo}<button class="prim" style="margin-top:14px" id="seg">${L("Continuar", "Continue")}</button>`;
+  r.innerHTML = `${reage(n)}<h3>${titulo || (n === 1 ? L("Ainda não.", "Not yet.") : n === 2 ? L("Quase.", "Almost.") : L("Certo!", "Correct!"))}</h3>${corpo}<button class="prim" style="margin-top:14px" id="seg">${L("Continuar", "Continue")}</button>`;
   const a = $("#area"); a ? a.replaceWith(r) : tela.append(r);
   tecla = null;
   $("#seg").onclick = segue; $("#seg").focus({ preventScroll: true }); r.scrollIntoView({ block: "end", behavior: calmo() ? "auto" : "smooth" });
-  segueSozinho(som ? toca(som) : null, n === 3);
+  if (som) toca(som); // toca, mas nada passa sozinho: quem decide é a pessoa
 }
 // Pergunta de múltipla escolha. ops = [{r: rótulo em HTML, ok: verdadeiro na certa}]; responde(certo).
 function pergunta({ topo, liga, html, ops, duas, naoSei = true, responde }) {
@@ -93,8 +87,8 @@ function blocoLetras(g, nova, topo, liga, fim) {
 function montaFrase(fr, topo, liga, fim) {
   const certa = fr.f.map(t => t[0]).join(" "), pecas = embaralha(fr.f.map((t, i) => ({ t: t[0], i }))), posta = [];
   if (pecas.length > 1 && pecas.map(p => p.t).join(" ") === certa) pecas.reverse();
-  desenha(`${topo()}<div class="pergunta"><p class="suave">${L("Monte a frase em coreano", "Build the sentence in Korean")}</p><p class="sentido">${esc(fr.ft)}</p></div><div class="montagem" lang="ko" aria-label="${L("Sua frase", "Your sentence")}"></div><div class="pecas" lang="ko"></div><div id="area"><button class="prim" id="conf" style="margin-top:14px" disabled>${L("Conferir", "Check")}</button></div>`, true);
-  liga();
+  desenha(`${topo()}<div class="pergunta"><p class="suave">${L("Monte a frase em coreano", "Build the sentence in Korean")}</p><p class="sentido">${esc(fr.ft)}</p></div><div class="montagem" lang="ko" aria-label="${L("Sua frase", "Your sentence")}"></div><div class="pecas" lang="ko"></div><div id="area"><button class="prim" id="conf" style="margin-top:14px" disabled>${L("Conferir", "Check")}</button><button class="link largo" id="nsei">${L("Não sei", "I don't know")}</button></div>`, true);
+  liga(); $("#nsei").onclick = () => fim(1);
   const pinta = () => {
     const b = p => `<button type="button" class="peca" data-i="${p.i}">${esc(p.t)}</button>`;
     $(".montagem").innerHTML = posta.map(b).join(""); $(".pecas").innerHTML = pecas.filter(p => !posta.includes(p)).map(b).join("");
@@ -321,7 +315,7 @@ const dificil = p => { const c = carta(p.h); return c && (c.erros || 0) >= 4 && 
 function sessao(pl) {
   paraSom();
   const sai = pl.sai || (() => vai("inicio"));
-  const novas = pl.lista || escolheNovas(pl.novas), r = embaralha(pl.rev), a = [...novas], fila = [];
+  const novas = pl.lista || escolheNovas(pl.novas), r = embaralha(pl.rev), a = [...novas], fila = [...pl.fila || []];
   const ritmo = a.length ? Math.max(1, Math.min(4, Math.floor(r.length / a.length))) : 1;
   while (r.length || a.length) {
     if (a.length) fila.push({ t: "nova", p: a.shift() });
@@ -338,8 +332,8 @@ function sessao(pl) {
   if (pl.texto) fila.push({ t: "texto", x: pl.texto.x });
   if (pl.canal) fila.push({ t: "canal", x: pl.canal.m });
   if (!fila.length) return sai();
-  let feitos = 0, certos = 0, total = 0;
-  const topo = () => barra(feitos / (feitos + fila.length + 1)), liga = () => { $(".fechar").onclick = sai; };
+  let feitos = 0, certos = 0, total = 0, voltas = 0;
+  const topo = () => (pl.topo || barra)(feitos / (feitos + fila.length + 1)), liga = () => { $(".fechar").onclick = pl.aoSair || sai; };
   const pronto = (ok = 0, n = 0) => { feitos++; certos += ok; total += n; passo(); };
 
   function passo() {
@@ -357,6 +351,10 @@ function sessao(pl) {
       passo();
     });
     if (it.t === "rever") return reve(it.p);
+    if (it.t === "letranova") return mostraLetras(it.l, it.g, topo, liga, () => pronto());
+    if (it.t === "letra") return exercLetra(it, topo, liga, ok => { if (!ok && voltas < 2) { voltas++; poe({ ...it, repete: true }, 2); } pronto(ok ? 1 : 0, 1); });
+    if (it.t === "licao") return licaoCurta(it.g, topo, liga, () => praticaGram(it.g, 3, topo, liga, pronto));
+    if (it.t === "gram1") return praticaGram(it.g, 1, topo, liga, pronto);
     it.t === "nova" ? apresenta(it.p) : exercicio(it);
   }
   const cara = h => `<div class="gigante ${h.length > 4 ? "longo" : ""}" lang="ko">${esc(h)}</div>`;
@@ -397,12 +395,14 @@ function sessao(pl) {
   }
 
   function exercicio(it) {
-    const p = it.p, [f0, fr] = escolheForma(p), forma = it.forma || f0, t0 = Date.now(), comFrase = /lacuna|montar|ouvirfrase/.test(forma), fx = comFrase ? fr : { f: p.f, ft: p.ft };
+    const p = it.p, [f0, fr] = pl.fila ? formaDaFase(p, it) : escolheForma(p), forma = pl.fila ? f0 : it.forma || f0, t0 = Date.now(), comFrase = /lacuna|montar|ouvirfrase/.test(forma), fx = comFrase ? fr : { f: p.f, ft: p.ft };
     const conclui = (n, msg, extra = "") => {
       if (n === 3 && Date.now() - t0 > 25000) n = 2, msg ||= L("Certo, mas custou um pouco.", "Correct, but it took a while.");
-      nota(p.h, n, it.repete || it.etapa === 2); total++; if (n > 1) certos++; feitos++;
-      if (n === 1) poe({ ...it, forma, repete: true }, 3);
-      else if (it.etapa === 1) poe({ t: "ex", p, forma: precisaLeitura(p.h) ? "ler" : "digitar", etapa: 2 }, 5);
+      // Treino de palavra que ainda não venceu não mexe no calendário, a não ser que ela tenha sido esquecida.
+      if (it.leve && n > 1) registra(n, it.repete); else nota(p.h, n, it.repete || it.etapa === 2);
+      total++; if (n > 1) certos++; feitos++;
+      if (n === 1) { if (!pl.fila || voltas++ < 2) poe({ ...it, forma, repete: true }, 3); }
+      else if (it.etapa === 1 && !pl.fila) poe({ t: "ex", p, forma: precisaLeitura(p.h) ? "ler" : "digitar", etapa: 2 }, 5);
       mostra(n, msg || (n === 1 ? L("Ainda não. Ela volta daqui a pouco.", "Not yet. It will come back shortly.") : ""), `${extra}<div class="linha"><div class="cresce"><span class="han" lang="ko" style="font-size:30px">${esc(p.h)}</span>${leituraSe(p.h)}<div>${esc(p.pt)}</div></div>${botaoSom(p.h, "mini")}</div>
         <div class="linha" style="margin-top:10px"><div class="cresce">${htmlFrase(fx.f, { alvo: p.h })}<div class="trad">${esc(fx.ft)}</div></div>${botaoSom(textoDe(fx.f), "mini", L("Ouvir a frase", "Listen to the sentence"))}</div>${p.d && n < 3 ? `<p class="dica">${esc(p.d)}</p>` : ""}`, comFrase ? textoDe(fx.f) : p.h, passo);
     };
@@ -410,7 +410,11 @@ function sessao(pl) {
     if (forma === "ouvir" || forma === "ler") {
       pergunta({ topo, liga, responde, ops: embaralha([p, ...distratores(p)]).map(q => op(q, esc(q.pt))), html: forma === "ler" ? `<p class="suave">${L("O que significa?", "What does it mean?")}</p>${cara(p.h)}${leituraSe(p.h)}` : `<p class="suave">${L("O que você ouviu?", "What did you hear?")}</p><div>${botaoSom(p.h, "grande")}</div><div style="margin-top:12px">${botaoLento(p.h)}</div>` });
       if (forma === "ouvir") toca(p.h);
-    } else if (forma === "lacuna") {
+    } else if (forma === "escolhe") {
+      pergunta({ topo, liga, responde, duas: true, ops: embaralha([p, ...distratores(p)]).map(q => op(q, `<span class="han" lang="ko">${esc(q.h)}</span>${precisaLeitura(q.h) ? `<br><span class="peq suave">${latina(q.h)}</span>` : ""}`)), html: `<p class="suave">${L("Como se diz em coreano?", "How do you say it in Korean?")}</p><p class="sentido grandao">${esc(p.pt)}</p>` });
+    } else if (forma === "silabas") montaPalavra(p, topo, liga, conclui);
+    else if (forma === "ditado") digita(p, conclui, true);
+    else if (forma === "lacuna") {
       const nela = new Set(fr.f.map(t => t[1]));
       pergunta({ topo, liga, responde, duas: true, ops: embaralha([p, ...distratores(p, 3, q => !nela.has(q.h))]).map(q => op(q, `<span class="han" lang="ko">${esc(q.h)}</span>${precisaLeitura(q.h) ? `<br><span class="peq suave">${latina(q.h)}</span>` : ""}`)), html: `<p class="suave">${L("Qual palavra falta? As opções estão na forma do dicionário.", "Which word is missing? Options are in dictionary form.")}</p>${htmlFrase(fr.f, { buraco: p.h, meio: true })}<p class="sentido">${esc(fr.ft)}</p>` });
     } else if (forma === "montar") montaFrase(fr, topo, liga, n => conclui(n, n === 2 ? L("Quase. O verbo está no lugar; esta é a ordem mais natural:", "Almost. The verb is in place; this is the most natural order:") : ""));
@@ -421,10 +425,10 @@ function sessao(pl) {
     } else digita(p, conclui);
   }
 
-  function digita(p, conclui) {
+  function digita(p, conclui, ditado) {
     let letras = [], alto = false;
     const meu = S.cfg.tecla === "meu";
-    desenha(`${topo()}<div class="pergunta"><p class="suave">${L("Diga em voz alta e escreva em coreano", "Say it aloud and write it in Korean")}</p><p class="sentido" style="font-size:28px">${esc(p.pt)}</p><p class="suave peq">${pl_(p.h.length)} · ${DADOS.classes[p.c]}</p></div>
+    desenha(`${topo()}<div class="pergunta">${ditado ? `<p class="suave">${L("Escreva o que você ouvir", "Write what you hear")}</p><div class="linha" style="justify-content:center">${botaoSom(p.h, "grande")}${botaoLento(p.h)}</div>` : `<p class="suave">${L("Diga em voz alta e escreva em coreano", "Say it aloud and write it in Korean")}</p><p class="sentido grandao">${esc(p.pt)}</p>`}<p class="suave peq">${pl_(p.h.length)} · ${DADOS.classes[p.c]}</p></div>
       <form id="area">${meu ? `<input type="text" class="digita" id="txt" lang="ko" aria-label="${L("Resposta em coreano", "Answer in Korean")}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">` : `<div class="montagem han" id="vis" lang="ko" aria-live="polite" style="font-size:34px"></div><div class="teclado" id="tec"></div>`}
         <button class="prim" style="margin-top:12px">${L("Conferir", "Check")}</button><div class="linha"><button type="button" class="link cresce" id="nsei">${L("Não sei", "I don't know")}</button><button type="button" class="link cresce" id="outro">${meu ? L("Usar o teclado da tela", "Use the on-screen keyboard") : L("Usar meu teclado coreano", "Use my Korean keyboard")}</button></div></form>`, true);
     liga();
@@ -446,7 +450,8 @@ function sessao(pl) {
     };
     $("#area").onsubmit = e => { e.preventDefault(); confere(); };
     $("#nsei").onclick = () => conclui(1);
-    $("#outro").onclick = () => { S.cfg.tecla = meu ? "app" : "meu"; salva(); digita(p, conclui); };
+    $("#outro").onclick = () => { S.cfg.tecla = meu ? "app" : "meu"; salva(); digita(p, conclui, ditado); };
+    if (ditado) toca(p.h);
     if (meu) return $("#txt").focus();
     pinta();
     $("#tec").onclick = e => { const b = e.target.closest("[data-k]"); if (b) aperta(b.dataset.k); };
@@ -460,6 +465,7 @@ function sessao(pl) {
   }
 
   function fim() {
+    if (pl.fim) return pl.fim({ certos, total, novas: pl.quantasNovas || 0 });
     const outro = plano(), pc = total ? Math.round(certos / total * 100) : 100;
     desenha(`<div class="pergunta"><p class="han" lang="ko" style="font-size:30px;color:var(--cor)">수고했습니다!</p><h1>${L("Sessão concluída", "Session complete")}</h1><p class="sentido"><b class="placar">${pc}%</b><br>${L("de acerto em", "correct in")} ${total} ${total === 1 ? L("resposta", "answer") : L("respostas", "answers")}</p><p class="suave">${novas.length ? `${novas.length} ${novas.length > 1 ? L("palavras novas", "new words") : L("palavra nova", "new word")}. ` : ""}${L("O próximo encontro com cada uma já está marcado.", "The next meeting with each one is already scheduled.")}</p>${dicaDoDia(Math.floor(Math.random() * 1e6))}</div>
       <button class="prim" id="ok">${pl.sai ? L("Voltar à música", "Back to the song") : L("Voltar ao início", "Back to home")}</button>${outro.vazio || pl.sai ? "" : `<button class="largo" id="mais">${L("Continuar", "Continue")} (${L("cerca de", "about")} ${outro.min} min)</button>`}`, true);

@@ -1,7 +1,7 @@
 // Faz o portal abrir e funcionar sem internet. A versão é trocada pelo construir.py.
-const VERSAO = "0d52e6a373";
+const VERSAO = "d6d1be5dd0";
 const CASCA = "uri-" + VERSAO;
-const ARQUIVOS = ["./", "index.html", "estilo.css", "config.js", "lingua.js", "dados.js", "dados-en.js", "fsrs.js", "som.js", "conta.js", "app.js", "dicas.js", "musica.js", "estudo.js", "hanja.js", "anuncio.js", "manifest.webmanifest", "privacidade.html",
+const ARQUIVOS = ["./", "index.html", "estilo.css", "config.js", "lingua.js", "dados.js", "dados-en.js", "fsrs.js", "som.js", "conta.js", "app.js", "dicas.js", "musica.js", "estudo.js", "arte.js", "jornada.js", "fase.js", "jogos.js", "cantos.js", "revamp.css", "titulo.woff2", "titulo-ko.woff2", "hanji.webp", "tigre.jpg", "hanja.js", "anuncio.js", "manifest.webmanifest", "privacidade.html",
   "icone-180.png", "icone-192.png", "icone-512.png", "icone-mascara-512.png"];
 
 self.addEventListener("install", e => {

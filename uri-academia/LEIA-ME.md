@@ -27,6 +27,14 @@ Os textos ficam em `conteudo/`, e o formato está em `conteudo/FORMATO.md`. Depo
 
 Mudar o título de uma lição de gramática ou o texto de uma palavra reinicia o progresso dos alunos nela.
 
+## Jornada, criaturas e músicas (dezembro de 2026)
+
+- `site/jornada.js`: cidades, textos das criaturas, missões, sequência e telas. `site/fase.js`: o que entra em cada fase curta. `site/jogos.js`: os 12 desafios e os minijogos. `site/cantos.js`: letras coladas pelo aluno. `site/arte.js`: todos os desenhos, em SVG. `site/revamp.css`: visual e animações.
+- As letras coladas ficam em `cantos`, dentro do progresso do aluno, na linha dele no Supabase. Nunca ponha letras protegidas no código.
+- Fonte dos títulos: Gowun Batang (licença em `site/titulo-LICENCA.txt`), só com as sílabas usadas nas telas. Cidade ou criatura nova pode pedir sílabas novas: até lá, o aparelho usa a fonte dele.
+- Pintura `site/tigre.jpg`: Tigre e pega, época Joson, domínio público (Wikimedia Commons, Minhwa-Tiger_and_magpie-02.jpg).
+- **Voltar à versão anterior:** na Vercel, Deployments, escolha a publicação anterior e clique em Instant Rollback. O código dela está no ramo `versao-anterior-2026-12`. O progresso vale nas duas.
+
 ## Versão em inglês
 
 O portal tem duas línguas de explicação, português e inglês. O coreano é o mesmo nas duas, então o progresso do aluno vale nas duas.
